@@ -1,0 +1,67 @@
+{
+  "soft": [
+    "bitte",
+    "falls möglich",
+    "wenn möglich",
+    "wenn du magst",
+    "wenn du zeit hast",
+    "wärst du so nett",
+    "wenn es dir nichts ausmacht"
+  ],
+  "correction": [
+    "das ist falsch",
+    "so nicht",
+    "da stimmt was nicht",
+    "immer noch kaputt",
+    "das war anders gemeint",
+    "funktioniert immer noch nicht",
+    "korrigiere den fehler"
+  ],
+  "repeat": [
+    "schon wieder",
+    "wieder",
+    "immer noch",
+    "noch mal",
+    "nochmal",
+    "zum wiederholten mal",
+    "wie oft denn noch",
+    "ich habe doch gesagt"
+  ],
+  "directed": [
+    "du hast es kaputt gemacht",
+    "du hast es verbockt",
+    "du hörst mir nicht zu",
+    "du hast es verkackt",
+    "willst du mich verarschen",
+    "ich muss dir hinterherräumen",
+    "du nervst"
+  ],
+  "positive": [
+    "fast fertig",
+    "viel besser",
+    "gute arbeit",
+    "gut gemacht",
+    "gefällt mir",
+    "genau so wollte ich das",
+    "weiter so"
+  ],
+  "harsh": [
+    "scheiße",
+    "scheisse",
+    "verdammt noch mal",
+    "verdammt nochmal",
+    "so ein mist",
+    "was zum teufel",
+    "ich hab die schnauze voll",
+    "zum kotzen"
+  ],
+  "urgent": [
+    "dringend",
+    "sofort",
+    "unverzüglich",
+    "so schnell wie möglich",
+    "am besten gestern",
+    "beeil dich",
+    "es eilt"
+  ]
+}

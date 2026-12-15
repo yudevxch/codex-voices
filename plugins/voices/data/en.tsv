@@ -1,0 +1,71 @@
+forms	intent	register	gloss	note
+make it slap|make it pop	quality	slang	Make the result stand out and feel compelling.	A song needs impact, a screen may need clearer contrast. Use the medium to decide.
+make it shine|polish it up|give it some polish	quality	casual	Refine the details until the result feels finished.	Check the existing work for rough edges before expanding its scope.
+make it rock solid|make it bulletproof|make it rock-solid	quality	casual	Prioritize reliability and test failure cases.	The metaphor expresses a high standard. Avoid promising that nothing can go wrong.
+do it right|do a proper job	quality	casual	Take care with the implementation and verify the outcome.	Look for a concrete complaint in the preceding turn.
+don't half-ass it|don't half ass it|don't half-arse it	quality	vulgar	Give this proper attention and finish the work thoroughly.	The negative construction rejects cutting corners. The last spelling is common in Britain.
+no hacks|no duct tape|no bandaids|no band-aids	quality	casual	Solve the underlying problem cleanly.	A temporary workaround may conflict with the request.
+pls|plz|pwease|pretty please	request	casual	Please.	Softens the surrounding request. The last two forms may be playful or pleading.
+can you take a look|mind taking a look|take a peek	request	casual	Inspect this and share your findings.	A review request can be phrased as a question about availability.
+sanity check|gut check	request	casual	Check whether the idea makes sense at a glance.	In a review this often asks for an independent second opinion.
+gimme|hook me up with	request	slang	Please give or provide me with something.	The following noun usually specifies what is wanted.
+throw together|whip up|mock up	request	casual	Prepare an initial version quickly.	A mockup may only need to show the intended look or behavior.
+nailed it|crushed it|you cooked|you ate|you killed it	praise	slang	You did very well.	In a process log, “you killed it” may describe ending a process. In a recipe, cooking may be literal.
+this slaps|that slaps|goes hard|this goes hard	praise	slang	This is strikingly good.	Often a reaction to design or music. “Goes hard on memory” can be criticism.
+the shit	ambiguous	vulgar	Something outstanding, or a specific unpleasant thing.	“This is the shit” is often praise. “Clean up the shit in here” is a complaint.
+this is shit|that's shit|looks like shit	frustration	vulgar	The result is very disappointing.	Look for what fell short. Compare the often positive “this is the shit”.
+this sucks|that sucks	frustration	slang	This is disappointing or unpleasant.	In response to bad news this can be an expression of sympathy.
+sick	ambiguous	slang	Impressive, unwell, disturbing or disgusted.	“Sick animation” may be praise. “I'm sick” can refer to health.
+sick of|sick and tired of|fed up with	frustration	casual	I have lost patience with this.	What follows names the ongoing source of frustration.
+fucking|fuckin	emphasis	vulgar	A strong intensifier.	“Fucking great” and “fucking broken” point in different directions.
+frickin|freaking	emphasis	slang	A milder way to intensify a remark.	“Freaking out” often describes feeling overwhelmed.
+fuck yeah	agree	vulgar	An emphatic yes or a cheer.	Check whether this answers a question or celebrates a result.
+hell yeah|heck yeah	agree	slang	A very enthusiastic yes.	An excited reaction can refer to an outcome that already happened.
+fuck no|no fucking way	refusal	vulgar	Strong rejection or disbelief.	After surprising news, “no fucking way!” can mean amazement.
+hell no|heck no	refusal	slang	An emphatic no.	Look for the specific option being rejected.
+wtf|what the fuck	surprise	vulgar	Something unexpected or confusing just happened.	A follow-up question may request diagnosis. Avoid assuming hostility toward a person.
+what the hell|what the heck	surprise	slang	An expression of disbelief or puzzlement.	“What the hell, let's try it” can signal willingness to take a chance.
+ffs|for fuck's sake|for fucks sake	frustration	vulgar	A sharp expression of exasperation.	Keep the response focused on the obstacle being described.
+holy shit|oh shit	surprise	vulgar	A strong reaction to a sudden development.	The next clause can signal delight, alarm or realization.
+bullshit|bs	ambiguous	vulgar	A claim sounds false, unfair or absurd.	“BS” can also be a degree or initials. Look for an actual claim being challenged.
+asshole|dickhead	insult	offensive	A contemptuous description of someone.	Identify the target and whether the term is quoted before inferring conflict.
+yeah right|yeah sure buddy	ambiguous	casual	Possible skepticism or sarcastic agreement.	Look for a contradiction with the previous claim. Punctuation alone is weak evidence.
+yeah nah|yeah no|nah thanks|nope	refusal	casual	Usually a negative answer or pushback.	“Yeah” can acknowledge hearing someone before disagreeing. Read the rest of the turn.
+nah yeah|yep|yup|sounds good	agree	casual	Usually agreement with the current proposal.	“Sounds good, but…” introduces a qualification that matters.
+not a chance|hard pass|pass on that	refusal	casual	Decline the proposed option.	A report that tests pass has a different subject and verb.
+don't touch|don't change|leave it alone|leave it as is|leave it as-is	refusal	casual	Preserve the referenced item as it stands.	Apply the restriction to its object, including exceptions in the rest of the sentence.
+don't ship it|do not ship|don't merge|don't push|hold off on deploying	refusal	casual	Do not carry out the specified release or repository operation.	Keep local edits, pushing, merging and deployment distinct.
+scratch that|never mind|nevermind|nvm	refusal	casual	Withdraw the last suggestion or drop the subject.	“nvm install” can refer to the Node version manager. Withdrawing a request need not undo past work.
+hold up|hang on|one sec|gimme a sec|wait a sec	wait	casual	Pause briefly or let me clarify.	“Hold up, why?” often introduces an objection that needs an answer.
+no rush|take your time|whenever you can	wait	casual	There is no immediate deadline.	Usually gives flexibility while keeping the request active.
+asap|like yesterday|need it yesterday|stat	hurry	casual	This is urgent.	In a shell command, stat can be a utility for inspecting files.
+real quick|quick and dirty	hurry	casual	Keep the turnaround short.	“Quick and dirty” often accepts a rough draft. “Real quick” can soften an interruption.
+cut the fluff|skip the fluff|no fluff|cut to the chase	simplify	casual	Give the main point directly.	Keep any caveat that materially changes the answer.
+keep it simple|don't overengineer it|don't overthink it	simplify	casual	Choose a straightforward approach.	Preserve stated requirements even when simplifying.
+tldr|tl dr|tl;dr	ambiguous	slang	A summary or a request for one.	At the start of a paragraph this can label the author's own summary.
+eli5|explain like i'm five|in plain english	explain	casual	Explain using familiar terms and a concrete example.	This describes the preferred explanation style. Avoid inferring age.
+walk me through|break it down|spell it out	explain	casual	Explain the reasoning in manageable steps.	“Break it down into tickets” requests a work breakdown instead.
+i'm lost|i don't get it|idgi	explain	casual	I need help understanding this.	After a technical explanation, try a different example or identify the missing step.
+fix it up|patch it up|sort it out	fix	casual	Resolve the issue that was just mentioned.	Identify the affected component from prior context.
+borked|busted|fubar	frustration	slang	Something is badly broken.	“Busted” can also mean caught. FUBAR traditionally expands to a vulgar phrase.
+flaky|flaking out	other	slang	Intermittently unreliable.	For a test, compare repeated runs under the same conditions.
+falls over|keeps crashing|blows up on	frustration	casual	The application or operation fails unexpectedly.	Look for a trigger, error message or failing input.
+laggy|janky|choppy	frustration	slang	The interaction feels slow or uneven.	A lag can be a delay. Choppiness often points to uneven frame timing.
+footgun|foot gun	caution	slang	A design makes it easy to cause accidental trouble.	Check for confusing defaults or a misleading action in the interface.
+heads up|fyi	caution	casual	This information may affect what comes next.	Often shares context without requesting action.
+lgtm|looks good to me	agree	slang	The reviewer thinks the change looks good.	A favorable comment and a formal approval may be recorded separately.
+nit|nitpick	other	slang	A small detail worth improving.	In a code review this often marks a low-priority comment. In display specs, a nit is a unit.
+ship it	ambiguous	casual	Approval, encouragement or a request to release something.	Check the target and the speaker's intended operation. A review reaction can be figurative.
+wip|work in progress	other	casual	This is still being worked on.	A draft may invite early feedback while remaining unfinished.
+repro|repro steps	other	slang	A way to reproduce the problem.	“Can't repro” reports that a failure could not be repeated.
+rubber duck|rubber duck this	explain	slang	Help me reason through the issue by talking it out.	In debugging, the speaker may want questions before a proposed solution.
+my bad|my b	other	casual	I made a mistake, sorry.	A correction often follows and may supersede an earlier detail.
+idk|dunno|not sure tbh	ambiguous	casual	I do not know or I am uncertain.	A suggestion after this may be tentative.
+tbh|ngl|lowkey|low-key	filler	slang	A candid or understated opinion follows.	“Low-key” can also describe a restrained visual style.
+um|uhh|umm|erm|hmm	filler	casual	Hesitation, thought or a pause.	Allow the next clause to clarify whether the response is skeptical or curious.
+lol|lmao|rofl|lmfao	humor	slang	Laughter, irony or a way of easing tension.	“It crashed again lol” can be a genuine bug report despite the laugh.
+jk|just kidding|only joking	humor	casual	The prior statement was intended as a joke.	Check what came before this cue before treating a suggestion as sincere.
+joking aside|jokes aside	other	casual	A switch to serious speech.	The point that follows is usually intended sincerely.
+fr fr|for real|no cap	emphasis	slang	I mean it or I am asking if this is true.	“For real?” usually seeks confirmation.
+tysm|thx|ty|cheers mate	thanks	casual	Thanks.	Short forms can also be names or identifiers. A closing position supports gratitude.
+hey there|yo|sup|what's up	greeting	casual	A casual hello or check-in.	“What's up with the build?” asks about a specific issue.

@@ -1,0 +1,3886 @@
+{
+  "sha256": "b6fb756099e4928fccfe8566ce69efc4770e03a103b9800b28a70b89385ccafc",
+  "processed": 24649782,
+  "skipped": 0,
+  "varieties": {
+    "deu-000": {
+      "name": "Deutsch",
+      "lang": "de",
+      "records": 686920
+    },
+    "deu-006": {
+      "name": "Schweizer standarddeutsch",
+      "lang": "de",
+      "records": 140
+    },
+    "deu-002": {
+      "name": "Hessisch",
+      "lang": "de",
+      "records": 155
+    },
+    "deu-001": {
+      "name": "Masematte",
+      "lang": "de",
+      "records": 600
+    },
+    "deu-004": {
+      "name": "Österreichisches standarddeutsch",
+      "lang": "de",
+      "records": 133
+    },
+    "deu-007": {
+      "name": "Liechtensteinisches standarddeutsch",
+      "lang": "de",
+      "records": 6
+    },
+    "deu-003": {
+      "name": "Doits",
+      "lang": "de",
+      "records": 41
+    },
+    "deu-008": {
+      "name": "Luxemburgisches standarddeutsch",
+      "lang": "de",
+      "records": 2
+    },
+    "deu-005": {
+      "name": "Belgisches standarddeutsch",
+      "lang": "de",
+      "records": 1
+    },
+    "yue-004": {
+      "name": "广东话",
+      "lang": "yue",
+      "records": 19037
+    },
+    "yue-000": {
+      "name": "廣東話",
+      "lang": "yue",
+      "records": 33626
+    },
+    "yue-008": {
+      "name": "Gwóngdūng wá",
+      "lang": "yue",
+      "records": 514
+    },
+    "yue-003": {
+      "name": "Gwong2dung1 waa2",
+      "lang": "yue",
+      "records": 3291
+    },
+    "yue-009": {
+      "name": "Hœŋ˥kɔŋ˧˥jyt˨jy˩˧",
+      "lang": "yue",
+      "records": 11
+    },
+    "yue-007": {
+      "name": "Kuɔŋ˧˥tuŋ˥ua˨",
+      "lang": "yue",
+      "records": 1259
+    },
+    "yue-001": {
+      "name": "Hɔi˨ san˧ va˧˨˥",
+      "lang": "yue",
+      "records": 12
+    },
+    "yue-002": {
+      "name": "Yuè yǔ",
+      "lang": "yue",
+      "records": 42
+    },
+    "yue-010": {
+      "name": "台山话",
+      "lang": "yue",
+      "records": 1
+    },
+    "cmn-001": {
+      "name": "國語",
+      "lang": "zh",
+      "records": 469785
+    },
+    "cmn-000": {
+      "name": "普通话",
+      "lang": "zh",
+      "records": 1661715
+    },
+    "cmn-003": {
+      "name": "Hànyǔ",
+      "lang": "zh",
+      "records": 637858
+    },
+    "cmn-011": {
+      "name": "Wei²-shi⁴ p’in¹-yin¹",
+      "lang": "zh",
+      "records": 724
+    },
+    "cmn-018": {
+      "name": "Běijīnghuà",
+      "lang": "zh",
+      "records": 11
+    },
+    "cmn-004": {
+      "name": "Muping",
+      "lang": "zh",
+      "records": 11
+    },
+    "cmn-005": {
+      "name": "Xiʼan",
+      "lang": "zh",
+      "records": 11
+    },
+    "cmn-006": {
+      "name": "Chengdu",
+      "lang": "zh",
+      "records": 11
+    },
+    "cmn-007": {
+      "name": "Yangzhou",
+      "lang": "zh",
+      "records": 11
+    },
+    "cmn-043": {
+      "name": "Wǔhàn",
+      "lang": "zh",
+      "records": 10
+    },
+    "cmn-008": {
+      "name": "Nanjing",
+      "lang": "zh",
+      "records": 11
+    },
+    "cmn-009": {
+      "name": "Ürümqi",
+      "lang": "zh",
+      "records": 11
+    },
+    "cmn-044": {
+      "name": "ﺧُﻮِ ذُﻮْ",
+      "lang": "zh",
+      "records": 1
+    },
+    "cmn-046": {
+      "name": "’phags-pa–script old mandarin",
+      "lang": "zh",
+      "records": 108
+    },
+    "cmn-045": {
+      "name": "Gǔ guānhuà",
+      "lang": "zh",
+      "records": 108
+    },
+    "cmn-036": {
+      "name": "四川話",
+      "lang": "zh",
+      "records": 2612
+    },
+    "cmn-029": {
+      "name": "Tɕi˨˩˧nã˦˨xua˨˩",
+      "lang": "zh",
+      "records": 1005
+    },
+    "cmn-037": {
+      "name": "Sɿ˩˧tsʰuan˦xua˩˧",
+      "lang": "zh",
+      "records": 898
+    },
+    "cmn-039": {
+      "name": "Iɑŋ˧˦tsɤɯ˨˩xuɑ˥",
+      "lang": "zh",
+      "records": 958
+    },
+    "cmn-031": {
+      "name": "Kuã˨˩pfoŋ˨˩xua˥",
+      "lang": "zh",
+      "records": 1002
+    },
+    "cmn-038": {
+      "name": "揚州話",
+      "lang": "zh",
+      "records": 2612
+    },
+    "cmn-032": {
+      "name": "常德話",
+      "lang": "zh",
+      "records": 2612
+    },
+    "cmn-019": {
+      "name": "北京話",
+      "lang": "zh",
+      "records": 2610
+    },
+    "cmn-028": {
+      "name": "濟南話",
+      "lang": "zh",
+      "records": 2612
+    },
+    "cmn-027": {
+      "name": "Pei˨˩˦tɕiŋ˥xua˥˩",
+      "lang": "zh",
+      "records": 1035
+    },
+    "cmn-030": {
+      "name": "關中話",
+      "lang": "zh",
+      "records": 2612
+    },
+    "cmn-034": {
+      "name": "武漢話",
+      "lang": "zh",
+      "records": 2611
+    },
+    "cmn-040": {
+      "name": "古官話",
+      "lang": "zh",
+      "records": 2152
+    },
+    "cmn-016": {
+      "name": "Qinghai hua",
+      "lang": "zh",
+      "records": 266
+    },
+    "cmn-021": {
+      "name": "香港官話",
+      "lang": "zh",
+      "records": 609
+    },
+    "cmn-017": {
+      "name": "Xishui",
+      "lang": "zh",
+      "records": 50
+    },
+    "cmn-024": {
+      "name": "澳门官话",
+      "lang": "zh",
+      "records": 9
+    },
+    "cmn-014": {
+      "name": "Guizhou dialect",
+      "lang": "zh",
+      "records": 19
+    },
+    "cmn-026": {
+      "name": "Qianbei",
+      "lang": "zh",
+      "records": 1
+    },
+    "cmn-041": {
+      "name": "Kuskonpxuaq",
+      "lang": "zh",
+      "records": 814
+    },
+    "cmn-033": {
+      "name": "Tsʰɒ̃˩təʔ˨xua˦˥",
+      "lang": "zh",
+      "records": 819
+    },
+    "cmn-035": {
+      "name": "U˦˨xan˧˥xua˧˥",
+      "lang": "zh",
+      "records": 816
+    },
+    "cmn-042": {
+      "name": "青海話",
+      "lang": "zh",
+      "records": 3
+    },
+    "cmn-015": {
+      "name": "Jiao-liao",
+      "lang": "zh",
+      "records": 145
+    },
+    "cmn-025": {
+      "name": "马新简体",
+      "lang": "zh",
+      "records": 12
+    },
+    "cmn-013": {
+      "name": "Si⁴cuan¹hua⁴",
+      "lang": "zh",
+      "records": 1
+    },
+    "cmn-023": {
+      "name": "香港官话",
+      "lang": "zh",
+      "records": 8
+    },
+    "cmn-022": {
+      "name": "澳門官話",
+      "lang": "zh",
+      "records": 2
+    },
+    "cmn-010": {
+      "name": "Zhōngyuánguānhuà",
+      "lang": "zh",
+      "records": 1
+    },
+    "cmn-020": {
+      "name": "北京话",
+      "lang": "zh",
+      "records": 1
+    },
+    "cmn-012": {
+      "name": "四川官话",
+      "lang": "zh",
+      "records": 1
+    },
+    "cmn-002": {
+      "name": "南京话",
+      "lang": "zh",
+      "records": 1
+    },
+    "cmn-047": {
+      "name": "南京話",
+      "lang": "zh",
+      "records": 1
+    },
+    "vie-001": {
+      "name": "𡨸儒",
+      "lang": "vi",
+      "records": 46647
+    },
+    "vie-000": {
+      "name": "Tiếng việt",
+      "lang": "vi",
+      "records": 235726
+    },
+    "vie-002": {
+      "name": "Giọng thành phố hồ chí minh",
+      "lang": "vi",
+      "records": 10
+    },
+    "fin-000": {
+      "name": "Suomi",
+      "lang": "fi",
+      "records": 332521
+    },
+    "fin-004": {
+      "name": "Puhuttu suomen kieli",
+      "lang": "fi",
+      "records": 1
+    },
+    "fin-002": {
+      "name": "%suomi",
+      "lang": "fi",
+      "records": 106
+    },
+    "fin-001": {
+      "name": "Helsingin slangi",
+      "lang": "fi",
+      "records": 52
+    },
+    "eng-000": {
+      "name": "English",
+      "lang": "en",
+      "records": 2966441
+    },
+    "eng-003": {
+      "name": "Globish",
+      "lang": "en",
+      "records": 1508
+    },
+    "eng-002": {
+      "name": "Basic english",
+      "lang": "en",
+      "records": 886
+    },
+    "eng-005": {
+      "name": "British english",
+      "lang": "en",
+      "records": 2722
+    },
+    "eng-004": {
+      "name": "American english",
+      "lang": "en",
+      "records": 18632
+    },
+    "eng-007": {
+      "name": "South african english",
+      "lang": "en",
+      "records": 149
+    },
+    "eng-009": {
+      "name": "Australian english",
+      "lang": "en",
+      "records": 481
+    },
+    "eng-039": {
+      "name": "Hiberno-english",
+      "lang": "en",
+      "records": 5
+    },
+    "eng-008": {
+      "name": "Canadian english",
+      "lang": "en",
+      "records": 188
+    },
+    "eng-024": {
+      "name": "Cameroonian english",
+      "lang": "en",
+      "records": 6
+    },
+    "eng-066": {
+      "name": "Rwandan english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-071": {
+      "name": "Sierra leonean english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-073": {
+      "name": "Swaziland english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-084": {
+      "name": "Zimbabwean english",
+      "lang": "en",
+      "records": 6
+    },
+    "eng-027": {
+      "name": "Eritrean english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-069": {
+      "name": "Sudanese english",
+      "lang": "en",
+      "records": 6
+    },
+    "eng-012": {
+      "name": "Boontling",
+      "lang": "en",
+      "records": 721
+    },
+    "eng-006": {
+      "name": "𐐀𐑍𐑊𐐮𐑇",
+      "lang": "en",
+      "records": 504
+    },
+    "eng-010": {
+      "name": "New zealand english",
+      "lang": "en",
+      "records": 304
+    },
+    "eng-041": {
+      "name": "Indian english",
+      "lang": "en",
+      "records": 36
+    },
+    "eng-085": {
+      "name": "Cockney",
+      "lang": "en",
+      "records": 1
+    },
+    "eng-087": {
+      "name": "Welsh english",
+      "lang": "en",
+      "records": 1
+    },
+    "eng-011": {
+      "name": "Liberian english",
+      "lang": "en",
+      "records": 8
+    },
+    "eng-014": {
+      "name": "Anguillan english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-001": {
+      "name": "Simple english",
+      "lang": "en",
+      "records": 4
+    },
+    "eng-056": {
+      "name": "Namibian english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-053": {
+      "name": "Mauritian english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-026": {
+      "name": "English of dominica",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-031": {
+      "name": "Grenadian english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-046": {
+      "name": "Saint kitts and nevis english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-048": {
+      "name": "Saint lucian english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-051": {
+      "name": "Montserratian english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-080": {
+      "name": "Vincentian english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-033": {
+      "name": "Ghanaian english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-036": {
+      "name": "Gambian english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-044": {
+      "name": "Kenyan english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-049": {
+      "name": "Lesotho english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-054": {
+      "name": "Malawian english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-058": {
+      "name": "Nigerian standard english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-072": {
+      "name": "South sudanese english",
+      "lang": "en",
+      "records": 8
+    },
+    "eng-078": {
+      "name": "Tanzanian english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-079": {
+      "name": "Ugandan english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-083": {
+      "name": "Zambian english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-020": {
+      "name": "Botswanan english",
+      "lang": "en",
+      "records": 7
+    },
+    "eng-013": {
+      "name": "English of antigua and barbuda",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-015": {
+      "name": "American samoan english",
+      "lang": "en",
+      "records": 1
+    },
+    "eng-016": {
+      "name": "Bajan english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-017": {
+      "name": "Burundian english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-018": {
+      "name": "Bermudian english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-019": {
+      "name": "Bahamian english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-021": {
+      "name": "Belizean english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-022": {
+      "name": "Cocossian english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-023": {
+      "name": "Cook islander english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-025": {
+      "name": "Christmas islander english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-028": {
+      "name": "Fijian english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-029": {
+      "name": "Falkland islands english",
+      "lang": "en",
+      "records": 3
+    },
+    "eng-030": {
+      "name": "Micronesian english",
+      "lang": "en",
+      "records": 1
+    },
+    "eng-032": {
+      "name": "Guernsey english",
+      "lang": "en",
+      "records": 4
+    },
+    "eng-035": {
+      "name": "Guamanian english",
+      "lang": "en",
+      "records": 1
+    },
+    "eng-037": {
+      "name": "Guyanese english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-038": {
+      "name": "Hong kong english",
+      "lang": "en",
+      "records": 3
+    },
+    "eng-040": {
+      "name": "Manx english",
+      "lang": "en",
+      "records": 4
+    },
+    "eng-042": {
+      "name": "Jersey english",
+      "lang": "en",
+      "records": 4
+    },
+    "eng-043": {
+      "name": "Jamaican standard english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-045": {
+      "name": "Kiribati english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-047": {
+      "name": "Cayman islander english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-050": {
+      "name": "Marshallese english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-052": {
+      "name": "Maltese english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-055": {
+      "name": "Malaysian english",
+      "lang": "en",
+      "records": 3
+    },
+    "eng-057": {
+      "name": "Norfolk islander english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-059": {
+      "name": "Nauruan english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-060": {
+      "name": "Niuean english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-061": {
+      "name": "Papua new guinean english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-062": {
+      "name": "Philippine english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-063": {
+      "name": "Pakistani english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-064": {
+      "name": "Pitcairn english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-065": {
+      "name": "Palauan english",
+      "lang": "en",
+      "records": 1
+    },
+    "eng-067": {
+      "name": "Solomon islander english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-068": {
+      "name": "Seychellois english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-070": {
+      "name": "Singaporean standard english",
+      "lang": "en",
+      "records": 4
+    },
+    "eng-074": {
+      "name": "Tokelauan english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-075": {
+      "name": "Tongan english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-076": {
+      "name": "Trinidad and tobago standard english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-077": {
+      "name": "Tuvaluan english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-081": {
+      "name": "Vanuatu english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-082": {
+      "name": "Samoan english",
+      "lang": "en",
+      "records": 2
+    },
+    "eng-034": {
+      "name": "Gibraltar english",
+      "lang": "en",
+      "records": 3
+    },
+    "eng-086": {
+      "name": "Scottish standard english",
+      "lang": "en",
+      "records": 1
+    },
+    "eng-088": {
+      "name": "Norfolk",
+      "lang": "en",
+      "records": 1
+    },
+    "kor-004": {
+      "name": "Han’gugŏ",
+      "lang": "ko",
+      "records": 777
+    },
+    "kor-001": {
+      "name": "Hangungmal",
+      "lang": "ko",
+      "records": 5452
+    },
+    "kor-000": {
+      "name": "한국어",
+      "lang": "ko",
+      "records": 180775
+    },
+    "kor-002": {
+      "name": "韓國語",
+      "lang": "ko",
+      "records": 11160
+    },
+    "kor-003": {
+      "name": "조선말",
+      "lang": "ko",
+      "records": 5
+    },
+    "guj-003": {
+      "name": "Kathiwari",
+      "lang": "gu",
+      "records": 1
+    },
+    "guj-001": {
+      "name": "Gujrātī",
+      "lang": "gu",
+      "records": 467
+    },
+    "guj-000": {
+      "name": "ગુજરાતી",
+      "lang": "gu",
+      "records": 74177
+    },
+    "guj-002": {
+      "name": "गुजराती",
+      "lang": "gu",
+      "records": 4132
+    },
+    "fra-000": {
+      "name": "Français",
+      "lang": "fr",
+      "records": 691460
+    },
+    "fra-003": {
+      "name": "Français de belgique",
+      "lang": "fr",
+      "records": 54
+    },
+    "fra-004": {
+      "name": "Poitevin",
+      "lang": "fr",
+      "records": 30
+    },
+    "fra-012": {
+      "name": "Français canadien",
+      "lang": "fr",
+      "records": 492
+    },
+    "fra-006": {
+      "name": "Québécois",
+      "lang": "fr",
+      "records": 1176
+    },
+    "fra-016": {
+      "name": "Français de suisse",
+      "lang": "fr",
+      "records": 28
+    },
+    "fra-009": {
+      "name": "Fra*se",
+      "lang": "fr",
+      "records": 103
+    },
+    "fra-007": {
+      "name": "Bruxellois",
+      "lang": "fr",
+      "records": 323
+    },
+    "fra-002": {
+      "name": "Galo dou ille-e-vilenne",
+      "lang": "fr",
+      "records": 582
+    },
+    "fra-008": {
+      "name": "Suisse romand",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-001": {
+      "name": "Parler yonnais",
+      "lang": "fr",
+      "records": 107
+    },
+    "fra-027": {
+      "name": "Français du luxembourg",
+      "lang": "fr",
+      "records": 4
+    },
+    "fra-028": {
+      "name": "Français marocain",
+      "lang": "fr",
+      "records": 16
+    },
+    "fra-019": {
+      "name": "Français de djibouti",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-031": {
+      "name": "Français de madagascar",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-035": {
+      "name": "Français mauricien",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-046": {
+      "name": "Français tunisien",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-025": {
+      "name": "Français haïtien",
+      "lang": "fr",
+      "records": 31
+    },
+    "fra-005": {
+      "name": "Français du burundi",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-010": {
+      "name": "Français du benin",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-011": {
+      "name": "Français de saint-barthélemy",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-013": {
+      "name": "Français de la république démocratique du congo",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-014": {
+      "name": "Français de la république centrafricaine",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-015": {
+      "name": "Français de la république du congo",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-017": {
+      "name": "Français ivoirien",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-018": {
+      "name": "Français camerounais",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-020": {
+      "name": "Français algérien",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-021": {
+      "name": "Français guyanais",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-022": {
+      "name": "Français de guinée",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-023": {
+      "name": "Français guadeloupéen",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-024": {
+      "name": "Français de guinée équatoriale",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-026": {
+      "name": "Français comorien",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-029": {
+      "name": "Français de monaco",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-030": {
+      "name": "Français de saint-martin",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-032": {
+      "name": "Français malien",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-033": {
+      "name": "Français de martinique",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-034": {
+      "name": "Français mauritanien",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-036": {
+      "name": "Français de nouvelle-calédonie",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-037": {
+      "name": "Français nigérien",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-038": {
+      "name": "Français de polynésie française",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-039": {
+      "name": "Français de la réunion",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-040": {
+      "name": "Français du rwanda",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-041": {
+      "name": "Français seychellois",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-042": {
+      "name": "Français sénégalais",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-043": {
+      "name": "Français de la syrie",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-044": {
+      "name": "Français du tchad",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-045": {
+      "name": "Français togolais",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-047": {
+      "name": "Français du vanuatu",
+      "lang": "fr",
+      "records": 2
+    },
+    "fra-048": {
+      "name": "Français des îles wallis et futuna",
+      "lang": "fr",
+      "records": 1
+    },
+    "fra-049": {
+      "name": "Français de mayotte",
+      "lang": "fr",
+      "records": 1
+    },
+    "jpn-002": {
+      "name": "にほんご",
+      "lang": "ja",
+      "records": 158545
+    },
+    "jpn-001": {
+      "name": "Nihongo",
+      "lang": "ja",
+      "records": 39811
+    },
+    "jpn-000": {
+      "name": "日本語",
+      "lang": "ja",
+      "records": 592264
+    },
+    "jpn-148": {
+      "name": "はちじょうほうげん",
+      "lang": "ja",
+      "records": 130
+    },
+    "jpn-147": {
+      "name": "八丈方言",
+      "lang": "ja",
+      "records": 56
+    },
+    "jpn-131": {
+      "name": "Nagasaki-ben",
+      "lang": "ja",
+      "records": 192
+    },
+    "jpn-143": {
+      "name": "Satsugū hōgen",
+      "lang": "ja",
+      "records": 650
+    },
+    "jpn-016": {
+      "name": "Iwate hōgen",
+      "lang": "ja",
+      "records": 51
+    },
+    "jpn-141": {
+      "name": "薩隅方言",
+      "lang": "ja",
+      "records": 697
+    },
+    "jpn-034": {
+      "name": "Gunma-ben",
+      "lang": "ja",
+      "records": 32
+    },
+    "jpn-074": {
+      "name": "かんさいべん",
+      "lang": "ja",
+      "records": 85
+    },
+    "jpn-105": {
+      "name": "広島弁",
+      "lang": "ja",
+      "records": 44
+    },
+    "jpn-122": {
+      "name": "Awa-ben",
+      "lang": "ja",
+      "records": 25
+    },
+    "jpn-137": {
+      "name": "Ōita-ben",
+      "lang": "ja",
+      "records": 24
+    },
+    "jpn-129": {
+      "name": "長崎弁",
+      "lang": "ja",
+      "records": 217
+    },
+    "jpn-041": {
+      "name": "東京方言",
+      "lang": "ja",
+      "records": 76
+    },
+    "jpn-134": {
+      "name": "Kumamoto-ben",
+      "lang": "ja",
+      "records": 172
+    },
+    "jpn-142": {
+      "name": "さつぐうほうげん",
+      "lang": "ja",
+      "records": 664
+    },
+    "jpn-153": {
+      "name": "Нихонго",
+      "lang": "ja",
+      "records": 73468
+    },
+    "jpn-003": {
+      "name": "Tōkyō hōgen",
+      "lang": "ja",
+      "records": 88
+    },
+    "jpn-006": {
+      "name": "ほっかいどうほうげん",
+      "lang": "ja",
+      "records": 21
+    },
+    "jpn-007": {
+      "name": "Hokkaidō hōgen",
+      "lang": "ja",
+      "records": 21
+    },
+    "jpn-008": {
+      "name": "青森方言",
+      "lang": "ja",
+      "records": 58
+    },
+    "jpn-009": {
+      "name": "あおもりほうげん",
+      "lang": "ja",
+      "records": 59
+    },
+    "jpn-011": {
+      "name": "秋田弁",
+      "lang": "ja",
+      "records": 27
+    },
+    "jpn-012": {
+      "name": "あきたべん",
+      "lang": "ja",
+      "records": 25
+    },
+    "jpn-013": {
+      "name": "Akita-ben",
+      "lang": "ja",
+      "records": 23
+    },
+    "jpn-014": {
+      "name": "岩手方言",
+      "lang": "ja",
+      "records": 63
+    },
+    "jpn-015": {
+      "name": "いわてほうげん",
+      "lang": "ja",
+      "records": 60
+    },
+    "jpn-017": {
+      "name": "山形弁",
+      "lang": "ja",
+      "records": 46
+    },
+    "jpn-018": {
+      "name": "やまがたべん",
+      "lang": "ja",
+      "records": 46
+    },
+    "jpn-019": {
+      "name": "Yamagata-ben",
+      "lang": "ja",
+      "records": 42
+    },
+    "jpn-020": {
+      "name": "宮城方言",
+      "lang": "ja",
+      "records": 35
+    },
+    "jpn-021": {
+      "name": "みやぎほうげん",
+      "lang": "ja",
+      "records": 30
+    },
+    "jpn-022": {
+      "name": "Miyagi hōgen",
+      "lang": "ja",
+      "records": 29
+    },
+    "jpn-023": {
+      "name": "福島方言",
+      "lang": "ja",
+      "records": 66
+    },
+    "jpn-024": {
+      "name": "ふくしまほうげん",
+      "lang": "ja",
+      "records": 67
+    },
+    "jpn-025": {
+      "name": "Fukushima hōgen",
+      "lang": "ja",
+      "records": 56
+    },
+    "jpn-026": {
+      "name": "茨城弁",
+      "lang": "ja",
+      "records": 35
+    },
+    "jpn-027": {
+      "name": "いばらきべん",
+      "lang": "ja",
+      "records": 36
+    },
+    "jpn-028": {
+      "name": "Ibaraki-ben",
+      "lang": "ja",
+      "records": 25
+    },
+    "jpn-029": {
+      "name": "栃木弁",
+      "lang": "ja",
+      "records": 37
+    },
+    "jpn-030": {
+      "name": "とちぎべん",
+      "lang": "ja",
+      "records": 34
+    },
+    "jpn-031": {
+      "name": "Tochigi-ben",
+      "lang": "ja",
+      "records": 27
+    },
+    "jpn-032": {
+      "name": "群馬弁",
+      "lang": "ja",
+      "records": 43
+    },
+    "jpn-033": {
+      "name": "ぐんまべん",
+      "lang": "ja",
+      "records": 41
+    },
+    "jpn-035": {
+      "name": "埼玉弁",
+      "lang": "ja",
+      "records": 29
+    },
+    "jpn-036": {
+      "name": "さいたまべん",
+      "lang": "ja",
+      "records": 26
+    },
+    "jpn-037": {
+      "name": "Saitama-ben",
+      "lang": "ja",
+      "records": 19
+    },
+    "jpn-038": {
+      "name": "千葉弁",
+      "lang": "ja",
+      "records": 38
+    },
+    "jpn-039": {
+      "name": "ちばべん",
+      "lang": "ja",
+      "records": 35
+    },
+    "jpn-040": {
+      "name": "Chiba-ben",
+      "lang": "ja",
+      "records": 26
+    },
+    "jpn-042": {
+      "name": "とうきょうほうげん",
+      "lang": "ja",
+      "records": 74
+    },
+    "jpn-043": {
+      "name": "神奈川方言",
+      "lang": "ja",
+      "records": 47
+    },
+    "jpn-044": {
+      "name": "かながわほうげん",
+      "lang": "ja",
+      "records": 44
+    },
+    "jpn-045": {
+      "name": "Kanagawa hōgen",
+      "lang": "ja",
+      "records": 36
+    },
+    "jpn-046": {
+      "name": "石川弁",
+      "lang": "ja",
+      "records": 16
+    },
+    "jpn-047": {
+      "name": "いしかわべん",
+      "lang": "ja",
+      "records": 17
+    },
+    "jpn-048": {
+      "name": "Ishikawa-ben",
+      "lang": "ja",
+      "records": 15
+    },
+    "jpn-049": {
+      "name": "富山弁",
+      "lang": "ja",
+      "records": 73
+    },
+    "jpn-050": {
+      "name": "とやまべん",
+      "lang": "ja",
+      "records": 71
+    },
+    "jpn-051": {
+      "name": "Toyama-ben",
+      "lang": "ja",
+      "records": 63
+    },
+    "jpn-052": {
+      "name": "福井弁",
+      "lang": "ja",
+      "records": 23
+    },
+    "jpn-053": {
+      "name": "ふくいべん",
+      "lang": "ja",
+      "records": 22
+    },
+    "jpn-054": {
+      "name": "Fukui-ben",
+      "lang": "ja",
+      "records": 21
+    },
+    "jpn-055": {
+      "name": "長野方言",
+      "lang": "ja",
+      "records": 32
+    },
+    "jpn-056": {
+      "name": "ながのほうげん",
+      "lang": "ja",
+      "records": 30
+    },
+    "jpn-057": {
+      "name": "Nagano hōgen",
+      "lang": "ja",
+      "records": 29
+    },
+    "jpn-058": {
+      "name": "甲州弁",
+      "lang": "ja",
+      "records": 20
+    },
+    "jpn-059": {
+      "name": "こうしゅうべん",
+      "lang": "ja",
+      "records": 16
+    },
+    "jpn-060": {
+      "name": "Kōshū-ben",
+      "lang": "ja",
+      "records": 15
+    },
+    "jpn-061": {
+      "name": "静岡弁",
+      "lang": "ja",
+      "records": 32
+    },
+    "jpn-062": {
+      "name": "しずおかべん",
+      "lang": "ja",
+      "records": 30
+    },
+    "jpn-063": {
+      "name": "Shizuoka-ben",
+      "lang": "ja",
+      "records": 28
+    },
+    "jpn-064": {
+      "name": "新潟弁",
+      "lang": "ja",
+      "records": 28
+    },
+    "jpn-065": {
+      "name": "にいがたべん",
+      "lang": "ja",
+      "records": 31
+    },
+    "jpn-066": {
+      "name": "Niigata-ben",
+      "lang": "ja",
+      "records": 25
+    },
+    "jpn-067": {
+      "name": "美濃弁",
+      "lang": "ja",
+      "records": 21
+    },
+    "jpn-068": {
+      "name": "みのべん",
+      "lang": "ja",
+      "records": 17
+    },
+    "jpn-069": {
+      "name": "Mino-ben",
+      "lang": "ja",
+      "records": 14
+    },
+    "jpn-070": {
+      "name": "愛知弁",
+      "lang": "ja",
+      "records": 28
+    },
+    "jpn-071": {
+      "name": "あいちべん",
+      "lang": "ja",
+      "records": 29
+    },
+    "jpn-072": {
+      "name": "Aichi-ben",
+      "lang": "ja",
+      "records": 25
+    },
+    "jpn-073": {
+      "name": "関西弁",
+      "lang": "ja",
+      "records": 95
+    },
+    "jpn-075": {
+      "name": "Kansai-ben",
+      "lang": "ja",
+      "records": 63
+    },
+    "jpn-076": {
+      "name": "三重弁",
+      "lang": "ja",
+      "records": 9
+    },
+    "jpn-077": {
+      "name": "みえべん",
+      "lang": "ja",
+      "records": 10
+    },
+    "jpn-078": {
+      "name": "Mie-ben",
+      "lang": "ja",
+      "records": 8
+    },
+    "jpn-079": {
+      "name": "神戸弁",
+      "lang": "ja",
+      "records": 18
+    },
+    "jpn-080": {
+      "name": "こうべべん",
+      "lang": "ja",
+      "records": 22
+    },
+    "jpn-081": {
+      "name": "Kōbe-ben",
+      "lang": "ja",
+      "records": 18
+    },
+    "jpn-082": {
+      "name": "京言葉",
+      "lang": "ja",
+      "records": 20
+    },
+    "jpn-083": {
+      "name": "きょうことば",
+      "lang": "ja",
+      "records": 21
+    },
+    "jpn-084": {
+      "name": "近江弁",
+      "lang": "ja",
+      "records": 17
+    },
+    "jpn-085": {
+      "name": "おうみべん",
+      "lang": "ja",
+      "records": 16
+    },
+    "jpn-086": {
+      "name": "Oumi-ben",
+      "lang": "ja",
+      "records": 14
+    },
+    "jpn-087": {
+      "name": "大阪弁",
+      "lang": "ja",
+      "records": 35
+    },
+    "jpn-088": {
+      "name": "おおさかべん",
+      "lang": "ja",
+      "records": 37
+    },
+    "jpn-089": {
+      "name": "Ōsaka-ben",
+      "lang": "ja",
+      "records": 34
+    },
+    "jpn-090": {
+      "name": "奈良弁",
+      "lang": "ja",
+      "records": 9
+    },
+    "jpn-091": {
+      "name": "ならべん",
+      "lang": "ja",
+      "records": 10
+    },
+    "jpn-092": {
+      "name": "Nara-ben",
+      "lang": "ja",
+      "records": 9
+    },
+    "jpn-093": {
+      "name": "紀州弁",
+      "lang": "ja",
+      "records": 22
+    },
+    "jpn-094": {
+      "name": "きしゅうべん",
+      "lang": "ja",
+      "records": 25
+    },
+    "jpn-095": {
+      "name": "Kishū-ben",
+      "lang": "ja",
+      "records": 22
+    },
+    "jpn-096": {
+      "name": "山口弁",
+      "lang": "ja",
+      "records": 29
+    },
+    "jpn-097": {
+      "name": "やまぐちべん",
+      "lang": "ja",
+      "records": 28
+    },
+    "jpn-098": {
+      "name": "Yamaguchi-ben",
+      "lang": "ja",
+      "records": 26
+    },
+    "jpn-099": {
+      "name": "島根弁",
+      "lang": "ja",
+      "records": 16
+    },
+    "jpn-100": {
+      "name": "しまねべん",
+      "lang": "ja",
+      "records": 17
+    },
+    "jpn-101": {
+      "name": "Shimane-ben",
+      "lang": "ja",
+      "records": 14
+    },
+    "jpn-102": {
+      "name": "鳥取弁",
+      "lang": "ja",
+      "records": 45
+    },
+    "jpn-103": {
+      "name": "とっとりべん",
+      "lang": "ja",
+      "records": 46
+    },
+    "jpn-104": {
+      "name": "Tottori-ben",
+      "lang": "ja",
+      "records": 37
+    },
+    "jpn-106": {
+      "name": "ひろしまべん",
+      "lang": "ja",
+      "records": 49
+    },
+    "jpn-107": {
+      "name": "Hiroshima-ben",
+      "lang": "ja",
+      "records": 41
+    },
+    "jpn-108": {
+      "name": "岡山弁",
+      "lang": "ja",
+      "records": 37
+    },
+    "jpn-109": {
+      "name": "おかやまべん",
+      "lang": "ja",
+      "records": 38
+    },
+    "jpn-110": {
+      "name": "Okayama-ben",
+      "lang": "ja",
+      "records": 32
+    },
+    "jpn-111": {
+      "name": "伊予弁",
+      "lang": "ja",
+      "records": 26
+    },
+    "jpn-112": {
+      "name": "いよべん",
+      "lang": "ja",
+      "records": 24
+    },
+    "jpn-113": {
+      "name": "Iyo-ben",
+      "lang": "ja",
+      "records": 22
+    },
+    "jpn-114": {
+      "name": "讃岐弁",
+      "lang": "ja",
+      "records": 38
+    },
+    "jpn-115": {
+      "name": "さぬきべん",
+      "lang": "ja",
+      "records": 35
+    },
+    "jpn-116": {
+      "name": "Sanuki-ben",
+      "lang": "ja",
+      "records": 33
+    },
+    "jpn-117": {
+      "name": "土佐弁",
+      "lang": "ja",
+      "records": 30
+    },
+    "jpn-118": {
+      "name": "とさべん",
+      "lang": "ja",
+      "records": 28
+    },
+    "jpn-119": {
+      "name": "Tosa-ben",
+      "lang": "ja",
+      "records": 27
+    },
+    "jpn-120": {
+      "name": "阿波弁",
+      "lang": "ja",
+      "records": 26
+    },
+    "jpn-121": {
+      "name": "あわべん",
+      "lang": "ja",
+      "records": 27
+    },
+    "jpn-123": {
+      "name": "博多弁",
+      "lang": "ja",
+      "records": 68
+    },
+    "jpn-124": {
+      "name": "はかたべん",
+      "lang": "ja",
+      "records": 64
+    },
+    "jpn-125": {
+      "name": "Hakata-ben",
+      "lang": "ja",
+      "records": 56
+    },
+    "jpn-126": {
+      "name": "佐賀弁",
+      "lang": "ja",
+      "records": 84
+    },
+    "jpn-127": {
+      "name": "さがべん",
+      "lang": "ja",
+      "records": 82
+    },
+    "jpn-128": {
+      "name": "Saga-ben",
+      "lang": "ja",
+      "records": 75
+    },
+    "jpn-130": {
+      "name": "ながさきべん",
+      "lang": "ja",
+      "records": 201
+    },
+    "jpn-132": {
+      "name": "熊本弁",
+      "lang": "ja",
+      "records": 191
+    },
+    "jpn-133": {
+      "name": "くまもとべん",
+      "lang": "ja",
+      "records": 176
+    },
+    "jpn-135": {
+      "name": "大分弁",
+      "lang": "ja",
+      "records": 27
+    },
+    "jpn-136": {
+      "name": "おおいたべん",
+      "lang": "ja",
+      "records": 31
+    },
+    "jpn-138": {
+      "name": "宮崎弁",
+      "lang": "ja",
+      "records": 180
+    },
+    "jpn-139": {
+      "name": "みやざきべん",
+      "lang": "ja",
+      "records": 175
+    },
+    "jpn-140": {
+      "name": "Miyazaki-ben",
+      "lang": "ja",
+      "records": 169
+    },
+    "jpn-144": {
+      "name": "沖縄大和口",
+      "lang": "ja",
+      "records": 38
+    },
+    "jpn-145": {
+      "name": "ウチナーヤマトゥグチ",
+      "lang": "ja",
+      "records": 39
+    },
+    "jpn-146": {
+      "name": "Uchinaa yamatuguchi",
+      "lang": "ja",
+      "records": 31
+    },
+    "jpn-149": {
+      "name": "Hachijō hōgen",
+      "lang": "ja",
+      "records": 42
+    },
+    "jpn-150": {
+      "name": "小笠原方言",
+      "lang": "ja",
+      "records": 10
+    },
+    "jpn-151": {
+      "name": "おがさわらほうげん",
+      "lang": "ja",
+      "records": 9
+    },
+    "jpn-152": {
+      "name": "Ogasawara hōgen",
+      "lang": "ja",
+      "records": 9
+    },
+    "jpn-010": {
+      "name": "Aomori hōgen",
+      "lang": "ja",
+      "records": 58
+    },
+    "jpn-004": {
+      "name": "Kyōkotoba",
+      "lang": "ja",
+      "records": 57
+    },
+    "jpn-005": {
+      "name": "北海道方言",
+      "lang": "ja",
+      "records": 25
+    },
+    "ita-000": {
+      "name": "Italiano",
+      "lang": "it",
+      "records": 488180
+    },
+    "ita-003": {
+      "name": "Ternano",
+      "lang": "it",
+      "records": 1446
+    },
+    "ita-002": {
+      "name": "Santostefanese",
+      "lang": "it",
+      "records": 1159
+    },
+    "ita-004": {
+      "name": "Aretino",
+      "lang": "it",
+      "records": 497
+    },
+    "ita-005": {
+      "name": "Aretino antico",
+      "lang": "it",
+      "records": 467
+    },
+    "ita-009": {
+      "name": "Svizzera italiana",
+      "lang": "it",
+      "records": 17
+    },
+    "ita-008": {
+      "name": "Maceratese",
+      "lang": "it",
+      "records": 325
+    },
+    "ita-001": {
+      "name": "Fulginate",
+      "lang": "it",
+      "records": 247
+    },
+    "ita-006": {
+      "name": "Dialetto umbro",
+      "lang": "it",
+      "records": 11
+    },
+    "ita-007": {
+      "name": "Pramsân",
+      "lang": "it",
+      "records": 1
+    },
+    "spa-000": {
+      "name": "Español",
+      "lang": "es",
+      "records": 561304
+    },
+    "spa-036": {
+      "name": "Español latinoamericano",
+      "lang": "es",
+      "records": 1131
+    },
+    "spa-009": {
+      "name": "Español colombiano",
+      "lang": "es",
+      "records": 4857
+    },
+    "spa-011": {
+      "name": "Español dominicano",
+      "lang": "es",
+      "records": 364
+    },
+    "spa-012": {
+      "name": "Español ecuatoriano",
+      "lang": "es",
+      "records": 1619
+    },
+    "spa-018": {
+      "name": "Español panameño",
+      "lang": "es",
+      "records": 374
+    },
+    "spa-005": {
+      "name": "Castellano de la argentina",
+      "lang": "es",
+      "records": 1315
+    },
+    "spa-006": {
+      "name": "Castellano boliviano",
+      "lang": "es",
+      "records": 302
+    },
+    "spa-016": {
+      "name": "Español mexicano",
+      "lang": "es",
+      "records": 5915
+    },
+    "spa-024": {
+      "name": "Español estadounidense",
+      "lang": "es",
+      "records": 300
+    },
+    "spa-015": {
+      "name": "Español hondureño",
+      "lang": "es",
+      "records": 3064
+    },
+    "spa-017": {
+      "name": "Español nicaragüense",
+      "lang": "es",
+      "records": 472
+    },
+    "spa-021": {
+      "name": "Español puertorriqueño",
+      "lang": "es",
+      "records": 453
+    },
+    "spa-022": {
+      "name": "Español salvadoreño",
+      "lang": "es",
+      "records": 3479
+    },
+    "spa-008": {
+      "name": "Castellano chileno",
+      "lang": "es",
+      "records": 1397
+    },
+    "spa-013": {
+      "name": "Español de españa",
+      "lang": "es",
+      "records": 3116
+    },
+    "spa-014": {
+      "name": "Español guatemalteco",
+      "lang": "es",
+      "records": 800
+    },
+    "spa-020": {
+      "name": "Castellano peruano",
+      "lang": "es",
+      "records": 1010
+    },
+    "spa-025": {
+      "name": "Castellano venezolano",
+      "lang": "es",
+      "records": 3101
+    },
+    "spa-019": {
+      "name": "Castellano paraguayo",
+      "lang": "es",
+      "records": 282
+    },
+    "spa-003": {
+      "name": "Castellano costarricense",
+      "lang": "es",
+      "records": 687
+    },
+    "spa-033": {
+      "name": "Castellano",
+      "lang": "es",
+      "records": 8
+    },
+    "spa-039": {
+      "name": "Español medio",
+      "lang": "es",
+      "records": 1
+    },
+    "spa-027": {
+      "name": "Español paisa",
+      "lang": "es",
+      "records": 617
+    },
+    "spa-002": {
+      "name": "Espanyol",
+      "lang": "es",
+      "records": 120
+    },
+    "spa-001": {
+      "name": "Isleño",
+      "lang": "es",
+      "records": 2
+    },
+    "spa-004": {
+      "name": "Rio platense",
+      "lang": "es",
+      "records": 1
+    },
+    "spa-007": {
+      "name": "Español de canarias",
+      "lang": "es",
+      "records": 138
+    },
+    "spa-026": {
+      "name": "Lunfardo",
+      "lang": "es",
+      "records": 23
+    },
+    "spa-023": {
+      "name": "Español uruguayo",
+      "lang": "es",
+      "records": 197
+    },
+    "spa-010": {
+      "name": "Español cubano",
+      "lang": "es",
+      "records": 715
+    },
+    "spa-037": {
+      "name": "Español de guinea ecuatorial",
+      "lang": "es",
+      "records": 2
+    },
+    "spa-028": {
+      "name": "Español bogotano",
+      "lang": "es",
+      "records": 106
+    },
+    "spa-030": {
+      "name": "Español vallecaucano",
+      "lang": "es",
+      "records": 1
+    },
+    "spa-031": {
+      "name": "Español santandereano",
+      "lang": "es",
+      "records": 4
+    },
+    "spa-029": {
+      "name": "Español costeño",
+      "lang": "es",
+      "records": 219
+    },
+    "spa-034": {
+      "name": "Murciano",
+      "lang": "es",
+      "records": 28
+    },
+    "spa-035": {
+      "name": "Valenciano",
+      "lang": "es",
+      "records": 2
+    },
+    "spa-032": {
+      "name": "Andaluz",
+      "lang": "es",
+      "records": 12
+    },
+    "spa-038": {
+      "name": "Español filipino",
+      "lang": "es",
+      "records": 2
+    },
+    "glg-000": {
+      "name": "Galego",
+      "lang": "gl",
+      "records": 77408
+    },
+    "swe-000": {
+      "name": "Svenska",
+      "lang": "sv",
+      "records": 201758
+    },
+    "swe-001": {
+      "name": "Fornsvenska",
+      "lang": "sv",
+      "records": 965
+    },
+    "swe-002": {
+      "name": "Dalmål",
+      "lang": "sv",
+      "records": 14
+    },
+    "swe-003": {
+      "name": "Finlandssvenska",
+      "lang": "sv",
+      "records": 10
+    },
+    "swe-005": {
+      "name": "Skånska",
+      "lang": "sv",
+      "records": 1
+    },
+    "swe-004": {
+      "name": "Åländska",
+      "lang": "sv",
+      "records": 1
+    },
+    "npi-000": {
+      "name": "नेपाली",
+      "lang": "ne",
+      "records": 24419
+    },
+    "npi-001": {
+      "name": "Nepali",
+      "lang": "ne",
+      "records": 430
+    },
+    "npi-002": {
+      "name": "भारतकी नेपाली",
+      "lang": "ne",
+      "records": 2
+    },
+    "slk-000": {
+      "name": "Slovenčina",
+      "lang": "sk",
+      "records": 128072
+    },
+    "slk-003": {
+      "name": "Banskoštiavnicko-slovenský",
+      "lang": "sk",
+      "records": 344
+    },
+    "slk-001": {
+      "name": "Západoslovenské nárečia",
+      "lang": "sk",
+      "records": 11
+    },
+    "slk-002": {
+      "name": "Východoslovenské nárečia",
+      "lang": "sk",
+      "records": 11
+    },
+    "cat-000": {
+      "name": "Català",
+      "lang": "ca",
+      "records": 153456
+    },
+    "cat-001": {
+      "name": "Valencià",
+      "lang": "ca",
+      "records": 11
+    },
+    "tur-000": {
+      "name": "Türkçe",
+      "lang": "tr",
+      "records": 242633
+    },
+    "tur-001": {
+      "name": "Турецкий язык",
+      "lang": "tr",
+      "records": 4
+    },
+    "tur-002": {
+      "name": "Tirkce",
+      "lang": "tr",
+      "records": 87
+    },
+    "tur-003": {
+      "name": "Kıbrıs türkçesi",
+      "lang": "tr",
+      "records": 1
+    },
+    "pol-000": {
+      "name": "Polski",
+      "lang": "pl",
+      "records": 287814
+    },
+    "pol-001": {
+      "name": "Język staropolski",
+      "lang": "pl",
+      "records": 2
+    },
+    "hun-000": {
+      "name": "Magyar",
+      "lang": "hu",
+      "records": 256883
+    },
+    "hun-002": {
+      "name": "Matyar",
+      "lang": "hu",
+      "records": 102
+    },
+    "hun-001": {
+      "name": "Csango",
+      "lang": "hu",
+      "records": 40
+    },
+    "hun-003": {
+      "name": "Венгерский яэык",
+      "lang": "hu",
+      "records": 6
+    },
+    "nld-000": {
+      "name": "Nederlands",
+      "lang": "nl",
+      "records": 284056
+    },
+    "nld-007": {
+      "name": "Nederlands op sint maarten",
+      "lang": "nl",
+      "records": 2
+    },
+    "nld-001": {
+      "name": "Brabants",
+      "lang": "nl",
+      "records": 43
+    },
+    "nld-005": {
+      "name": "Curaçaos-nederlands",
+      "lang": "nl",
+      "records": 2
+    },
+    "nld-006": {
+      "name": "Surinaams-nederlands",
+      "lang": "nl",
+      "records": 2
+    },
+    "nld-002": {
+      "name": "Arubaans-nederlands",
+      "lang": "nl",
+      "records": 2
+    },
+    "nld-003": {
+      "name": "Belgisch-nederlands",
+      "lang": "nl",
+      "records": 4
+    },
+    "nld-004": {
+      "name": "Caribisch-nederlands",
+      "lang": "nl",
+      "records": 2
+    },
+    "azj-000": {
+      "name": "Azərbaycanca",
+      "lang": "az",
+      "records": 25612
+    },
+    "azj-001": {
+      "name": "Азәрбајҹан дили",
+      "lang": "az",
+      "records": 8477
+    },
+    "azj-003": {
+      "name": "Терекеме",
+      "lang": "az",
+      "records": 1244
+    },
+    "azj-004": {
+      "name": "آذربایجانی",
+      "lang": "az",
+      "records": 51
+    },
+    "azj-002": {
+      "name": "Tərəkəməcə",
+      "lang": "az",
+      "records": 1
+    },
+    "azj-005": {
+      "name": "Азәрбајҹан азәрбајҹанҹа",
+      "lang": "az",
+      "records": 1
+    },
+    "azj-006": {
+      "name": "Azərbaycan azərbaycanca",
+      "lang": "az",
+      "records": 1
+    },
+    "dan-000": {
+      "name": "Dansk",
+      "lang": "da",
+      "records": 120467
+    },
+    "dan-001": {
+      "name": "Borrinjholmsk",
+      "lang": "da",
+      "records": 90
+    },
+    "rus-000": {
+      "name": "Русский",
+      "lang": "ru",
+      "records": 1203339
+    },
+    "rus-001": {
+      "name": "Russkij",
+      "lang": "ru",
+      "records": 12559
+    },
+    "rus-003": {
+      "name": "Ninilchik russian",
+      "lang": "ru",
+      "records": 50
+    },
+    "rus-006": {
+      "name": "Русский язык в казахстане",
+      "lang": "ru",
+      "records": 2
+    },
+    "rus-004": {
+      "name": "Русский язык в белоруссии",
+      "lang": "ru",
+      "records": 3
+    },
+    "rus-005": {
+      "name": "Русский язык в киргизии",
+      "lang": "ru",
+      "records": 2
+    },
+    "rus-007": {
+      "name": "Русский язык в молдавии",
+      "lang": "ru",
+      "records": 2
+    },
+    "rus-008": {
+      "name": "Русский язык на украине",
+      "lang": "ru",
+      "records": 12
+    },
+    "rus-002": {
+      "name": "Казачий говор",
+      "lang": "ru",
+      "records": 1
+    },
+    "rus-009": {
+      "name": "Русскій",
+      "lang": "ru",
+      "records": 1
+    },
+    "nor-002": {
+      "name": "Norsk",
+      "lang": "no",
+      "records": 1
+    },
+    "nor-000": {
+      "name": "Gjesdal-dialekt",
+      "lang": "no",
+      "records": 35
+    },
+    "nor-001": {
+      "name": "Sandnes-dialekt",
+      "lang": "no",
+      "records": 35
+    },
+    "kat-003": {
+      "name": "Ⴕⴀⴐⴇⴓⴊⴈ",
+      "lang": "ka",
+      "records": 1
+    },
+    "kat-004": {
+      "name": "Ⴕⴀⴐⴇⴓⴊⴈ",
+      "lang": "ka",
+      "records": 1
+    },
+    "kat-001": {
+      "name": "Kartuli",
+      "lang": "ka",
+      "records": 1003
+    },
+    "kat-000": {
+      "name": "ქართული",
+      "lang": "ka",
+      "records": 39926
+    },
+    "kat-002": {
+      "name": "Грузинский язык",
+      "lang": "ka",
+      "records": 2
+    },
+    "arb-032": {
+      "name": "العَرَبِيَّة",
+      "lang": "ar",
+      "records": 4
+    },
+    "arb-000": {
+      "name": "العربية",
+      "lang": "ar",
+      "records": 278317
+    },
+    "arb-002": {
+      "name": "Al-ʿarabīyyah",
+      "lang": "ar",
+      "records": 273
+    },
+    "arb-001": {
+      "name": "Classical arabic—asjp",
+      "lang": "ar",
+      "records": 1134
+    },
+    "arb-019": {
+      "name": "العربية الفصحى في موريتانيا",
+      "lang": "ar",
+      "records": 27
+    },
+    "arb-007": {
+      "name": "العربية الفصحى في الجزائر",
+      "lang": "ar",
+      "records": 22
+    },
+    "arb-016": {
+      "name": "العربية الفصحى في لبنان",
+      "lang": "ar",
+      "records": 23
+    },
+    "arb-017": {
+      "name": "العربية الفصحى في ليبيا",
+      "lang": "ar",
+      "records": 6
+    },
+    "arb-018": {
+      "name": "العربية الفصحى في المغرب",
+      "lang": "ar",
+      "records": 26
+    },
+    "arb-029": {
+      "name": "العربية الفصحى في تونس",
+      "lang": "ar",
+      "records": 22
+    },
+    "arb-006": {
+      "name": "العربية الفصحى في جيبوتي",
+      "lang": "ar",
+      "records": 2
+    },
+    "arb-004": {
+      "name": "العربية الفصحى في المتحدة العربية الإمارات",
+      "lang": "ar",
+      "records": 9
+    },
+    "arb-005": {
+      "name": "العربية الفصحى في البحرين",
+      "lang": "ar",
+      "records": 1
+    },
+    "arb-008": {
+      "name": "العربية الفصحى في مصر",
+      "lang": "ar",
+      "records": 2
+    },
+    "arb-009": {
+      "name": "العربية الفصحى في الصحراء الغربية",
+      "lang": "ar",
+      "records": 1
+    },
+    "arb-010": {
+      "name": "العربية الفصحى في إرتريا",
+      "lang": "ar",
+      "records": 2
+    },
+    "arb-011": {
+      "name": "العربية الفصحى في إسرائيل",
+      "lang": "ar",
+      "records": 1
+    },
+    "arb-012": {
+      "name": "العربية الفصحى في العراق",
+      "lang": "ar",
+      "records": 21
+    },
+    "arb-013": {
+      "name": "العربية الفصحى في الأردن",
+      "lang": "ar",
+      "records": 20
+    },
+    "arb-014": {
+      "name": "العربية الفصحى في جزر القمر",
+      "lang": "ar",
+      "records": 1
+    },
+    "arb-015": {
+      "name": "العربية الفصحى في الكويت",
+      "lang": "ar",
+      "records": 1
+    },
+    "arb-020": {
+      "name": "العربية الفصحى في عمان",
+      "lang": "ar",
+      "records": 1
+    },
+    "arb-021": {
+      "name": "العربية الفصحى في فلسطين",
+      "lang": "ar",
+      "records": 20
+    },
+    "arb-022": {
+      "name": "العربية الفصحى في قطر",
+      "lang": "ar",
+      "records": 1
+    },
+    "arb-023": {
+      "name": "العربية الفصحى في السعودية",
+      "lang": "ar",
+      "records": 6
+    },
+    "arb-024": {
+      "name": "العربية الفصحى في السودان",
+      "lang": "ar",
+      "records": 1
+    },
+    "arb-025": {
+      "name": "العربية الفصحى في الصومال",
+      "lang": "ar",
+      "records": 2
+    },
+    "arb-026": {
+      "name": "العربية الفصحى في جنوب السودان",
+      "lang": "ar",
+      "records": 3
+    },
+    "arb-027": {
+      "name": "العربية الفصحى في سوريا",
+      "lang": "ar",
+      "records": 20
+    },
+    "arb-028": {
+      "name": "العربية الفصحى في تشاد",
+      "lang": "ar",
+      "records": 1
+    },
+    "arb-030": {
+      "name": "العربية الفصحى في اليمن",
+      "lang": "ar",
+      "records": 1
+    },
+    "arb-003": {
+      "name": "Арабский язык",
+      "lang": "ar",
+      "records": 5
+    },
+    "arb-033": {
+      "name": "العربية الفصحى في فلسطين",
+      "lang": "ar",
+      "records": 1
+    },
+    "ell-003": {
+      "name": "Ellinika",
+      "lang": "el",
+      "records": 5941
+    },
+    "ell-007": {
+      "name": "Kypriaká",
+      "lang": "el",
+      "records": 10
+    },
+    "ell-001": {
+      "name": "Καθαρεύουσα",
+      "lang": "el",
+      "records": 101
+    },
+    "ell-000": {
+      "name": "Ελληνικά",
+      "lang": "el",
+      "records": 132719
+    },
+    "ell-004": {
+      "name": "Griko",
+      "lang": "el",
+      "records": 8
+    },
+    "ell-005": {
+      "name": "Katharevousa",
+      "lang": "el",
+      "records": 1
+    },
+    "ell-002": {
+      "name": "Κυπριακά",
+      "lang": "el",
+      "records": 1
+    },
+    "ell-006": {
+      "name": "Руме́йку гло́са",
+      "lang": "el",
+      "records": 1
+    },
+    "ell-008": {
+      "name": "Ἑλληνικά",
+      "lang": "el",
+      "records": 103
+    },
+    "bul-002": {
+      "name": "Pomaški ezik",
+      "lang": "bg",
+      "records": 12
+    },
+    "bul-000": {
+      "name": "Български",
+      "lang": "bg",
+      "records": 95088
+    },
+    "bul-001": {
+      "name": "Bălgarski ezik",
+      "lang": "bg",
+      "records": 5918
+    },
+    "mya-003": {
+      "name": "Myanmarhcar",
+      "lang": "my",
+      "records": 10
+    },
+    "mya-001": {
+      "name": "Myanma bhasa",
+      "lang": "my",
+      "records": 138
+    },
+    "mya-000": {
+      "name": "မြန်မာဘာသာ",
+      "lang": "my",
+      "records": 5424
+    },
+    "mya-002": {
+      "name": "Rangoon",
+      "lang": "my",
+      "records": 1
+    },
+    "ukr-001": {
+      "name": "Latynytsia",
+      "lang": "uk",
+      "records": 2201
+    },
+    "ukr-000": {
+      "name": "Українська",
+      "lang": "uk",
+      "records": 78994
+    },
+    "hin-001": {
+      "name": "Hindustānī",
+      "lang": "hi",
+      "records": 12
+    },
+    "hin-000": {
+      "name": "हिन्दी",
+      "lang": "hi",
+      "records": 264548
+    },
+    "hin-002": {
+      "name": "Hindi",
+      "lang": "hi",
+      "records": 948
+    },
+    "hin-004": {
+      "name": "Himxi",
+      "lang": "hi",
+      "records": 12373
+    },
+    "hin-005": {
+      "name": "Ahirwadi",
+      "lang": "hi",
+      "records": 1
+    },
+    "hin-003": {
+      "name": "Bhopali-rpura",
+      "lang": "hi",
+      "records": 1
+    },
+    "pan-001": {
+      "name": "Panjābī",
+      "lang": "pa",
+      "records": 229
+    },
+    "pan-000": {
+      "name": "ਪੰਜਾਬੀ",
+      "lang": "pa",
+      "records": 43140
+    },
+    "pan-002": {
+      "name": "پنجابی",
+      "lang": "pa",
+      "records": 208
+    },
+    "ben-001": {
+      "name": "Bangla",
+      "lang": "bn",
+      "records": 215
+    },
+    "ben-000": {
+      "name": "বাংলা",
+      "lang": "bn",
+      "records": 72094
+    },
+    "ben-003": {
+      "name": "বাংলাদেশী বাংলা",
+      "lang": "bn",
+      "records": 1
+    },
+    "ben-002": {
+      "name": "ভারতীয় বাংলা",
+      "lang": "bn",
+      "records": 5
+    },
+    "tel-001": {
+      "name": "Telugu",
+      "lang": "te",
+      "records": 265
+    },
+    "tel-000": {
+      "name": "తెలుగు",
+      "lang": "te",
+      "records": 107643
+    },
+    "tam-002": {
+      "name": "Tamiḻ",
+      "lang": "ta",
+      "records": 376
+    },
+    "tam-000": {
+      "name": "தமிழ்",
+      "lang": "ta",
+      "records": 135802
+    },
+    "tam-007": {
+      "name": "Tamiʟ",
+      "lang": "ta",
+      "records": 1
+    },
+    "tam-003": {
+      "name": "Koṭuntamiḻ",
+      "lang": "ta",
+      "records": 11
+    },
+    "tam-004": {
+      "name": "இலங்கைத் தமிழ்",
+      "lang": "ta",
+      "records": 2
+    },
+    "tam-005": {
+      "name": "மலேசியத் தமிழ்",
+      "lang": "ta",
+      "records": 6
+    },
+    "tam-006": {
+      "name": "சிங்கப்பூர் தமிழ்",
+      "lang": "ta",
+      "records": 7
+    },
+    "tam-001": {
+      "name": "கொடுந்தமிழ்",
+      "lang": "ta",
+      "records": 1
+    },
+    "eus-001": {
+      "name": "Aitzineuskara",
+      "lang": "eu",
+      "records": 9
+    },
+    "eus-000": {
+      "name": "Euskara",
+      "lang": "eu",
+      "records": 64985
+    },
+    "eus-002": {
+      "name": "'eüṣkara",
+      "lang": "eu",
+      "records": 1375
+    },
+    "heb-001": {
+      "name": "Iso 259-3",
+      "lang": "he",
+      "records": 819
+    },
+    "heb-000": {
+      "name": "עברית",
+      "lang": "he",
+      "records": 126955
+    },
+    "heb-003": {
+      "name": "עִברִית",
+      "lang": "he",
+      "records": 7364
+    },
+    "heb-002": {
+      "name": "Ivrit",
+      "lang": "he",
+      "records": 1491
+    },
+    "swh-001": {
+      "name": "Pemba",
+      "lang": "sw",
+      "records": 37
+    },
+    "swh-000": {
+      "name": "Kiswahili",
+      "lang": "sw",
+      "records": 64753
+    },
+    "swh-009": {
+      "name": "Vumba swahili",
+      "lang": "sw",
+      "records": 32
+    },
+    "swh-008": {
+      "name": "Tikuu swahili",
+      "lang": "sw",
+      "records": 32
+    },
+    "swh-007": {
+      "name": "Pate swahili",
+      "lang": "sw",
+      "records": 32
+    },
+    "swh-006": {
+      "name": "Mvita swahili",
+      "lang": "sw",
+      "records": 32
+    },
+    "swh-005": {
+      "name": "Makunduchi swahili",
+      "lang": "sw",
+      "records": 33
+    },
+    "swh-004": {
+      "name": "Chirazi swahili",
+      "lang": "sw",
+      "records": 32
+    },
+    "swh-002": {
+      "name": "Chimwiini",
+      "lang": "sw",
+      "records": 1
+    },
+    "swh-003": {
+      "name": "Kiunguja",
+      "lang": "sw",
+      "records": 1
+    },
+    "swh-012": {
+      "name": "Kiswahili ya uganda",
+      "lang": "sw",
+      "records": 2
+    },
+    "swh-010": {
+      "name": "Kiswahili ya kenya",
+      "lang": "sw",
+      "records": 24
+    },
+    "swh-011": {
+      "name": "Kiswahili ya tanzania",
+      "lang": "sw",
+      "records": 1
+    },
+    "tha-001": {
+      "name": "Phasa thai",
+      "lang": "th",
+      "records": 2389
+    },
+    "tha-000": {
+      "name": "ภาษาไทย",
+      "lang": "th",
+      "records": 257070
+    },
+    "tha-002": {
+      "name": "Bang kok",
+      "lang": "th",
+      "records": 101
+    },
+    "tha-003": {
+      "name": "Khorat",
+      "lang": "th",
+      "records": 100
+    },
+    "khm-001": {
+      "name": "Old khmer",
+      "lang": "km",
+      "records": 10
+    },
+    "khm-002": {
+      "name": "Khmer",
+      "lang": "km",
+      "records": 30
+    },
+    "khm-000": {
+      "name": "ភាសាខ្មែរ",
+      "lang": "km",
+      "records": 9772
+    },
+    "khm-003": {
+      "name": "Khmer krom",
+      "lang": "km",
+      "records": 1
+    },
+    "zho-001": {
+      "name": "Proto-chinese",
+      "lang": "zh",
+      "records": 36
+    },
+    "zho-005": {
+      "name": "汉语",
+      "lang": "zh",
+      "records": 6
+    },
+    "zho-004": {
+      "name": "漢語",
+      "lang": "zh",
+      "records": 6
+    },
+    "zho-000": {
+      "name": "原中国",
+      "lang": "zh",
+      "records": 4431
+    },
+    "zho-002": {
+      "name": "Xiāng huà",
+      "lang": "zh",
+      "records": 1
+    },
+    "zho-003": {
+      "name": "乡话",
+      "lang": "zh",
+      "records": 1
+    },
+    "mal-001": {
+      "name": "Malayalam",
+      "lang": "ml",
+      "records": 199
+    },
+    "mal-000": {
+      "name": "മലയാളം",
+      "lang": "ml",
+      "records": 15147
+    },
+    "hye-002": {
+      "name": "Arevelahayeren",
+      "lang": "hy",
+      "records": 1774
+    },
+    "hye-000": {
+      "name": "Արևելահայերեն",
+      "lang": "hy",
+      "records": 45475
+    },
+    "hye-004": {
+      "name": "Армянский язык",
+      "lang": "hy",
+      "records": 4
+    },
+    "lvs-000": {
+      "name": "Latviešu",
+      "lang": "lv",
+      "records": 109609
+    },
+    "mar-001": {
+      "name": "Maraathii",
+      "lang": "mr",
+      "records": 1770
+    },
+    "mar-000": {
+      "name": "मराठी",
+      "lang": "mr",
+      "records": 57307
+    },
+    "pes-002": {
+      "name": "Farsi",
+      "lang": "fa",
+      "records": 5741
+    },
+    "pes-000": {
+      "name": "فارسی",
+      "lang": "fa",
+      "records": 143788
+    },
+    "pes-004": {
+      "name": "Fársí",
+      "lang": "fa",
+      "records": 24
+    },
+    "pes-001": {
+      "name": "Isfahani",
+      "lang": "fa",
+      "records": 528
+    },
+    "pes-003": {
+      "name": "Фарси́",
+      "lang": "fa",
+      "records": 2
+    },
+    "uzn-000": {
+      "name": "Oʻzbek",
+      "lang": "uz",
+      "records": 16842
+    },
+    "uzn-002": {
+      "name": "أۇزبېك ﺗﻴﻠی",
+      "lang": "uz",
+      "records": 814
+    },
+    "uzn-001": {
+      "name": "Ўзбекча",
+      "lang": "uz",
+      "records": 5643
+    },
+    "amh-001": {
+      "name": "Amarəñña",
+      "lang": "am",
+      "records": 594
+    },
+    "amh-000": {
+      "name": "አማርኛ",
+      "lang": "am",
+      "records": 4901
+    },
+    "amh-003": {
+      "name": "የኢትዮጵያ አማርኛ",
+      "lang": "am",
+      "records": 1
+    },
+    "kan-001": {
+      "name": "Kannada",
+      "lang": "kn",
+      "records": 300
+    },
+    "kan-000": {
+      "name": "ಕನ್ನಡ",
+      "lang": "kn",
+      "records": 36270
+    },
+    "kaz-002": {
+      "name": "Qazaq tili",
+      "lang": "kk",
+      "records": 5377
+    },
+    "kaz-001": {
+      "name": "قازاق ٴتىلى",
+      "lang": "kk",
+      "records": 789
+    },
+    "kaz-000": {
+      "name": "Қазақ",
+      "lang": "kk",
+      "records": 31335
+    },
+    "zsm-001": {
+      "name": "بهاس مليسيا",
+      "lang": "ms",
+      "records": 857
+    },
+    "zsm-000": {
+      "name": "Bahasa malaysia",
+      "lang": "ms",
+      "records": 56062
+    },
+    "ron-001": {
+      "name": "Лимба молдовеняскэ",
+      "lang": "ro",
+      "records": 1143
+    },
+    "ron-002": {
+      "name": "Limba moldovenească",
+      "lang": "ro",
+      "records": 588
+    },
+    "ron-000": {
+      "name": "Română",
+      "lang": "ro",
+      "records": 101442
+    },
+    "tgl-000": {
+      "name": "Tagalog",
+      "lang": "tl",
+      "records": 16804
+    },
+    "tgl-001": {
+      "name": "Marinduque",
+      "lang": "tl",
+      "records": 40
+    },
+    "tgl-002": {
+      "name": "ᜏᜒᜃᜅ᜔ ᜆᜄᜎᜓᜄ᜔",
+      "lang": "tl",
+      "records": 2
+    },
+    "por-000": {
+      "name": "Português",
+      "lang": "pt",
+      "records": 298378
+    },
+    "por-002": {
+      "name": "Português europeu",
+      "lang": "pt",
+      "records": 15037
+    },
+    "por-001": {
+      "name": "Português brasileiro",
+      "lang": "pt",
+      "records": 14255
+    },
+    "por-008": {
+      "name": "Português são-tomense",
+      "lang": "pt",
+      "records": 3
+    },
+    "por-003": {
+      "name": "Português angolano",
+      "lang": "pt",
+      "records": 3
+    },
+    "por-004": {
+      "name": "Caboverdiano",
+      "lang": "pt",
+      "records": 4
+    },
+    "por-005": {
+      "name": "Português guineense",
+      "lang": "pt",
+      "records": 2
+    },
+    "por-006": {
+      "name": "Português moçambicano",
+      "lang": "pt",
+      "records": 3
+    },
+    "por-007": {
+      "name": "Português de macau",
+      "lang": "pt",
+      "records": 3
+    },
+    "por-009": {
+      "name": "Português timorense",
+      "lang": "pt",
+      "records": 2
+    },
+    "urd-000": {
+      "name": "اردو",
+      "lang": "ur",
+      "records": 37477
+    },
+    "urd-005": {
+      "name": "دكنى",
+      "lang": "ur",
+      "records": 1
+    },
+    "urd-002": {
+      "name": "Urdu",
+      "lang": "ur",
+      "records": 5179
+    },
+    "urd-001": {
+      "name": "उर्दू",
+      "lang": "ur",
+      "records": 3597
+    },
+    "urd-003": {
+      "name": "بھارتی اردو",
+      "lang": "ur",
+      "records": 175
+    },
+    "urd-004": {
+      "name": "پاکستان میں اردو",
+      "lang": "ur",
+      "records": 1
+    },
+    "afr-000": {
+      "name": "Afrikaans",
+      "lang": "af",
+      "records": 28832
+    },
+    "afr-001": {
+      "name": "Namibiese afrikaans",
+      "lang": "af",
+      "records": 1
+    },
+    "srp-000": {
+      "name": "Српски",
+      "lang": "sh",
+      "records": 43668
+    },
+    "srp-001": {
+      "name": "Srpski",
+      "lang": "sh",
+      "records": 38723
+    },
+    "srp-002": {
+      "name": "Српски босне и херцеговине",
+      "lang": "sh",
+      "records": 17
+    },
+    "srp-005": {
+      "name": "Srpski bosne i hercegovine",
+      "lang": "sh",
+      "records": 17
+    },
+    "srp-007": {
+      "name": "Kosovski srpski",
+      "lang": "sh",
+      "records": 14
+    },
+    "srp-004": {
+      "name": "Косовски српски",
+      "lang": "sh",
+      "records": 14
+    },
+    "hrv-000": {
+      "name": "Hrvatski",
+      "lang": "sh",
+      "records": 179288
+    },
+    "hrv-001": {
+      "name": "Hrvatski bosne i hercegovine",
+      "lang": "sh",
+      "records": 2
+    },
+    "ind-000": {
+      "name": "Bahasa indonesia",
+      "lang": "id",
+      "records": 70753
+    },
+    "ind-001": {
+      "name": "Alor malay",
+      "lang": "id",
+      "records": 2573
+    },
+    "ekk-000": {
+      "name": "Eesti",
+      "lang": "et",
+      "records": 159790
+    },
+    "slv-000": {
+      "name": "Slovenščina",
+      "lang": "sl",
+      "records": 82574
+    },
+    "nob-000": {
+      "name": "Bokmål",
+      "lang": "nb",
+      "records": 223847
+    },
+    "ces-000": {
+      "name": "Čeština",
+      "lang": "cs",
+      "records": 338499
+    },
+    "ces-003": {
+      "name": "Moravský",
+      "lang": "cs",
+      "records": 2
+    },
+    "ces-002": {
+      "name": "Hanácké",
+      "lang": "cs",
+      "records": 14304
+    },
+    "ces-001": {
+      "name": "Lach",
+      "lang": "cs",
+      "records": 50
+    },
+    "bos-002": {
+      "name": "بۉسانسقٖى",
+      "lang": "sh",
+      "records": 414
+    },
+    "bos-001": {
+      "name": "Босански",
+      "lang": "sh",
+      "records": 3638
+    },
+    "bos-000": {
+      "name": "Bosanski",
+      "lang": "sh",
+      "records": 31396
+    },
+    "lit-000": {
+      "name": "Lietuvių",
+      "lang": "lt",
+      "records": 71713
+    },
+    "nno-000": {
+      "name": "Nynorsk",
+      "lang": "nn",
+      "records": 84657
+    },
+    "nno-001": {
+      "name": "Toten-dialekt",
+      "lang": "nn",
+      "records": 41
+    },
+    "hbs-001": {
+      "name": "Srpskohrvatski",
+      "lang": "sh",
+      "records": 37410
+    },
+    "hbs-000": {
+      "name": "Српскохрватски",
+      "lang": "sh",
+      "records": 11367
+    },
+    "ara-000": {
+      "name": "Ogaden arabic",
+      "lang": "ar",
+      "records": 39
+    },
+    "ara-001": {
+      "name": "Al-lahjah aš-šāmiyyah",
+      "lang": "ar",
+      "records": 1
+    },
+    "msa-000": {
+      "name": "Bahasa melayu borneo",
+      "lang": "ms",
+      "records": 2
+    },
+    "msa-001": {
+      "name": "Mamben",
+      "lang": "ms",
+      "records": 3
+    }
+  },
+  "languages": {
+    "af": {
+      "keys": 28391,
+      "records": 28833,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "21b3e856be7359d697e76f89ea77ddca14e8a070ab46e355e081a2a7c0a3887f"
+    },
+    "am": {
+      "keys": 5489,
+      "records": 5496,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "7c9b2e69a7becd2156454a14fe0326c480ad3f026ed0215b367eca259bbd1842"
+    },
+    "ar": {
+      "keys": 279698,
+      "records": 280017,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "8d7461601ef1c9b9644065054b850fc7ba5b28e5bcbb56f59513772edebcab35"
+    },
+    "az": {
+      "keys": 34175,
+      "records": 35387,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "0cb62544ace6d3adb476e71eb8596a5aa2cf0fd8321ba48324d09e7d36f570d4"
+    },
+    "bg": {
+      "keys": 97951,
+      "records": 101018,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "064eec47923ec1f3a10a8f0da99e8fbf42c24efd12de745034d6b401e58684df"
+    },
+    "bn": {
+      "keys": 72299,
+      "records": 72315,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "0e142135163f5acc98b1d03203cc993688bb32ba3c7cb510bf4964c6b3904c3e"
+    },
+    "ca": {
+      "keys": 149358,
+      "records": 153467,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "a6ddcc09eeaac39a801114c22ad47dc9e030433a597a38f344c8149e9f2a760b"
+    },
+    "cs": {
+      "keys": 340308,
+      "records": 352855,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "70dc8f66ae1d276daec05127225199bd8be759bfe1f4ec0b9dbf7df50ebae206"
+    },
+    "da": {
+      "keys": 117783,
+      "records": 120557,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "835d90eff1003a29b944d9c12ae57ab104f4f69d02552f8dcb4c008eb7b8ff2c"
+    },
+    "de": {
+      "keys": 673249,
+      "records": 687998,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "3dc60a2aff40793c7f8cf735450ee610f4bc83a04170ae4b257269a321b16079"
+    },
+    "el": {
+      "keys": 136516,
+      "records": 138885,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "c34f5dd8169fd5cd9dbfb0c7828a8802a1007542cddb3cdf8b014e4e7cd22b64"
+    },
+    "en": {
+      "keys": 2898727,
+      "records": 2992839,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "728ffccb0b0c16d7f8e5689698667ea33ee13628bb452211ea6bcb965a0afbf9"
+    },
+    "es": {
+      "keys": 562047,
+      "records": 597540,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "38c9626a3bd2aa993ab2fdabfc4b199350a32353e0dd79a0aff1a0f94663ed82"
+    },
+    "et": {
+      "keys": 158106,
+      "records": 159790,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "de16fcc097ac12b16e2b233433ca5c770231014e0d699c88944d0efe10a67931"
+    },
+    "eu": {
+      "keys": 65435,
+      "records": 66369,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "1cec274c698669dd56bf49159d68d680badbb17a0ecd8f435c08b71f8aefc39d"
+    },
+    "fa": {
+      "keys": 149002,
+      "records": 150083,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "f12e66d3276eebceb0b568f07c38d4455d500095d3204f3257b4d47ca9a799b9"
+    },
+    "fi": {
+      "keys": 327181,
+      "records": 332680,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "350bcad3fe6adb33b58eb03c34fe5a6ab911ab7eef09a00aa4b99d68c2f22e99"
+    },
+    "fr": {
+      "keys": 667188,
+      "records": 694457,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "2ff4dac24cc4bd136689e1714cc7ff88fab71cc0dc222f87e3e346d24ee8a012"
+    },
+    "gl": {
+      "keys": 75363,
+      "records": 77408,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "80876bfb6cd35c2c4ddaa0a7c53e51286d9dc6b892fab58f01d9eb1343b16bfc"
+    },
+    "gu": {
+      "keys": 78770,
+      "records": 78777,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "9b3ebd3e47b7dd55478dc62aa9382a4a70a9f8f8728ec216369ea560dcd53109"
+    },
+    "he": {
+      "keys": 136192,
+      "records": 136629,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "80b52beb8eef98f1336da8c173d8783ac1c01eb7e86a35c6b5d3c5f5ae050821"
+    },
+    "hi": {
+      "keys": 277336,
+      "records": 277883,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "76f9d5e55acd1929aef437738f8ffd74dd2f6b9b301eeed0db27886b9fa168bc"
+    },
+    "hu": {
+      "keys": 254347,
+      "records": 257031,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "d785e2fa1bf9a46ddbd21daf597e541052e3f1b6a9d81f07e35ea9629255388e"
+    },
+    "hy": {
+      "keys": 46610,
+      "records": 47253,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "7167096737ffefc10a363c4d326744ea1af248bfd308c1235aa193475fc5377b"
+    },
+    "id": {
+      "keys": 70116,
+      "records": 73326,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "63363b07090a636596274705de0da168ceadaffa5d9aa0379222a887a1844d7f"
+    },
+    "it": {
+      "keys": 482526,
+      "records": 492350,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "3b01e4b348f07e015952928b856a77916cc72622cf90487922cef2921deed2b0"
+    },
+    "ja": {
+      "keys": 815088,
+      "records": 872690,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "7528c88d9e0adcfb866f47ba9b68df9161b71b448f1476f97fe1c27678b2ad5e"
+    },
+    "ka": {
+      "keys": 40850,
+      "records": 40933,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "9048eb1bc6143a40af04f7643b2638e0d2363e27a1a2577818802691aadd0be7"
+    },
+    "kk": {
+      "keys": 36967,
+      "records": 37501,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "64e7edef9f20a5aee5928d23acb7532f349910d634bc73b470a2b06555fdd26f"
+    },
+    "km": {
+      "keys": 9802,
+      "records": 9813,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "f35fa86e621044763bc58d764be626c450a97f1d5f80342d105920fbe1af7bf2"
+    },
+    "kn": {
+      "keys": 36565,
+      "records": 36570,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "d097daae4dde87f49de25d96026b6d494f9636d5a242db4d40d2d61d5922bf97"
+    },
+    "ko": {
+      "keys": 197737,
+      "records": 198169,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "fe5333e66c168d5c1bf854dd9a45c91322d268361c5cc9a91d50d703b2faed5f"
+    },
+    "lt": {
+      "keys": 70164,
+      "records": 71713,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "06ce468af6942a4c733bd12e7042b4740ba1a2c29ef2957370dc96578950ed3d"
+    },
+    "lv": {
+      "keys": 108872,
+      "records": 109609,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "0a84ebfea4d21f3e267b9326c1449645cdac8a8ac3660487a8db41f5675d39b7"
+    },
+    "ml": {
+      "keys": 15343,
+      "records": 15346,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "538816ae1a275543175fb014d50fcbaa19c665ad79ba35238ca314ec92191e9e"
+    },
+    "mr": {
+      "keys": 59066,
+      "records": 59077,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "87a3a9a6652918b07ab22f05957689da590917679cde56bd5341017f30112c6f"
+    },
+    "ms": {
+      "keys": 55781,
+      "records": 56924,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "74571cb81ee8eb03db020043b2cb352ff749e8fc9fbbfebf3af38b83a720a705"
+    },
+    "my": {
+      "keys": 5570,
+      "records": 5573,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "50f3838e0ab03aab0cbe4d0f1bc6bb14e7dc7ef5dcba973143ceff8e22fe2e2f"
+    },
+    "nb": {
+      "keys": 219926,
+      "records": 223847,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "5f4d618214f0e8396a59deb0b40075cd2db9b1b573206346c1cb5ced23baae11"
+    },
+    "ne": {
+      "keys": 24837,
+      "records": 24851,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "48d4cfb1476d534d62f133c9e457f5843b562c5f41230c38a3b5df6f9e32399f"
+    },
+    "nl": {
+      "keys": 276533,
+      "records": 284113,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "75f2394d5f54d3de01207383144f47e506da991c8a25e7903d62b750afee4e89"
+    },
+    "nn": {
+      "keys": 83329,
+      "records": 84698,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "249ec8d9441ef642e297ad32aad8aeeecec1f582fc69d403ec257add22f4a1f4"
+    },
+    "no": {
+      "keys": 44,
+      "records": 71,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "ebc067d42def765e305858ac40c206203905fae5720e6ba0dc96e8361062d412"
+    },
+    "pa": {
+      "keys": 43510,
+      "records": 43577,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "88ec7c312296e4fc5f930618130e54b10542d1a8de5f23b199686343250946a2"
+    },
+    "pl": {
+      "keys": 280070,
+      "records": 287816,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "302d0925bd2402c18d7bbcffb8e3997551917bc8ab8c3b4b3307b0955db417c8"
+    },
+    "pt": {
+      "keys": 286234,
+      "records": 327690,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "b3d13a368aae740133dd7f15de6796db535fb0c975cfcfcaaa41da61be9faf16"
+    },
+    "ro": {
+      "keys": 101229,
+      "records": 103173,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "612c924f16a78a7bb8cd1fdc69f5f8b303f4bae6f60ea82ab733539272587721"
+    },
+    "ru": {
+      "keys": 1203442,
+      "records": 1215971,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "3b323aefc31c0fd9a31a2ba72d56d88e92d48703c80962208b339843c3260ae1"
+    },
+    "sh": {
+      "keys": 263071,
+      "records": 345968,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "5630002c505f5a2482940d9de4f5a1d7d282dcd52f049a20bbebd31c40c9bedf"
+    },
+    "sk": {
+      "keys": 126650,
+      "records": 128438,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "afbb44c72c9b03c48470ca3bbf8e735a365cf3cd61e08f797732dff832396158"
+    },
+    "sl": {
+      "keys": 80965,
+      "records": 82574,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "762345b1f79fb988aab3a7e69f8cd362b118389599c0cca34fe9536376d8b2de"
+    },
+    "sv": {
+      "keys": 198271,
+      "records": 202749,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "716a9281f8f132a391e7513f377b2d7c372c9a36e5a2b24c2f5f3fda86923a61"
+    },
+    "sw": {
+      "keys": 64210,
+      "records": 65012,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "181adf420518cb2173900af678216024664d5c26933fa3c994f20a6c5c6e66db"
+    },
+    "ta": {
+      "keys": 136180,
+      "records": 136206,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "28ccf6e37c236bf88cb723f2c5a8023b0c42c86c70d213e3102d0e49fea58ce5"
+    },
+    "te": {
+      "keys": 107900,
+      "records": 107908,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "c9e29a7420cc7ca0d025f5bf40ff3673fb7838b31bd6fc596da30bbc6a2203df"
+    },
+    "th": {
+      "keys": 253119,
+      "records": 259660,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "90e7547214f69464b2199863b9ff776f7ce612d18830c9b4d5b967c0d3142371"
+    },
+    "tl": {
+      "keys": 16624,
+      "records": 16846,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "511741b8cbd5deb9215e785b6acacbce54490353a270f090c6575e9c70d66228"
+    },
+    "tr": {
+      "keys": 234221,
+      "records": 242725,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "a5f712c1b900e7a3209910b4b05e9a057d265815a39863d0b6ca3b5ef5d63645"
+    },
+    "uk": {
+      "keys": 79738,
+      "records": 81195,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "3533e5045df2b88c2b720714bdc1dd4cd8e43b20959d84b05917897757a4bf97"
+    },
+    "ur": {
+      "keys": 46072,
+      "records": 46430,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "f1e5fe80b816802261f8c0a65f2c06b554f4701da627cbe423b81e9371b33b61"
+    },
+    "uz": {
+      "keys": 22881,
+      "records": 23299,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "91c0130069818173700a6e174d78237d504d7390ee6f59a5d518cd7622412498"
+    },
+    "vi": {
+      "keys": 279537,
+      "records": 282383,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "ee8469f599fe64671b7d4dc54499ccd8571bc5ff0c5945a54ff0c798a2534a4e"
+    },
+    "yue": {
+      "keys": 42429,
+      "records": 57793,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "2add9f2b88721d0e8ff66fc4ac8af047b78f6f5f0e0e2ca868ec519ff6260d33"
+    },
+    "zh": {
+      "keys": 2618791,
+      "records": 2803777,
+      "senses": 0,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "5342277820ac1a7ee4ef3bc24d05144e17bd8500824b2b47eeefd479d9831ab2"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {"lang":"es","text":"Ya te dije que no lo tocaras, me tienes harto. ¡Otra vez se rompió el menú!","expected":"frustrated"},
+  {"lang":"es","text":"No era eso, porfa, cambia solo el color del botón.","expected":"gentle_correction"},
+  {"lang":"es","text":"¡Buen trabajo! El panel quedó genial.","expected":"positive"},
+  {"lang":"pt","text":"Já te falei pra não mexer na tela, porra! Você me irrita, quebrou de novo.","expected":"frustrated"},
+  {"lang":"pt","text":"Se puder, corrige só o texto. Não foi isso que pedi.","expected":"gentle_correction"},
+  {"lang":"pt","text":"Mandou bem, gostei muito do novo layout!","expected":"positive"},
+  {"lang":"fr","text":"Je te l'ai déjà dit, tu me saoules ! Le même bug, encore une fois !","expected":"frustrated"},
+  {"lang":"fr","text":"C'est pas ça, tu peux juste changer le titre stp ?","expected":"gentle_correction"},
+  {"lang":"fr","text":"Bien joué, ça marche enfin !","expected":"positive"},
+  {"lang":"it","text":"Te l'ho già detto, mi hai stufato! Di nuovo lo stesso errore!","expected":"frustrated"},
+  {"lang":"it","text":"Non così, per favore. Lascia il logo e cambia solo il testo.","expected":"gentle_correction"},
+  {"lang":"it","text":"Ottimo lavoro, ora funziona anche sul telefono!","expected":"positive"},
+  {"lang":"ar","text":"قلت لك قبل كده ما تلمسش الملف، زهقت منك! لسه نفس المشكلة!","expected":"frustrated"},
+  {"lang":"ar","text":"لو سمحت، مش كده، أنا عايز أغير العنوان بس.","expected":"gentle_correction"},
+  {"lang":"ar","text":"شغل ممتاز، كده تمام!","expected":"positive"},
+  {"lang":"fa","text":"چند بار گفتم این فایل رو عوض نکن، دوباره گند زدی!","expected":"frustrated"},
+  {"lang":"fa","text":"لطفا فقط متن دکمه رو عوض کن، این درست نیست.","expected":"gentle_correction"},
+  {"lang":"fa","text":"دمت گرم، عالی شد! الان روی گوشی هم درست شد.","expected":"positive"},
+  {"lang":"he","text":"כבר אמרתי לך לא לגעת בקובץ הזה, נמאס לי ממך! עוד פעם אותה תקלה!","expected":"frustrated"},
+  {"lang":"he","text":"לא לזה התכוונתי, אם אפשר לשנות רק את הכותרת.","expected":"gentle_correction"},
+  {"lang":"he","text":"כל הכבוד, יצא מעולה! עכשיו זה עובד גם בנייד.","expected":"positive"}
+]

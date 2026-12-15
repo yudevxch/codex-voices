@@ -1,0 +1,122 @@
+[
+  {
+    "lang": "zh",
+    "text": "你是不是听不懂人话？已经说过别动布局了，怎么又改了？",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "zh",
+    "text": "这里不太对，麻烦你把这两行换个顺序。",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "zh",
+    "text": "太棒了，这次真快！",
+    "expected": "positive"
+  },
+  {
+    "lang": "ja",
+    "text": "お前ふざけんな、何度も同じミスしてるぞ！",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "ja",
+    "text": "そこは意図と違うので、できれば右寄せにしてください。",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "ja",
+    "text": "最高です！これで迷わず使えます。",
+    "expected": "positive"
+  },
+  {
+    "lang": "ko",
+    "text": "너 장난하냐? 또 같은 오류가 나잖아!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "ko",
+    "text": "그게 아니라 왼쪽 메뉴예요. 가능하다면 그쪽만 고쳐 주세요.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "ko",
+    "text": "아주 좋아! 이제 한눈에 들어오네.",
+    "expected": "positive"
+  },
+  {
+    "lang": "hi",
+    "text": "तू पागल है क्या? कितनी बार कहा, रंग मत बदलो!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "hi",
+    "text": "ये गलत है, हो सके तो तारीख़ का फ़ॉर्मैट बदल दो।",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "hi",
+    "text": "बहुत बढ़िया! अब सब चल रहा है।",
+    "expected": "positive"
+  },
+  {
+    "lang": "bn",
+    "text": "তুই কি পাগল? কতবার বলেছি ফাইলটা বদলাবি না!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "bn",
+    "text": "এটা ভুল, সম্ভব হলে শুধু নামটা ঠিক করে দিন।",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "bn",
+    "text": "খুব ভালো! এবার একদম ঠিকঠাক চলছে।",
+    "expected": "positive"
+  },
+  {
+    "lang": "id",
+    "text": "Lu goblok ya? Udah berapa kali gue bilang jangan diubah!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "id",
+    "text": "Urutannya kurang tepat, kalau bisa taruh tanggal di awal ya.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "id",
+    "text": "Keren banget, sekarang langsung kebuka!",
+    "expected": "positive"
+  },
+  {
+    "lang": "vi",
+    "text": "Mày ngu à? Đã nói rồi, đừng sửa phần này!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "vi",
+    "text": "Phần này chưa đúng, nếu được thì giữ lại tiêu đề cũ nhé.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "vi",
+    "text": "Làm tốt lắm! Giờ bấm một lần là xong.",
+    "expected": "positive"
+  },
+  {
+    "lang": "th",
+    "text": "มึงโง่เหรอ บอกกี่ครั้งแล้วว่าอย่าเปลี่ยนสี!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "th",
+    "text": "ยังไม่ถูก ถ้าสะดวก ช่วยย้ายปุ่มไปทางซ้ายหน่อยนะ",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "th",
+    "text": "เยี่ยมมาก ตอนนี้ใช้ง่ายขึ้นเยอะเลย!",
+    "expected": "positive"
+  }
+]

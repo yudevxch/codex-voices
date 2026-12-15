@@ -1,0 +1,65 @@
+{
+  "soft": [
+    "nếu được",
+    "nếu có thể",
+    "làm ơn",
+    "nhờ bạn",
+    "giúp mình với",
+    "phiền bạn",
+    "khi nào tiện"
+  ],
+  "correction": [
+    "sai rồi",
+    "chưa đúng",
+    "không phải vậy",
+    "không phải ý mình",
+    "làm khác đi",
+    "không đúng yêu cầu",
+    "nhầm rồi"
+  ],
+  "repeat": [
+    "lại nữa",
+    "một lần nữa",
+    "bao nhiêu lần",
+    "nói mãi",
+    "lặp đi lặp lại",
+    "lại lỗi",
+    "vẫn lỗi",
+    "đã nói rồi"
+  ],
+  "directed": [
+    "mày bị điên à",
+    "mày ngu à",
+    "mày ngu quá",
+    "mày làm tao bực",
+    "bạn làm tôi phát cáu"
+  ],
+  "positive": [
+    "sắp xong",
+    "gần xong",
+    "tốt lắm",
+    "rất tốt",
+    "đẹp lắm",
+    "hay quá",
+    "xịn quá",
+    "làm tốt lắm"
+  ],
+  "harsh": [
+    "địt mẹ",
+    "đụ má",
+    "đm",
+    "vãi cả lồn",
+    "vãi lồn",
+    "chết tiệt",
+    "khốn kiếp"
+  ],
+  "urgent": [
+    "gấp lắm",
+    "cần gấp",
+    "ngay lập tức",
+    "ngay bây giờ",
+    "càng sớm càng tốt",
+    "khẩn cấp",
+    "nhanh lên"
+  ]
+}

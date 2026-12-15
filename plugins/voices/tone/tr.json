@@ -1,0 +1,67 @@
+{
+  "soft": [
+    "lütfen",
+    "lütfen rica ediyorum",
+    "rica etsem",
+    "mümkünse",
+    "mümkün olursa",
+    "zahmet olmazsa",
+    "vaktin varsa",
+    "ltfn"
+  ],
+  "correction": [
+    "bu yanlış",
+    "böyle değil",
+    "bunu kastetmedim",
+    "hâlâ çalışmıyor",
+    "hala çalışmıyor",
+    "hatayı düzelt",
+    "düzeltmek lazım",
+    "farklı yap"
+  ],
+  "repeat": [
+    "yine",
+    "tekrar",
+    "bir kez daha",
+    "kaç kere",
+    "kaç defa",
+    "hâlâ",
+    "daha önce söyledim",
+    "kaçıncı kez"
+  ],
+  "directed": [
+    "sen bozdun",
+    "yine bozdun",
+    "beni dinlemiyorsun",
+    "benimle dalga mı geçiyorsun",
+    "senin hatalarını düzeltmek",
+    "sen mahvettin"
+  ],
+  "positive": [
+    "neredeyse bitti",
+    "çok daha iyi",
+    "eline sağlık",
+    "ellerine sağlık",
+    "çok beğendim",
+    "tam istediğim gibi",
+    "harika olmuş"
+  ],
+  "harsh": [
+    "lanet olsun",
+    "kahretsin",
+    "siktir",
+    "amk",
+    "bok gibi",
+    "yeter artık",
+    "bıktım artık"
+  ],
+  "urgent": [
+    "acil",
+    "acilen",
+    "hemen",
+    "derhal",
+    "vakit kaybetmeden",
+    "bir an önce",
+    "acele et"
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "sha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291",
+  "languages": {
+    "af": {
+      "keys": 9158,
+      "records": 9921,
+      "senses": 10956,
+      "marked": 124,
+      "pronunciations": 2809,
+      "sha256": "2e78bfba52f08c9ff7442e556f1054429d8924d7b18a1d6ebf289d9828235731"
+    },
+    "am": {
+      "keys": 2374,
+      "records": 2477,
+      "senses": 3572,
+      "marked": 7,
+      "pronunciations": 498,
+      "sha256": "2551ef05c68be0bf8fef68ec860a79347c571d4ee1afad82f51ec0aa717ebb98"
+    },
+    "ar": {
+      "keys": 177029,
+      "records": 233417,
+      "senses": 256920,
+      "marked": 193,
+      "pronunciations": 23926,
+      "sha256": "b80cc45582f222c3da9fad8cfe23bdde896f841f7fe71cecad89cd5f8387c1c8"
+    },
+    "az": {
+      "keys": 15397,
+      "records": 16661,
+      "senses": 23171,
+      "marked": 646,
+      "pronunciations": 12502,
+      "sha256": "d8a99672c0264152d814f1c2f9e60773079d9bc086e6d034224845bcd9430d69"
+    },
+    "bg": {
+      "keys": 55905,
+      "records": 58435,
+      "senses": 76441,
+      "marked": 1520,
+      "pronunciations": 54224,
+      "sha256": "6108614c81865d49aa9e1bc6a747fb44fb918d09a117caad7440fbf9f7769088"
+    },
+    "bn": {
+      "keys": 10101,
+      "records": 11379,
+      "senses": 16053,
+      "marked": 168,
+      "pronunciations": 28144,
+      "sha256": "5d41dcba3bd16873c8277227bf7776d27b8044e39472cec810ca8b5f9634b7ec"
+    },
+    "ca": {
+      "keys": 189396,
+      "records": 198685,
+      "senses": 228485,
+      "marked": 525,
+      "pronunciations": 153436,
+      "sha256": "b84fde4bd28f46ae83b9175d12b7fd7bd909ecd30269d5e84b026b824ec33083"
+    },
+    "cs": {
+      "keys": 68794,
+      "records": 72441,
+      "senses": 85607,
+      "marked": 2020,
+      "pronunciations": 72241,
+      "sha256": "7aafa4cb47b1e8309fb9f20fd7d5cde9433295af89757126b2204c6288cd9ede"
+    },
+    "da": {
+      "keys": 54633,
+      "records": 58686,
+      "senses": 68361,
+      "marked": 612,
+      "pronunciations": 17955,
+      "sha256": "217e49b47bc677ad8500f58e158b7a582ea501bf73b8cb107e287a1039ced27e"
+    },
+    "de": {
+      "keys": 344779,
+      "records": 371793,
+      "senses": 634188,
+      "marked": 7299,
+      "pronunciations": 109799,
+      "sha256": "c2f7098ed688bab04c2d51c21b507edd6a6ec34a35284585420ea875d347d83a"
+    },
+    "el": {
+      "keys": 81220,
+      "records": 85425,
+      "senses": 112999,
+      "marked": 1751,
+      "pronunciations": 22271,
+      "sha256": "cf501c947e16acc286c9fd4e1bc3449d46cded1720b41d63e9ac4a66e5e8dcc9"
+    },
+    "en": {
+      "keys": 1361182,
+      "records": 1499161,
+      "senses": 1795048,
+      "marked": 63478,
+      "pronunciations": 280890,
+      "sha256": "beb0a2b8eb96eb87cda38a9898416fba6f3f2462bf3e85096bbe512d13cdb80d"
+    },
+    "es": {
+      "keys": 773567,
+      "records": 814137,
+      "senses": 879175,
+      "marked": 7163,
+      "pronunciations": 474373,
+      "sha256": "41f8c5819ac6c072345815a6e38c29db2bb08806ca9c6e7c61364f17800ef071"
+    },
+    "et": {
+      "keys": 12408,
+      "records": 13549,
+      "senses": 17082,
+      "marked": 389,
+      "pronunciations": 7104,
+      "sha256": "f27ec90aca5f4e2eb2da3bcc02b2cce4edacdfa3e2c51b8569573e379dd1f880"
+    },
+    "eu": {
+      "keys": 17674,
+      "records": 18747,
+      "senses": 20766,
+      "marked": 53,
+      "pronunciations": 53467,
+      "sha256": "c155a499023282c8d580e674f53ec94be094d3505da43586ca541ca7e36e28f0"
+    },
+    "fa": {
+      "keys": 17651,
+      "records": 20350,
+      "senses": 28272,
+      "marked": 602,
+      "pronunciations": 66708,
+      "sha256": "4e81b88f85c4ae0befd7ffd851040fbdbd55f4f2e22cce797a8607c0b2159b2b"
+    },
+    "fi": {
+      "keys": 251206,
+      "records": 267842,
+      "senses": 312312,
+      "marked": 9108,
+      "pronunciations": 370474,
+      "sha256": "29518fad48933966f58ed18629c6ce491f507eb445b68cb54f76363a26c3fef8"
+    },
+    "fr": {
+      "keys": 387462,
+      "records": 404127,
+      "senses": 460826,
+      "marked": 6116,
+      "pronunciations": 150093,
+      "sha256": "2c8134079df1f4ef0860da6b09d128748faffe27e3c37eb6f53e77445946cfc7"
+    },
+    "gl": {
+      "keys": 208290,
+      "records": 212988,
+      "senses": 248965,
+      "marked": 280,
+      "pronunciations": 25552,
+      "sha256": "53a125a2cfcbf3c9adf2f6563eb1664f41b9550eb1049ec4a52a2412dbffd552"
+    },
+    "gu": {
+      "keys": 6943,
+      "records": 7626,
+      "senses": 10030,
+      "marked": 58,
+      "pronunciations": 5293,
+      "sha256": "2cf759266f4633dff629de21ef53db0b237f959ef4e02e419769d92f8d45477d"
+    },
+    "he": {
+      "keys": 14397,
+      "records": 18182,
+      "senses": 23978,
+      "marked": 554,
+      "pronunciations": 11893,
+      "sha256": "3d52bc95ef8e74c32ada1cf8891aac298cc39522acecb2556cbb728bfceb8d76"
+    },
+    "hi": {
+      "keys": 36106,
+      "records": 39513,
+      "senses": 58698,
+      "marked": 357,
+      "pronunciations": 76602,
+      "sha256": "e6914dde4c157d7d76225032b18e965de2e715e5e74ea0763c85d3d89b5b5d7c"
+    },
+    "hu": {
+      "keys": 72566,
+      "records": 78895,
+      "senses": 90796,
+      "marked": 1507,
+      "pronunciations": 74481,
+      "sha256": "b32fec29aba8aac1648ddd2410cdef833553d99adf788bf899cf8dbbabb1d1db"
+    },
+    "hy": {
+      "keys": 20147,
+      "records": 22210,
+      "senses": 29386,
+      "marked": 1029,
+      "pronunciations": 74790,
+      "sha256": "5d80319c56d4a61961a3d229bf0d842230b2d32c0c37351b909e3d79d07f7012"
+    },
+    "id": {
+      "keys": 35085,
+      "records": 40742,
+      "senses": 57372,
+      "marked": 2159,
+      "pronunciations": 53593,
+      "sha256": "a33fedbf9deba3994b333a2e97b42de62eeb2d3aeb12a15ee286e0339905d4dc"
+    },
+    "it": {
+      "keys": 585765,
+      "records": 624122,
+      "senses": 720157,
+      "marked": 2329,
+      "pronunciations": 114096,
+      "sha256": "8ac6d8cb3d70ba87820f2994f45052a73e12cddaa292ef13ae82c505d902890d"
+    },
+    "ja": {
+      "keys": 174159,
+      "records": 200030,
+      "senses": 237987,
+      "marked": 2865,
+      "pronunciations": 77500,
+      "sha256": "52ed0e42608aadaf273a1a9fa7e40c92c33f16617bd84a7cbc9860b6665c2e1b"
+    },
+    "ka": {
+      "keys": 26427,
+      "records": 27378,
+      "senses": 31647,
+      "marked": 398,
+      "pronunciations": 25607,
+      "sha256": "4b4fb46761734874247a0a5584c5840a678da8e33fc30f35d42473c92cda74eb"
+    },
+    "kk": {
+      "keys": 12251,
+      "records": 13721,
+      "senses": 16201,
+      "marked": 104,
+      "pronunciations": 3170,
+      "sha256": "0604249531d20e4f1bcf979d6e96c577f7d06cd1cc4e6b5d26df1e35847cd936"
+    },
+    "km": {
+      "keys": 9563,
+      "records": 11328,
+      "senses": 15360,
+      "marked": 74,
+      "pronunciations": 26,
+      "sha256": "d9ed5e19ef9a4a284a926243f0000a445b9024be9058f62eb4bceeed8b666a3f"
+    },
+    "kn": {
+      "keys": 2501,
+      "records": 2747,
+      "senses": 3964,
+      "marked": 20,
+      "pronunciations": 2040,
+      "sha256": "54b8aa774d2eef17885b5d028680a680f7333bb6ee56f9933d5444e4349484b3"
+    },
+    "ko": {
+      "keys": 57807,
+      "records": 64457,
+      "senses": 82555,
+      "marked": 1343,
+      "pronunciations": 49958,
+      "sha256": "c039d948224d9c9bbdb065c791cbeec25a66c6747b1b893dc76b1ef8fa068932"
+    },
+    "lt": {
+      "keys": 29012,
+      "records": 30371,
+      "senses": 35040,
+      "marked": 223,
+      "pronunciations": 27756,
+      "sha256": "fa841e2e595a3e27f78def5600fd4dad34524b6dfb94fa99aba2106b85b3a7ad"
+    },
+    "lv": {
+      "keys": 124462,
+      "records": 134448,
+      "senses": 172708,
+      "marked": 387,
+      "pronunciations": 1941,
+      "sha256": "d0df7016221735a47ad6890928bd2cb633730abc8ad91bb63af5735ea722d2bb"
+    },
+    "ml": {
+      "keys": 11102,
+      "records": 11688,
+      "senses": 17341,
+      "marked": 275,
+      "pronunciations": 11921,
+      "sha256": "26a24c8df9d4fae1ddf1b1e8f60e750c425cc5cfc9534db8e2c52cb8b93f7672"
+    },
+    "mr": {
+      "keys": 5351,
+      "records": 5970,
+      "senses": 8454,
+      "marked": 63,
+      "pronunciations": 7602,
+      "sha256": "e2ba06276b7a6e56abd9b276b8520d72ea55bd494b1dcf752589a82f921934fe"
+    },
+    "ms": {
+      "keys": 15515,
+      "records": 17812,
+      "senses": 22460,
+      "marked": 924,
+      "pronunciations": 22793,
+      "sha256": "f8c4af65b7747695f057ccddc1efff939c9bf4a5281bace3e7ecaa9373ba41ec"
+    },
+    "my": {
+      "keys": 8545,
+      "records": 10505,
+      "senses": 14777,
+      "marked": 294,
+      "pronunciations": 10786,
+      "sha256": "8e2e3d22c4c458a6c204021a00a8e201229abe13b1ce54fb5c7fa9aa041afdc9"
+    },
+    "nb": {
+      "keys": 76218,
+      "records": 81648,
+      "senses": 94218,
+      "marked": 546,
+      "pronunciations": 20894,
+      "sha256": "7d03b64495728e5da2c423c5e10a1e4557393092ab800864aceb2124aca0a15d"
+    },
+    "ne": {
+      "keys": 2190,
+      "records": 2337,
+      "senses": 3084,
+      "marked": 53,
+      "pronunciations": 2416,
+      "sha256": "17a4de30c5612131bf9cd5ba4fe171984312fd2d13bf2eea4d12ebbd6336eae5"
+    },
+    "nl": {
+      "keys": 137754,
+      "records": 146790,
+      "senses": 190953,
+      "marked": 2239,
+      "pronunciations": 60854,
+      "sha256": "6f5918a377f8677880119cc2de304fe1c6fc44dc7d022e868e56e98808d34ef0"
+    },
+    "nn": {
+      "keys": 58115,
+      "records": 63406,
+      "senses": 73434,
+      "marked": 342,
+      "pronunciations": 9408,
+      "sha256": "18927ca08f30d81a2a9d9b8386b3cf51fedef5916a7df03b70801563e89042e1"
+    },
+    "no": {
+      "keys": 1438,
+      "records": 1454,
+      "senses": 1525,
+      "marked": 13,
+      "pronunciations": 102,
+      "sha256": "4268186c79001f7c7be8c6b33a20ffa6033fcd5dc9b72f7f396d43e67f93733d"
+    },
+    "pa": {
+      "keys": 9533,
+      "records": 10749,
+      "senses": 17797,
+      "marked": 209,
+      "pronunciations": 7436,
+      "sha256": "6c404a993662b07cb4ce88ed43cd9c9c063a5bee175e0e780d1380a66e1a5bf7"
+    },
+    "pl": {
+      "keys": 173485,
+      "records": 200176,
+      "senses": 267966,
+      "marked": 11551,
+      "pronunciations": 221065,
+      "sha256": "63c5ca022b7b1524738d723a4c50b4868502cc0911684cd8082317ebc62bf737"
+    },
+    "pt": {
+      "keys": 424131,
+      "records": 447029,
+      "senses": 527776,
+      "marked": 5485,
+      "pronunciations": 378959,
+      "sha256": "82c096caa86a650c773cf0aefb71bbce39147f8674dbdee2a6099930b6fd5c3d"
+    },
+    "ro": {
+      "keys": 122444,
+      "records": 130571,
+      "senses": 148191,
+      "marked": 1226,
+      "pronunciations": 18785,
+      "sha256": "3a640830938ac7a1dabd69f062b461a04b8986e179819510e3a817ac928b98c9"
+    },
+    "ru": {
+      "keys": 427526,
+      "records": 443260,
+      "senses": 493243,
+      "marked": 9407,
+      "pronunciations": 457328,
+      "sha256": "d0cba5fd43d85ecd72432c1560100395c6c2827bc37e4b19317124f330b0b4c7"
+    },
+    "sh": {
+      "keys": 66636,
+      "records": 70466,
+      "senses": 92304,
+      "marked": 1580,
+      "pronunciations": 56199,
+      "sha256": "e458d73fda8bb4bcef6d4431a5866d0402d0f66b50bf1220ac97e3ee1d8cb7f7"
+    },
+    "sk": {
+      "keys": 17145,
+      "records": 17792,
+      "senses": 21613,
+      "marked": 353,
+      "pronunciations": 34941,
+      "sha256": "1cbc5204ef66ef1d746fcc1bb1bca400478205131676fe8fc81a8a2773d117b1"
+    },
+    "sl": {
+      "keys": 7266,
+      "records": 7746,
+      "senses": 9553,
+      "marked": 95,
+      "pronunciations": 7675,
+      "sha256": "9489885ed24396978d10b7718cb3454042e2d8bcc98852c2af8cad11cae4d605"
+    },
+    "sv": {
+      "keys": 303253,
+      "records": 313822,
+      "senses": 347823,
+      "marked": 4080,
+      "pronunciations": 8019,
+      "sha256": "40152989e6fc9a23650b9993ae8f064faa9384f42c68b15fbc5ce22f823a624b"
+    },
+    "sw": {
+      "keys": 20499,
+      "records": 21723,
+      "senses": 24496,
+      "marked": 101,
+      "pronunciations": 1276,
+      "sha256": "1959dce98e3878d425c50dd79e904c7704d1be55dc817f6b4c7147c52c7f6c2f"
+    },
+    "ta": {
+      "keys": 11203,
+      "records": 13878,
+      "senses": 28744,
+      "marked": 691,
+      "pronunciations": 21381,
+      "sha256": "06ab83e30cf156f38716be842d6154ba65bb79ab6521c876a967bdd735192746"
+    },
+    "te": {
+      "keys": 21818,
+      "records": 23342,
+      "senses": 28688,
+      "marked": 112,
+      "pronunciations": 7171,
+      "sha256": "daefe78a2b777c4ba6cd73c5d946c8f94bff2fd9bcc4e814a776b45fb6d6880d"
+    },
+    "th": {
+      "keys": 17684,
+      "records": 21085,
+      "senses": 27854,
+      "marked": 2260,
+      "pronunciations": 22406,
+      "sha256": "6cd8b080ba100c55800ffd692ff97d5d48c4725c8b78acf72bb84edb90d347c2"
+    },
+    "tl": {
+      "keys": 33685,
+      "records": 40946,
+      "senses": 57063,
+      "marked": 2985,
+      "pronunciations": 93976,
+      "sha256": "6ee7fbfa398894693bd38f9fe9d45028824a5b80fcde07283cc9d6d88d5bf21d"
+    },
+    "tr": {
+      "keys": 41545,
+      "records": 46254,
+      "senses": 60762,
+      "marked": 1038,
+      "pronunciations": 22621,
+      "sha256": "6e4daf33d41a60953c571a2bf2d994e50e3dd783277bb99a76361aeb8579cf13"
+    },
+    "uk": {
+      "keys": 55687,
+      "records": 60297,
+      "senses": 82051,
+      "marked": 2634,
+      "pronunciations": 61171,
+      "sha256": "e5501d02e05a1bebd4e4a94f67f048f53095ff4cd6b151e83457d127c1869371"
+    },
+    "ur": {
+      "keys": 9244,
+      "records": 10507,
+      "senses": 18106,
+      "marked": 166,
+      "pronunciations": 9596,
+      "sha256": "f9361efa419b8293be8bcd501c4cc0b44864bd31857664bbe223a00ba79fa955"
+    },
+    "uz": {
+      "keys": 4446,
+      "records": 4599,
+      "senses": 5267,
+      "marked": 33,
+      "pronunciations": 837,
+      "sha256": "9083c56a58e662bf440f29b4a404ae210220c0aa34adf6519404c887948829e2"
+    },
+    "vi": {
+      "keys": 44831,
+      "records": 52167,
+      "senses": 62555,
+      "marked": 2039,
+      "pronunciations": 104584,
+      "sha256": "b75c088ffc9e278fd968fad845857f06caf9e020825716b8e29eb54ce3fc799d"
+    },
+    "yue": {
+      "keys": 3751,
+      "records": 3751,
+      "senses": 15116,
+      "marked": 0,
+      "pronunciations": 2077,
+      "sha256": "1ad23fd10aed2650b3caaf36acf7379e7165b107bd294f215bd13f7f13476861"
+    },
+    "zh": {
+      "keys": 308701,
+      "records": 328919,
+      "senses": 392965,
+      "marked": 7531,
+      "pronunciations": 776300,
+      "sha256": "0b5be1606a28dc74a86e99375b8aa93c627f21d618d64beaff0aba9642b74aa7"
+    }
+  }
+}

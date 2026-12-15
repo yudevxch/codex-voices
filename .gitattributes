@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.gz binary
+plugins/voices/dictionaries/** linguist-generated=true
+plugins/voices/books/** linguist-generated=true
+plugins/voices/editions/** linguist-generated=true

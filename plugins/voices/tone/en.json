@@ -1,0 +1,79 @@
+{
+  "soft": [
+    "please",
+    "pls",
+    "plz",
+    "if possible",
+    "if you don't mind",
+    "if it's not too much trouble",
+    "would you mind",
+    "when you get a chance",
+    "could you please"
+  ],
+  "correction": [
+    "that's wrong",
+    "that's incorrect",
+    "not what i asked for",
+    "still broken",
+    "that's not right",
+    "do it differently",
+    "you missed",
+    "needs fixing",
+    "still doesn't work"
+  ],
+  "repeat": [
+    "again",
+    "already",
+    "still",
+    "yet again",
+    "once more",
+    "for the third time",
+    "how many times",
+    "i already asked"
+  ],
+  "directed": [
+    "you messed up",
+    "you screwed up",
+    "you got it wrong",
+    "you broke it",
+    "you keep ignoring",
+    "you're not listening",
+    "are you kidding me",
+    "you fucked up",
+    "i have to fix your mistakes"
+  ],
+  "positive": [
+    "almost there",
+    "much better",
+    "great job",
+    "nice work",
+    "looks good",
+    "i love it",
+    "well done",
+    "you nailed it",
+    "exactly what i wanted"
+  ],
+  "harsh": [
+    "for fuck's sake",
+    "ffs",
+    "what the fuck",
+    "wtf",
+    "fucking hell",
+    "bullshit",
+    "this is shit",
+    "this sucks",
+    "damn it",
+    "goddammit"
+  ],
+  "urgent": [
+    "urgent",
+    "urgently",
+    "asap",
+    "right now",
+    "immediately",
+    "as soon as possible",
+    "need it yesterday",
+    "hurry up",
+    "time is running out"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "soft": ["per favore", "per piacere", "se puoi", "se possibile", "quando puoi", "per cortesia", "se non ti dispiace"],
+  "correction": ["è sbagliato", "così non va", "non è quello che ho chiesto", "hai capito male", "in un altro modo", "non così", "va corretto"],
+  "repeat": ["di nuovo", "un'altra volta", "te l'ho già detto", "per l'ennesima volta", "ancora una volta", "è sempre uguale", "continua a succedere"],
+  "directed": ["mi hai rotto le palle", "mi hai stufato", "sei un idiota", "sei un incapace", "mi hai fatto incazzare", "vaffanculo"],
+  "positive": ["quasi pronto", "quasi perfetto", "ottimo lavoro", "mi piace molto", "ben fatto", "ora funziona", "è venuto bene"],
+  "harsh": ["cazzo", "minchia", "porca puttana", "merda", "vaffanculo", "fa cagare"],
+  "urgent": ["urgente", "subito", "il prima possibile", "al più presto", "con urgenza", "immediatamente", "ho fretta"]
+}

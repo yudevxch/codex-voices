@@ -1,0 +1,49 @@
+forms	intent	register	gloss	note
+hazlo bien|hazlo como se debe|hacelo bien|hazlo como dios manda	quality	casual	Cuida el acabado y comprueba el resultado.	«Hacelo» es voseo. Puede ser un recordatorio tras un fallo.
+déjalo fino|déjalo fino fino|dejalo fino	quality	casual	Pule los detalles hasta que todo funcione con fluidez.	En una interfaz puede referirse al aspecto o a la respuesta.
+hazlo chingón|hazlo chingon|que quede chingón	quality	vulgar	Haz un trabajo que destaque por su calidad.	México. El taco refuerza el elogio implícito.
+que quede de puta madre|déjalo de puta madre	quality	vulgar	Quiero un resultado excelente.	En España es una petición enfática. La expresión aislada puede ser irónica.
+de puta madre	ambiguous	vulgar	Excelente, o todo lo contrario si hay sarcasmo.	En España, «de puta madre, se cayó otra vez» expresa fastidio.
+ni de puta coña|ni de coña|ni cagando	refusal	vulgar	Descarto esa opción de plano.	«Ni de coña» es frecuente en España. La negativa es fuerte.
+no lo toques|ni se te ocurra tocarlo|no lo toqués	caution	casual	Deja esa parte tal como está.	Comprueba a qué archivo o comportamiento se refiere el pronombre.
+no la cagues|no la vayas a cagar	caution	vulgar	Ten cuidado de no estropearlo.	Indica preocupación por errores o regresiones.
+sin chapuzas|sin parches raros	quality	casual	Evita arreglos improvisados o frágiles.	Se espera que la solución sea mantenible.
+un apaño|un parchecito	fix	casual	Una solución pequeña, posiblemente temporal.	La urgencia y la duración dependen del resto del mensaje.
+échale un ojo|echale un ojo|dale una mirada	request	casual	Revisa esto y dime qué ves.	Una revisión puede limitarse a observaciones.
+dale caña|métele caña	ambiguous	slang	Avanza con energía o exige más al sistema.	En España, «dale caña al servidor» puede aludir a una prueba de carga.
+por favor|porfa|porfi|plis|porfis|xfa|xfi|porfas	request	casual	Por favor.	Suaviza la petición incluso junto a una palabrota.
+al grano|sin tanta vuelta|sin tanto rollo	simplify	casual	Ve directamente a lo importante.	En una respuesta suele pedir brevedad.
+en cristiano|en palabras simples|sin tecnicismos	explain	casual	Explícalo en lenguaje sencillo.	«En cristiano» suele aludir a la claridad del mensaje.
+no me entero|no pillo nada|no cacho	explain	casual	No lo entiendo todavía.	«No cacho» se oye en Chile. Puede ayudar un ejemplo.
+ahorita	ambiguous	casual	Ahora mismo o dentro de un rato.	El plazo varía por región y situación. Conviene precisar si importa.
+en chinga	hurry	vulgar	Con mucha prisa.	México. Puede implicar un ritmo de trabajo agotador.
+en fa	hurry	slang	Deprisa, en un instante.	México. En una conversación musical puede referirse a la tonalidad.
+para ayer|pa ayer	hurry	casual	Es muy urgente.	Es una exageración habitual sobre el plazo.
+bancá|bancame un toque|aguanta tantito	wait	casual	Espera un momento.	Las primeras formas son rioplatenses. La última es común en México.
+dale|va que va|de una	agree	casual	De acuerdo, sigamos con lo propuesto.	«Dale a guardar» especifica una acción. «¿Dale?» puede pedir confirmación.
+órale|orale	ambiguous	slang	Ánimo, sorpresa o aceptación.	México. «¡Órale, qué rápido!» expresa asombro.
+qué chido|qué chida|chido|chida	praise	slang	Está muy bien o me gusta.	México. Describe el resultado o una impresión general.
+chévere|bacano|bacana|bacán	praise	slang	Muy bueno, agradable o logrado.	«Bacano» es corriente en Colombia y «bacán» en Chile y Perú.
+está de lujo|quedó de diez|una pasada	praise	casual	El resultado me gusta mucho.	En España «una pasada de caro» se queja del precio.
+la rompiste|te la rifaste|te luciste	praise	slang	Hiciste algo sobresaliente.	«Te luciste» tras un error puede ser un reproche irónico.
+se ve padre|qué padre	praise	casual	Me gusta o me parece estupendo.	En México se usa así para valorar cosas o situaciones.
+hostia|ostia|hostias	surprise	vulgar	Sorpresa intensa o sobresalto.	España. Con «dar» o «pegar» puede aludir a un golpe.
+no manches|no manchen	surprise	slang	Me cuesta creerlo o creo que te pasaste.	México. En una instrucción sobre pintura puede ser literal.
+no mames|no mamen	ambiguous	vulgar	Incredulidad, asombro o protesta.	México. «No mames, ya jala» puede celebrar un éxito.
+qué mierda|vaya mierda|qué cagada	frustration	vulgar	El resultado o la situación decepciona mucho.	En una pregunta, «qué mierda pasó» reclama una explicación.
+joder|carajo|coño	ambiguous	vulgar	Interjección enfática de enfado o sorpresa.	«Joder, qué bien» expresa admiración. El uso depende de la región.
+ya valió madre|valió madres|se fue al carajo	frustration	vulgar	Parece que algo ha salido muy mal.	Las dos primeras son mexicanas. Falta saber qué falló.
+la cagué	frustration	vulgar	He cometido un error.	El hablante asume la responsabilidad.
+metí la pata	frustration	casual	Me he equivocado.	Puede aludir tanto a un cambio fallido como a un comentario inoportuno.
+no jala|no tira|no anda|no va ni a palos	fix	casual	Algo no funciona como se esperaba.	«No jala» es común en México. El síntoma aún es impreciso.
+ya jala|ya tira|ya anda	praise	casual	Ahora sí funciona.	Describe una observación favorable sin garantizar todos los casos.
+se petó|ha petado|se reventó	fix	slang	El programa o servicio falló.	En España «petar» puede significar fallar o saturarse.
+se colgó|se quedó pillado|se quedó pegado|se traba	fix	casual	Ha dejado de responder.	En una llamada «colgó» también puede referirse a la desconexión.
+se rompió el build|no compila|falla el build	fix	casual	Hay un fallo al construir el proyecto.	El registro del primer error ayuda a ubicar la causa.
+revierte esto|échalo para atrás|hacé rollback	fix	casual	Se quiere volver a un estado anterior.	Hay que delimitar el cambio al que se refiere «esto».
+me da igual|me da lo mismo	ambiguous	casual	No tengo preferencia o ya estoy cansado del tema.	«Me da igual el color» deja abierta solo esa elección.
+jajaja|jaja|jeje|jsjsjs	humor	casual	Risa escrita o señal de complicidad.	También puede suavizar una crítica incómoda.
+o sea|este...|a ver	filler	casual	Estoy reformulando o introduciendo una idea.	«A ver si puedes» suele introducir una petición indirecta.
+qué onda|qué tal|buenas	greeting	casual	Saludo para abrir la conversación.	«Qué onda con el error» pregunta por el problema.
+gracias mil|se agradece|grax|gracias crack	thanks	casual	Aprecio la ayuda.	El trato de «crack» suele ser amistoso.
+boludo|boluda|pelotudo|pelotuda	ambiguous	offensive	Insulto o forma de dirigirse a alguien cercano.	En el Río de la Plata «che, boludo» puede ser amistoso. «Pelotudo» suele ser más duro.

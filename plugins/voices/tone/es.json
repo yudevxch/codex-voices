@@ -1,0 +1,9 @@
+{
+  "soft": ["por favor", "porfa", "si puedes", "si es posible", "cuando puedas", "si no te importa", "porfis", "porfi"],
+  "correction": ["está mal", "no es lo que pedí", "así no", "de otra manera", "lo entendiste mal", "eso es incorrecto", "no era eso", "hay que corregirlo"],
+  "repeat": ["otra vez", "de nuevo", "ya te dije", "por enésima vez", "te lo repito", "sigue igual", "una vez más", "ya te lo pedí"],
+  "directed": ["me tienes harto", "me tienes harta", "eres un idiota", "eres un inútil", "me tienes hasta los huevos", "vete a la mierda", "no sirves para nada"],
+  "positive": ["casi listo", "casi perfecto", "muy bien hecho", "me gusta mucho", "ya casi está", "buen trabajo", "quedó genial", "ahora sí funciona"],
+  "harsh": ["joder", "mierda", "carajo", "coño", "hostias", "puta madre", "que te jodan", "chingada madre"],
+  "urgent": ["urgente", "cuanto antes", "para ayer", "lo antes posible", "ahora mismo", "corre prisa", "de inmediato"]
+}

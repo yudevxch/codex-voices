@@ -1,0 +1,48 @@
+forms	intent	register	gloss	note
+fais ça bien|fais ça proprement|fais du bon boulot	quality	casual	Soigne le travail et vérifie le résultat.	La remarque peut rappeler une exigence après un premier essai.
+fais ça nickel|fais ça aux petits oignons|peaufine ça	quality	casual	Apporte un soin particulier aux finitions.	Pour une interface, cela peut viser les détails visuels.
+un truc propre|du code propre|un truc carré	quality	casual	Je veux un résultat clair et fiable.	Pour du code, la lisibilité et la maintenance comptent.
+pas de bidouille|sans bidouille|pas de bricolage|sans rustine	quality	casual	Évite une solution improvisée ou fragile.	Le problème mérite une correction durable.
+une rustine|une bidouille|un bricolage	ambiguous	casual	Un correctif de fortune ou une astuce.	Vérifie si la personne accepte le compromis ou le critique.
+touche pas à ça|n'y touche pas|ne touche pas à ça|laisse tel quel	caution	casual	Garde cette partie intacte.	À relier à l’élément mentionné juste avant.
+laisse tomber|laisse béton|oublie ça	refusal	casual	Abandonne cette piste ou cette demande.	« Laisse béton » est une forme en verlan, souvent plaisante.
+même pas en rêve|hors de question|pas moyen	refusal	casual	Je refuse ou je considère cela impossible.	« Pas moyen de compiler » signale plutôt un obstacle.
+stp|svp|stpl|s'il te plaît|s'il vous plaît|s'il te plait	request	casual	Formule qui adoucit une demande.	« Svp » peut s’adresser à une seule personne vouvoyée.
+tu peux jeter un œil|jette un œil|jette un oeil|regarde vite fait	request	casual	Examine rapidement ce point.	Une première lecture peut suffire avant de proposer des changements.
+tu peux me dépanner|file-moi un coup de main|donne-moi un coup de main	request	casual	J’ai besoin d’aide pour avancer.	Le verbe « dépanner » peut viser une personne ou une machine.
+pas de blabla|sans blabla|va droit au but|fais court	simplify	casual	Donne une réponse brève et concrète.	La personne cherche souvent le résultat en premier.
+en français courant|en clair|sans jargon	explain	casual	Utilise des mots accessibles.	« En clair » peut aussi désigner des données non chiffrées.
+j'ai rien capté|j'ai rien pigé|je pige pas|j'ai pas compris	explain	casual	L’explication ne m’a pas permis de comprendre.	Un exemple minimal peut débloquer la discussion.
+ça veut dire quoi|c'est quoi ce truc	explain	casual	Je cherche à comprendre le sens ou le rôle de quelque chose.	« Ce truc » peut trahir de l’agacement.
+fissa|illico|au plus vite|ça urge	hurry	casual	C’est urgent, fais vite.	Le délai exact reste à déterminer.
+vite fait|en deux deux|en deux-deux	hurry	slang	Rapidement ou en peu de mots.	« Résume vite fait » vise souvent la concision.
+deux secondes|attends voir|bouge pas|une seconde	wait	casual	Fais une courte pause.	« Attends voir » peut introduire une rectification.
+ça marche|ça roule|ça me va|ça le fait	agree	casual	D’accord, ou le résultat convient.	Pour un programme, « ça marche » peut confirmer un fonctionnement observé.
+c'est bon|c'est ok	ambiguous	casual	Cela convient, c’est terminé ou ça suffit.	« C’est bon, arrête » demande de s’arrêter.
+vas-y|vas y|go pour ça	agree	casual	Je t’encourage à poursuivre la proposition en cours.	« Vas-y doucement » appelle à la prudence.
+nickel|impeccable|au poil|tip top|au top	praise	casual	Le résultat me convient très bien.	Après une panne, le ton peut être ironique.
+ça déchire|ça claque|ça envoie du lourd|c'est une tuerie	praise	slang	C’est particulièrement réussi ou impressionnant.	Sur une maquette, il s’agit souvent d’un effet visuel.
+c'est ouf|un truc de ouf	surprise	slang	C’est incroyable.	« Ouf » en verlan vient de « fou ». L’étonnement peut être négatif.
+ouf	ambiguous	casual	Soulagement ou forme familière de « fou ».	« Ouf, ça passe » marque le soulagement. « Pas ouf » est une réserve.
+pas ouf|pas terrible|bof bof|bof	frustration	casual	Le résultat ne convainc pas vraiment.	La critique peut rester très mesurée.
+de ouf|grave bien|vachement|carrément	emphasis	slang	Très, beaucoup ou tout à fait.	« Grave » dans « un bug grave » qualifie la sévérité.
+putain|ptn	ambiguous	vulgar	Exclamation liée à une émotion forte.	« Putain, c’est beau » est admiratif. Devant un nom, « ce putain de » peut marquer l’exaspération.
+punaise	ambiguous	casual	Juron atténué de surprise ou d’agacement.	En parlant d’insectes ou de matériel de bureau, il peut s’agir du nom commun.
+bordel|merde|fait chier|ça me fait chier	frustration	vulgar	Quelque chose m’agace fortement.	« Bordel » peut aussi qualifier un grand désordre.
+c'est de la merde|c'est à chier	frustration	vulgar	Je trouve le résultat très mauvais.	La critique vise souvent le travail ou l’outil.
+c'est pourri	frustration	casual	Le résultat est très décevant.	L'expression peut aussi qualifier quelque chose qui s'est dégradé.
+j'en ai marre|ça me saoule|ça me gave|j'en peux plus	frustration	casual	Je perds patience ou je suis à bout.	« J’en peux plus » avec des rires peut marquer l’hilarité.
+ça plante|ça crashe|ça a planté|ça a crashé	fix	casual	Le logiciel s’arrête ou cesse de répondre.	Cherche l’action qui déclenche la panne.
+ça rame|ça mouline|ça lag|ça lague	fix	casual	Le système est lent ou semble bloqué.	« Ça mouline » peut décrire une attente interminable.
+ça marche pas|ça ne marche pas|ça passe pas|ça fonctionne pas	fix	casual	Le comportement attendu ne se produit pas.	« Ça passe pas » peut aussi parler d’un test ou d’une validation.
+ça marche plus|ça ne marche plus|ça a pété	fix	casual	Quelque chose qui fonctionnait est tombé en panne.	Un changement récent peut fournir un indice.
+ça part en vrille|ça déconne|ça bugue|ça bug	fix	slang	Le comportement devient anormal.	Les symptômes restent à préciser.
+tu gères|t'assures|bien joué|chapeau	praise	casual	Bravo pour le travail.	« Tu gères ça ? » peut en revanche demander qui s’en charge.
+merci bien|merci mille fois|merci bcp|merci beaucoup	thanks	casual	Je te remercie.	« Merci bien » peut être ironique après une déconvenue.
+mdr|ptdr|xptdr|ahah|haha	humor	slang	Marque écrite de rire ou d’amusement.	Une réaction amusée peut accompagner un vrai signalement de panne.
+bah|euh|ben voilà	filler	casual	Hésitation ou transition vers une autre idée.	« Ben voilà » peut aussi saluer la résolution d’un problème.
+genre	ambiguous	casual	Catégorie, approximation ou exemple.	Dans « un truc genre un bouton », le bouton illustre la demande.
+wesh|coucou|salut tout le monde	greeting	casual	Salutation familière.	« Wesh » peut également interpeller ou manifester une surprise.
+c'est plate|c'est poche	frustration	casual	C’est décevant ou ennuyeux.	Québec. « C’est plate » peut exprimer de la sympathie pour un contretemps.
+tabarnak|tabarnac|osti|câlisse	ambiguous	vulgar	Juron québécois qui intensifie la réaction.	Selon la suite, il peut exprimer la colère ou l’admiration.
+va te faire foutre|connard|connasse	insult	offensive	Marque franche d’hostilité quand elle vise quelqu’un.	Dans une citation, garde la distinction entre la personne qui rapporte et celle qui insulte.

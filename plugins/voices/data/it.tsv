@@ -1,0 +1,38 @@
+forms	intent	register	gloss	note
+fallo bene|fai le cose per bene|fallo come si deve	quality	casual	Lavora con cura e controlla che il risultato funzioni.	Può esprimere aspettative alte o insoddisfazione per un tentativo precedente.
+fallo a regola d'arte|fai un lavoro coi fiocchi|fallo coi fiocchi	quality	casual	Punta a un risultato eccellente anche nei dettagli.	Per un sito può riguardare sia l’aspetto sia l’uso.
+niente pezze|senza accrocchi|senza pasticci	quality	casual	Evita soluzioni improvvisate o difficili da mantenere.	Una «pezza» è spesso un rimedio temporaneo.
+mettici una pezza|mettici una toppa	fix	casual	Trova un rimedio al problema immediato.	Il rimedio può essere provvisorio.
+dagli una sistemata|sistemalo|sistemala|mettilo a posto	fix	casual	Correggi ciò che non va.	«Una sistemata» suggerisce in genere un intervento circoscritto.
+non toccarlo|non toccarla|lascia tutto com'è	caution	casual	Mantieni invariata la parte indicata.	L’oggetto può essere stato nominato nella frase precedente.
+lascia stare|lascia perdere|anche no	refusal	casual	Preferisco accantonare questa possibilità.	«Anche no» può essere ironico ma resta un segnale negativo.
+col cavolo|neanche per sogno|manco per sogno	refusal	casual	Escludo questa possibilità.	La risposta è più decisa di un semplice «forse».
+per favore|per piacere|per cortesia	request	neutral	Formula di cortesia per una richiesta.	Da sola in tono secco può anche esprimere esasperazione.
+dacci un occhio|dai un'occhiata|buttaci un occhio	request	casual	Controlla brevemente questo punto.	Può bastare una prima valutazione.
+mi dai una mano|mi dai una dritta|mi aiuti un attimo	request	casual	Vorrei una mano o un consiglio pratico.	«Una dritta» suggerisce un’indicazione breve.
+falla breve|senza giri di parole|vai al sodo	simplify	casual	Arriva subito al punto.	Di solito riguarda la lunghezza della risposta.
+in soldoni|terra terra|in parole povere	explain	casual	Spiegalo in modo semplice e concreto.	Un caso pratico vale più di molti termini tecnici.
+non ci ho capito un tubo|non ci capisco niente|non ci arrivo	explain	casual	Mi serve un’altra spiegazione.	Indica difficoltà anche quando il tono è scherzoso.
+al volo|in due secondi|di corsa	hurry	casual	Mi serve rapidamente.	«Un esempio al volo» è spesso anche breve.
+aspetta un attimo|fermo un secondo|un attimo solo	wait	casual	Fai una breve pausa.	Può precedere una correzione della richiesta.
+ci sta|va benissimo|d'accordissimo|affare fatto	agree	casual	Mi sembra una buona proposta.	«Ci sta?» può chiedere se un elemento entra nello spazio disponibile.
+dai su|dai dai|forza dai	ambiguous	casual	Incoraggiamento o impazienza.	«Ma dai!» può segnalare incredulità.
+che figata|che figo|spacca|una bomba	praise	slang	Mi sembra davvero riuscito.	«Spacca tutto» può invece descrivere una modifica che rompe il programma.
+tanta roba|fatto da dio|da paura	praise	slang	Risultato notevole o sorprendente.	«Una lentezza da paura» intensifica un difetto.
+mizzica	surprise	slang	Esclamazione di stupore o fastidio.	In Sicilia è una forma attenuata rispetto a «minchia».
+minchia	ambiguous	vulgar	Esclamazione enfatica di sorpresa o irritazione.	Di origine siciliana. «Minchia, che bello» esprime ammirazione.
+che cazzo|cazzo|porca puttana	ambiguous	vulgar	Reazione forte di sorpresa o rabbia.	«Che cazzo succede?» cerca spesso una spiegazione urgente.
+che casino|che macello|che bordello	frustration	casual	C’è molta confusione.	In «mi piace un casino» la stessa parola indica quantità.
+che palle|mi sono rotto|mi sono stufato	frustration	casual	Sto perdendo la pazienza.	«Mi sono rotto» con una parte del corpo può essere letterale.
+fa cagare|è una merda	frustration	vulgar	Il risultato mi sembra pessimo.	Di solito la critica riguarda il prodotto o l’esperienza.
+fa schifo	frustration	casual	Provo un forte disgusto o disappunto.	Può esprimere un giudizio molto negativo sulla qualità.
+non va|non gira|non parte|non funziona più	fix	casual	Il programma ha un problema di esecuzione.	«Non parte» restringe il problema all’avvio.
+si impalla|si è impallato|si pianta|si è piantato	fix	slang	Il sistema si blocca.	Può rimanere aperto senza rispondere.
+si blocca|non risponde	fix	neutral	Il programma sembra fermo.	In una conversazione «non risponde» potrebbe riferirsi a una persona.
+crasha|è crashato|va in crash	fix	slang	L’applicazione si interrompe in modo inatteso.	Verifica l’ultima operazione riuscita prima dell’errore.
+va a scatti|lagga|è lentissimo	fix	casual	La risposta è lenta o irregolare.	Può riguardare la rete, il video o l’interfaccia.
+gira che è una meraviglia|fila liscio|va alla grande	praise	casual	Sembra funzionare molto bene.	È un riscontro positivo sul caso osservato.
+grazie mille|grazie di cuore|grz|grazie un sacco	thanks	casual	Apprezzo l’aiuto.	«Grz» è una forma abbreviata da messaggio.
+ahahah|ahah|muoio dal ridere	humor	casual	Riso o divertimento.	Può attenuare una critica.
+boh|mah|ehm|cioè	filler	casual	Esitazione, dubbio o riformulazione.	«Boh» spesso segnala che manca una risposta. «Cioè?» ne chiede una più chiara.
+vaffanculo|vaffa|stronzo	insult	offensive	Sfogo ostile o insulto se rivolto a una persona.	Un’imprecazione contro il programma può esprimere esasperazione.

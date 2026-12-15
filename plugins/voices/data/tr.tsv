@@ -1,0 +1,39 @@
+forms	intent	register	gloss	note
+adam gibi yap|düzgün yap|hakkını ver|özenerek yap	quality	casual	İşi özenle yap ve sonucu kontrol et.	İlk ifade sert bir uyarı gibi duyulabilir. İşin hangi yönünün eksik olduğunu bağlamdan çıkar.
+baştan savma yapma|üstünkörü yapma|özensiz yapma	quality	casual	Ayrıntıları atlamadan dikkatli çalış.	Olumsuzluk eki burada özensiz çalışmaya itirazı gösterir.
+tertemiz olsun|pırıl pırıl olsun	quality	casual	Düzenli ve kusursuza yakın bir sonuç bekleniyor.	Kod için okunabilirlik, tasarım için görsel düzen öne çıkabilir.
+lütfen|ltfn|rica etsem|zahmet olmazsa	request	casual	İsteği daha nazik bir biçimde dile getirir.	Soru biçimindeki bir cümle de rica olabilir.
+bi bak|bir bakar mısın|bi baksana|göz at	request	casual	İncele ve fikrini söyle.	“Bi” konuşma dilinde “bir” sözcüğünün kısalmış hâlidir.
+hallet|halleder misin|bi el at|bir el at	request	casual	Konuyla ilgilen veya çözmek için yardımcı ol.	Kapsamı önceki mesajdaki soruna göre belirle.
+eline sağlık|ellerine sağlık|eline saglik	thanks	casual	Emeğin için teşekkür ederim, güzel olmuş.	Yemek dışında bir işin bitiminde de söylenir.
+eyvallah|eyw	ambiguous	casual	Teşekkür, kabul ya da vedalaşma ifadesi.	“Benden eyvallah” çoğu zaman vedadır. Bir öneriye cevap olarak kabul anlamı taşıyabilir.
+helal olsun|helal be|efsane olmuş|on numara	praise	slang	Çok başarılı buldum.	“On numara” bir sayı veya beden bilgisiyse gerçek anlamı öne çıkar.
+çok iyi olmuş|harika olmuş|süper olmuş	praise	casual	Sonucu beğendim.	Ardından yeni bir sorun anlatılıyorsa alay ihtimalini düşün.
+oha|yok artık|hadi ya|vay be	surprise	casual	Bu gerçekten şaşırtıcı.	“Oha” kaba gelebilir. “Hadi ya” üzücü bir habere de tepki olabilir.
+harbi|cidden|valla|vallahi	emphasis	casual	Söylediğimi vurguluyorum veya doğruluğunu soruyorum.	“Harbi mi?” çoğunlukla şaşkınlıkla onay ister.
+lan|ulan|olm	ambiguous	slang	Samimi bir sesleniş veya sert bir çıkış.	Yakınlık ve cümlenin geri kalanı belirleyicidir. “Olm” bazen “oğlum” kısaltmasıdır.
+amk|aq	emphasis	vulgar	Kaba bir duygu vurgusu veya küfür.	Tek başına kime yöneldiğini göstermez. Teknik metinde büyük harfli kısaltmalar başka anlam taşıyabilir.
+bok gibi|boktan	frustration	vulgar	Sonuç çok kötü bulunmuş.	Beğenilmeyen özelliği sonraki sözlerde ara.
+berbat olmuş|çok kötü olmuş	frustration	casual	Ortaya çıkan sonuç beklentiyi karşılamamış.	Eleştirinin neye yöneldiğine dikkat et.
+sıçtık|sıçtım|işler boka sardı	frustration	vulgar	Ciddi bir sorun çıktı veya hata yaptım.	“Sıçtım” konuşanın kendi hatasını kabul etmesi olabilir.
+siktir git|siktir ol git	insult	offensive	Sert ve aşağılayıcı bir uzaklaştırma sözü.	Bir alıntıyla doğrudan hitabı ayır. Tek başına “siktir” şaşkınlık da anlatabilir.
+yeter artık|bıktım|canıma tak etti	frustration	casual	Bu durumdan iyice sıkıldım.	Hangi sorunun sürekli tekrarlandığını anlamaya çalış.
+boş ver|boşver|vazgeçtim|kalsın	refusal	casual	Konuyu bırak veya şimdilik olduğu gibi kalsın.	“Kalsın” bazen bir seçeneğin korunmasını ister. Önceki soruya bak.
+elleme|dokunma|değiştirme|olduğu gibi bırak	refusal	casual	Belirtilen kısmı değiştirme.	“Sadece başlığa dokunma” gibi bir sınır varsa hangi parçanın korunduğuna dikkat et.
+pushlama|push etme|merge etme|deploy etme|yayına alma	refusal	slang	Belirtilen kod veya yayın işlemini yapma.	Kodu göndermek, birleştirmek ve yayına almak farklı işlemlerdir.
+dur bi|bi saniye|bir dakika|bekle bir	wait	casual	Kısa süre bekle, ek bir açıklama gelebilir.	“Bir dakika!” bir itirazın başlangıcı da olabilir.
+acelesi yok|acele etme|rahat ol	wait	casual	Acele etmene gerek yok.	“Rahat ol” başka bir bağlamda güven vermek için kullanılır.
+acele et|acil lazım|bir an önce|hemen şimdi	hurry	casual	Mümkün olduğunca çabuk sonuç bekleniyor.	Önceliği cümlede sözü edilen işe ver.
+kafam basmadı|çakmadım|anlamadım gitti	explain	slang	Konuyu anlayamadım, başka türlü açıkla.	“Çakmadım” bir çividen söz ediliyorsa gerçek anlamındadır.
+basitçe anlat|tane tane anlat|çocuğa anlatır gibi	explain	casual	Kolay anlaşılır sözcüklerle adım adım açıkla.	İstenen anlatım biçiminden konuşanın yaşını çıkarma.
+lafı uzatma|sadede gel|kısa kes|kısa ve öz	simplify	casual	Ana noktaya geç ve kısa tut.	Önce sonucu, ardından gerekiyorsa önemli koşulu söyle.
+abartma|kasma|fazla kasma	simplify	casual	Gereğinden fazla uğraşma veya karmaşıklaştırma.	“Oyunda kasma var” performans sorununu anlatır.
+düzelt şunu|şunu düzelt|fixle|toparla şunu	fix	casual	Sözü edilen hatayı gider veya dağınıklığı düzelt.	“Fixle” yazılım sohbetlerinde kullanılan melez bir fiildir.
+patladı|çöktü|uygulama attı	frustration	slang	İşlem başarısız oldu veya uygulama aniden kapandı.	“Patladı” başka bir bağlamda ani bir artışı da anlatabilir.
+kasıyor|donuyor|takılıyor|lag var	frustration	slang	Sistem yavaşlıyor veya bir süre tepki vermiyor.	Sorunun hangi işlem sırasında ortaya çıktığı önemlidir.
+sakın bozma|bozma|aman dikkat	caution	casual	Çalışan kısımları koru, dikkatli davran.	“Sakın” uyarıyı güçlendirir.
+aynen|olur tamam|tamamdır|tmmdır|okeydir	agree	casual	Kabul ediyorum veya aynı fikirdeyim.	“Aynen aynen” alaycı da olabilir, önceki mesajla karşılaştır.
+koptum|gülmekten öldüm|patladım	humor	slang	Çok güldüm.	“Dersten koptum” sözü dikkatin dağıldığını da anlatabilir.
+şey yani|nasıl desem|ııı|eee	filler	casual	Düşünürken verilen ara veya söz arayışı.	“Eee?” tek başına anlatılanın devamını istemek için kullanılabilir.
+sağ ol|sağol|sagol|teşekkürler|tşk|tsk	thanks	casual	Teşekkür ediyorum.	Kısaltmalar sohbet dilinde yaygındır. “TSK” resmî bir kurumun kısaltması da olabilir.
+selam|slm|naber|nbr|ne haber	greeting	casual	Selamlaşma veya hâl hatır sorma.	“Naber” ve “nbr” yakın arkadaşlar arasında daha doğaldır.

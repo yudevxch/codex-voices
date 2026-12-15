@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "voices",
+  "version": "0.1.0",
+  "description": "Interpret regional vocabulary, informal requests and corrections using local dictionaries and optional audio cues.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Voices",
+        "shortDescription": "Understand slang, regional words and feedback",
+        "longDescription": "Compare possible meanings, distinguish praise from repeated complaints, and use optional measurements from a local speech recording.",
+        "developerName": "Voices contributors",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Разбери смысл и тон этой фразы в контексте.",
+          "Check the regional meanings of this expression."
+        ]
+      }
+    }
+  }
+}

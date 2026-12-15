@@ -1,0 +1,11 @@
+node_modules/
+.serena/
+*.wav
+*.bin
+*.sql
+*.jsonl
+*.jsonl.gz
+plugins/voices/private-books/
+.env
+.env.*
+.DS_Store

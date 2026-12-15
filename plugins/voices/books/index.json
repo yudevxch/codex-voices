@@ -1,0 +1,43 @@
+{
+  "hashes": {
+    "29765.txt": "86fb9c28c32008ea288ca4bcf34f4f0d3d11ccf9e0898294d98b73671497f1d3",
+    "5402.txt": "45627458ee4604afb468292dfd1fc979321f3fc9b922a4b1e68fbed6bd8ca144",
+    "20738.txt": "d2288c92c752ca3ba8a7035405650b44675307fc4f0b982239deb8da7df2fbfb",
+    "58782.txt": "b5712de8159c8d6f50255e34ec8c6975f6bf35ad1837f5779de6fe96d9193b39",
+    "74672.txt": "065d9860d96b9342dff6692b0c77601fff0c6767624d9ca197536aca56882132"
+  },
+  "books": {
+    "webster": 117848,
+    "grose": 3959,
+    "calderon": 17634,
+    "stromer": 34210,
+    "heath-fr": 37389,
+    "heath-en": 46239
+  },
+  "languages": {
+    "en": {
+      "keys": 115307,
+      "records": 185680,
+      "senses": 185680,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "ff6d5067acc988c39f300550427b90b1d9acc6ff28116380d6f05cf1605ed093"
+    },
+    "es": {
+      "keys": 34167,
+      "records": 34210,
+      "senses": 34210,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "ceea9c900b57be186620712e32ca60adb7ed0ad0d52576527ef1e087a91cbc2f"
+    },
+    "fr": {
+      "keys": 35201,
+      "records": 37389,
+      "senses": 37389,
+      "marked": 0,
+      "pronunciations": 0,
+      "sha256": "deea39af32fda25850ea5ddf3f04d3fc552df1e25fd07ff3b024de5a237d11b7"
+    }
+  }
+}

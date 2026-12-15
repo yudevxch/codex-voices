@@ -1,0 +1,9 @@
+{
+  "soft": ["s'il te plaît", "s'il vous plaît", "stp", "svp", "si possible", "si tu peux", "quand tu peux", "si ça ne te dérange pas"],
+  "correction": ["c'est faux", "ce n'est pas ça", "c'est pas ça", "pas comme ça", "autrement", "tu as mal compris", "il faut corriger", "c'est incorrect"],
+  "repeat": ["encore une fois", "à nouveau", "je te l'ai déjà dit", "pour la énième fois", "je me répète", "toujours pareil", "ça recommence"],
+  "directed": ["tu me saoules", "tu me fais chier", "tu m'énerves", "tu es nul", "t'es nul", "va te faire foutre", "tu me gonfles"],
+  "positive": ["presque fini", "presque parfait", "beau travail", "bien joué", "j'aime beaucoup", "ça marche enfin", "c'est réussi"],
+  "harsh": ["putain", "ptn", "merde", "bordel", "fait chier", "à chier", "tabarnak"],
+  "urgent": ["urgent", "ça urge", "de toute urgence", "tout de suite", "au plus vite", "dès que possible", "illico"]
+}

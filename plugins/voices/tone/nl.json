@@ -1,0 +1,64 @@
+{
+  "soft": [
+    "alsjeblieft",
+    "alstublieft",
+    "aub",
+    "als het kan",
+    "als je tijd hebt",
+    "zou je misschien",
+    "als je wilt"
+  ],
+  "correction": [
+    "dat klopt niet",
+    "dit klopt niet",
+    "dat is fout",
+    "nog steeds stuk",
+    "het werkt nog steeds niet",
+    "dat bedoelde ik niet",
+    "doe het anders"
+  ],
+  "repeat": [
+    "weer",
+    "alweer",
+    "nog steeds",
+    "voor de zoveelste keer",
+    "hoe vaak nog",
+    "ik had toch gevraagd",
+    "opnieuw"
+  ],
+  "directed": [
+    "je hebt het verpest",
+    "je luistert niet",
+    "je hebt het gesloopt",
+    "je hebt het stukgemaakt",
+    "hou je me voor de gek",
+    "ik moet jouw fouten herstellen"
+  ],
+  "positive": [
+    "bijna klaar",
+    "veel beter",
+    "goed gedaan",
+    "mooi werk",
+    "ziet er goed uit",
+    "precies wat ik wilde",
+    "ga zo door"
+  ],
+  "harsh": [
+    "godverdomme",
+    "verdomme",
+    "wat de fuck",
+    "wat een kutzooi",
+    "ik ben het zat",
+    "wat een gezeik",
+    "klotezooi"
+  ],
+  "urgent": [
+    "dringend",
+    "met spoed",
+    "zo snel mogelijk",
+    "meteen",
+    "per direct",
+    "liefst gisteren",
+    "schiet op"
+  ]
+}

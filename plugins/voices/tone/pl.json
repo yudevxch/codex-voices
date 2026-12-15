@@ -1,0 +1,69 @@
+{
+  "soft": [
+    "proszę",
+    "poproszę",
+    "jeśli możesz",
+    "jeśli można",
+    "jeśli to możliwe",
+    "byłbym wdzięczny",
+    "byłabym wdzięczna",
+    "jak znajdziesz chwilę"
+  ],
+  "correction": [
+    "to błąd",
+    "to nie tak",
+    "to nie to",
+    "źle to działa",
+    "nadal nie działa",
+    "popraw błąd",
+    "trzeba poprawić",
+    "zrób inaczej"
+  ],
+  "repeat": [
+    "znowu",
+    "znów",
+    "po raz kolejny",
+    "ile razy",
+    "przecież prosiłem",
+    "przecież prosiłam",
+    "wciąż",
+    "nadal"
+  ],
+  "directed": [
+    "zepsułeś to",
+    "zepsułaś to",
+    "nie słuchasz mnie",
+    "muszę po tobie poprawiać",
+    "ty sobie żartujesz",
+    "co ty wyprawiasz",
+    "zawaliłeś",
+    "zawaliłaś"
+  ],
+  "positive": [
+    "prawie gotowe",
+    "dużo lepiej",
+    "dobra robota",
+    "świetna robota",
+    "podoba mi się",
+    "tak trzymaj",
+    "o to chodziło"
+  ],
+  "harsh": [
+    "kurwa",
+    "kurde mać",
+    "ja pierdolę",
+    "do cholery",
+    "co do chuja",
+    "szlag mnie trafia",
+    "mam tego dość"
+  ],
+  "urgent": [
+    "pilnie",
+    "pilne",
+    "natychmiast",
+    "jak najszybciej",
+    "na wczoraj",
+    "na już",
+    "pospiesz się"
+  ]
+}

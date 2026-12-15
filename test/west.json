@@ -1,0 +1,107 @@
+[
+  {
+    "lang": "ru",
+    "text": "Да блядь, сделай уже нормально, сколько можно за тобой исправлять?",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "ru",
+    "text": "Пожалуйста, исправь ошибку в названии вкладки.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "ru",
+    "text": "Отличная работа, мне нравится новый вид меню!",
+    "expected": "positive"
+  },
+  {
+    "lang": "en",
+    "text": "For fuck's sake, you broke it again after I fixed it.",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "en",
+    "text": "Could you please take another look? That's not what I asked for.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "en",
+    "text": "Great job, the new layout looks good!",
+    "expected": "positive"
+  },
+  {
+    "lang": "uk",
+    "text": "Ти не слухаєш, скільки можна за тобою виправляти?",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "uk",
+    "text": "Виправ помилку в заголовку, будь ласка.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "uk",
+    "text": "Гарна робота, мені подобається нове меню!",
+    "expected": "positive"
+  },
+  {
+    "lang": "pl",
+    "text": "Znowu muszę po tobie poprawiać, ile razy można?",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "pl",
+    "text": "Popraw błąd w nagłówku, proszę.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "pl",
+    "text": "Świetna robota, podoba mi się nowy widok!",
+    "expected": "positive"
+  },
+  {
+    "lang": "de",
+    "text": "Du hast es kaputt gemacht, schon wieder!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "de",
+    "text": "Korrigiere den Fehler im Titel bitte, wenn du Zeit hast.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "de",
+    "text": "Gut gemacht, das neue Menü gefällt mir!",
+    "expected": "positive"
+  },
+  {
+    "lang": "nl",
+    "text": "Je luistert niet, ik moet alweer alles zelf aanpassen.",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "nl",
+    "text": "Dat klopt niet, zou je misschien de titel even aanpassen?",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "nl",
+    "text": "Goed gedaan, het nieuwe menu ziet er goed uit!",
+    "expected": "positive"
+  },
+  {
+    "lang": "tr",
+    "text": "Yine bozdun, kaç kere söyledim!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "tr",
+    "text": "Mümkünse başlıktaki hatayı düzelt lütfen.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "tr",
+    "text": "Eline sağlık, tam istediğim gibi olmuş!",
+    "expected": "positive"
+  }
+]
