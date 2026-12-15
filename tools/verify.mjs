@@ -5,7 +5,7 @@ import { gunzipSync } from 'node:zlib'
 import { normalize } from '../plugins/voices/lib/normalize.mjs'
 import assert from 'node:assert/strict'
 
-for (const name of ['dictionaries','editions','books','varieties']) {
+for (const name of ['dictionaries','editions','books','varieties','speech']) {
   const dir=new URL('../plugins/voices/'+name+'/',import.meta.url)
   const index=JSON.parse(readFileSync(new URL('index.json',dir)))
   let checked=0

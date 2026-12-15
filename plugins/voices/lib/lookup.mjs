@@ -11,12 +11,13 @@ const catalog = {
 }
 const packs = new Map()
 const indexes = new Map()
-let varieties={}
-for (const name of ['dictionaries', 'editions', 'books', 'private-books', 'varieties']) {
+let varieties={}, sources={}
+for (const name of ['dictionaries', 'editions', 'books', 'private-books', 'varieties', 'speech']) {
   const dir = join(root, name)
   if (fs.existsSync(join(dir,'index.json'))) {
     const index=JSON.parse(fs.readFileSync(join(dir,'index.json')))
     packs.set(dir, index.languages)
+    if (name==='speech') sources=index.sources
     if (index.varieties) varieties=index.varieties
   }
 }
@@ -50,12 +51,24 @@ function rows(dir, lang, key) {
 
 export function lookup(word, lang, {full=false}={}) {
   if (!languages.includes(lang)) throw Error('Choose a supported --lang for dictionary lookup')
-  const key = normalize(word, lang)
-  const entries = [], attestations=[]
+  const key = normalize(word, lang).replace(/(?<=[а-яё])\u0301/gu,'')
+  const entries = [], attestations=[], pronunciations=[], homophones=[], concepts=[]
   for (const [dir, data] of packs) {
     if (!Object.hasOwn(data,lang)) continue
     for (const [term, pos, senses, ipa, ed='en',origin] of rows(dir, lang, key)) {
-      if (ed==='private') {
+      if (ed==='speech' || ed==='stress') {
+        const alphabet = ed==='stress'?'stress':pos==='cmu'?'ARPABET':'IPA'
+        pronunciations.push({term,variant:pos,alphabet,values:ipa,source:sources[pos],...origin})
+      } else if (ed==='peers') {
+        const variant=pos.replace(/-peers$/,'')
+        homophones.push({variant,source:sources[variant],phone:origin.phone,words:origin.words})
+      } else if (ed==='wordnet') {
+        concepts.push({term,lexicon:pos,source:sources[pos],english:senses[0][0][0],...origin})
+      } else if (ed==='historical') {
+        const definition=senses[0][0][0]
+        entries.push({term,book:pos,historical:true,source:sources[pos],
+          definition:full||definition.length<=640?definition:definition.slice(0,640)+'…'})
+      } else if (ed==='private') {
         const [[[definition],[region,period]]]=senses
         entries.push({term,source:origin,definition,region,period,personal:true})
       } else if (ed==='panlex') {
@@ -75,5 +88,5 @@ export function lookup(word, lang, {full=false}={}) {
   }
   const rank = item => (item.term===word ? 0 : 4)+(item.edition===lang ? 0 : item.book ? 2 : 1)
   entries.sort((a,b)=>rank(a)-rank(b))
-  return {word,lang,entries,attestations,attribution:'Adapted from Wiktionary contributors, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . PanLex vocabulary under CC0. Historical books credited separately.'}
+  return {word,lang,entries,attestations,pronunciations,homophones,concepts,attribution:'Adapted from Wiktionary contributors, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . PanLex vocabulary under CC0. Speech and concept data have separate licenses in speech/licenses. Historical books credited separately.'}
 }

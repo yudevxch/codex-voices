@@ -6,7 +6,10 @@
     "wenn du magst",
     "wenn du zeit hast",
     "wärst du so nett",
-    "wenn es dir nichts ausmacht"
+    "wenn es dir nichts ausmacht",
+    "wenn du kurz zeit hast",
+    "wenn du einen moment hast",
+    "sei so gut"
   ],
   "correction": [
     "das ist falsch",
@@ -15,7 +18,12 @@
     "immer noch kaputt",
     "das war anders gemeint",
     "funktioniert immer noch nicht",
-    "korrigiere den fehler"
+    "korrigiere den fehler",
+    "hier ist ein fehler",
+    "da ist ein fehler",
+    "korrigiere den tippfehler",
+    "das stimmt nicht",
+    "am thema vorbei"
   ],
   "repeat": [
     "schon wieder",
@@ -25,7 +33,10 @@
     "nochmal",
     "zum wiederholten mal",
     "wie oft denn noch",
-    "ich habe doch gesagt"
+    "ich habe doch gesagt",
+    "zum dritten mal",
+    "immer wieder",
+    "wie oft soll ich"
   ],
   "directed": [
     "du hast es kaputt gemacht",
@@ -34,7 +45,10 @@
     "du hast es verkackt",
     "willst du mich verarschen",
     "ich muss dir hinterherräumen",
-    "du nervst"
+    "du nervst",
+    "du ignorierst mich",
+    "du hast den build kaputt gemacht",
+    "du hörst nicht zu"
   ],
   "positive": [
     "fast fertig",
@@ -43,7 +57,11 @@
     "gut gemacht",
     "gefällt mir",
     "genau so wollte ich das",
-    "weiter so"
+    "weiter so",
+    "schon besser",
+    "jetzt passt's",
+    "so gefällt mir das",
+    "sehr gut gemacht"
   ],
   "harsh": [
     "scheiße",
@@ -53,7 +71,10 @@
     "so ein mist",
     "was zum teufel",
     "ich hab die schnauze voll",
-    "zum kotzen"
+    "zum kotzen",
+    "verflucht noch mal",
+    "so ein scheiß",
+    "ich hab genug davon"
   ],
   "urgent": [
     "dringend",
@@ -62,6 +83,9 @@
     "so schnell wie möglich",
     "am besten gestern",
     "beeil dich",
-    "es eilt"
+    "es eilt",
+    "so schnell es geht",
+    "keine zeit mehr",
+    "höchste eile"
   ]
 }

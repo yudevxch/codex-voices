@@ -1,0 +1,13 @@
+# Changes
+
+## 0.2.0
+
+- Added one-turn microphone input through the **listen** skill and a separately reviewable text-only Codex hook. No browser, manual transfer or continuous microphone session is required.
+- Expanded all previous conversation profiles and added Czech, Malay and Romanian. The bundled tables now have 1,661 conversation entries, 5,403 forms, 1,852 tone markers and 383 regional entries.
+- Added 17 IPA source lists, CMUdict, OpenRussian stress and inflections, multilingual WordNet mappings, and seven volumes covering historical slang. [Data credits](docs/speech.md) describe overlap and licensing.
+- Added homophone alternatives, transcript annotations, phrase pitch movements, pause detection and recognition warnings.
+- Current limitations include accent and noise sensitivity, recognition errors, text-only native prompt events, and untested macOS and Linux recording paths. See [voice setup](docs/voice.md).
+
+## 0.1.0
+
+Initial dictionary and conversation plugin with 64 dictionary sections, 22 conversation profiles, historical dictionaries, PanLex and optional local waveform analysis.

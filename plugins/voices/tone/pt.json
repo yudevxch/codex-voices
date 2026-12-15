@@ -1,9 +1,9 @@
 {
-  "soft": ["por favor", "pfv", "se puder", "se possível", "quando puder", "por gentileza", "se não for incômodo"],
-  "correction": ["está errado", "tá errado", "não foi isso que pedi", "não é assim", "de outro jeito", "entendeu errado", "precisa corrigir", "assim não"],
-  "repeat": ["de novo", "outra vez", "já te falei", "já pedi", "pela enésima vez", "continua igual", "mais uma vez"],
-  "directed": ["você é um idiota", "você é um inútil", "você me irrita", "você me encheu o saco", "vai se foder", "vai tomar no cu", "tu és um idiota"],
-  "positive": ["quase pronto", "quase perfeito", "mandou bem", "gostei muito", "ótimo trabalho", "agora funciona", "ficou ótimo"],
-  "harsh": ["porra", "caralho", "cacete", "puta que pariu", "pqp", "merda", "foda-se"],
-  "urgent": ["urgente", "pra ontem", "para ontem", "agora mesmo", "o quanto antes", "o mais rápido possível", "é pra já", "com urgência"]
+  "soft": ["por favor", "pfv", "se puder", "se possível", "quando puder", "por gentileza", "se não for incômodo", "se não for pedir muito", "quando tiver um tempinho", "se der", "por obséquio"],
+  "correction": ["está errado", "tá errado", "não foi isso que pedi", "não é assim", "de outro jeito", "entendeu errado", "precisa corrigir", "assim não", "não era isso", "não ficou certo", "não está correto", "eu quis dizer outra coisa"],
+  "repeat": ["de novo", "outra vez", "já te falei", "já pedi", "pela enésima vez", "continua igual", "mais uma vez", "pela terceira vez", "já falei", "aconteceu de novo", "já te pedi"],
+  "directed": ["você é um idiota", "você é um inútil", "você me irrita", "você me encheu o saco", "vai se foder", "vai tomar no cu", "tu és um idiota", "você me tira do sério", "você está me irritando", "cansei de você"],
+  "positive": ["quase pronto", "quase perfeito", "mandou bem", "gostei muito", "ótimo trabalho", "agora funciona", "ficou ótimo", "ficou perfeito", "tá ótimo", "deu certo", "adorei o resultado"],
+  "harsh": ["porra", "caralho", "cacete", "puta que pariu", "pqp", "merda", "foda-se", "puta merda", "que inferno", "vá se ferrar"],
+  "urgent": ["urgente", "pra ontem", "para ontem", "agora mesmo", "o quanto antes", "o mais rápido possível", "é pra já", "com urgência", "tenho pressa", "é urgente", "pra já"]
 }

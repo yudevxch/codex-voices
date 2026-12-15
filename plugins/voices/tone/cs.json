@@ -1,0 +1,72 @@
+{
+  "soft": [
+    "prosím",
+    "prosím tě",
+    "prosím vás",
+    "jestli můžeš",
+    "pokud možno",
+    "kdybys mohl",
+    "kdybys mohla",
+    "když budeš mít čas"
+  ],
+  "correction": [
+    "to je špatně",
+    "takhle ne",
+    "jinak prosím",
+    "oprav chybu",
+    "pořád to nefunguje",
+    "to nesedí",
+    "to jsem nemyslel",
+    "to jsem nemyslela",
+    "tohle není správně",
+    "to není správně",
+    "tohle není správné"
+  ],
+  "repeat": [
+    "zase",
+    "znovu",
+    "pořád",
+    "už zase",
+    "kolikrát ještě",
+    "už jsem říkal",
+    "už jsem říkala",
+    "pořád dokola"
+  ],
+  "directed": [
+    "ty jsi to rozbil",
+    "ty jsi to rozbila",
+    "tys to pokazil",
+    "tys to pokazila",
+    "musím to po tobě opravovat",
+    "ty mě neposloucháš",
+    "děláš si ze mě srandu"
+  ],
+  "positive": [
+    "skvělá práce",
+    "dobrá práce",
+    "paráda",
+    "moc se mi to líbí",
+    "teď je to lepší",
+    "přesně takhle",
+    "to se povedlo",
+    "výborně"
+  ],
+  "harsh": [
+    "do prdele",
+    "kurva",
+    "do háje",
+    "sakra",
+    "to mě sere",
+    "už toho mám dost",
+    "doprdele"
+  ],
+  "urgent": [
+    "co nejdřív",
+    "okamžitě",
+    "hned teď",
+    "spěchá to",
+    "nutně",
+    "pospěš si",
+    "už včera"
+  ]
+}

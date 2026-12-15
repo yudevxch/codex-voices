@@ -1,0 +1,4 @@
+# Croatian Wordnet    hrv    http://www.cesar-project.net/    CC BY 3.0
+Antoni Oliver Gonzalez  2015-05-19
+
+The Croation wordnet is licensed under CC BY 3

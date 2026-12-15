@@ -33,3 +33,25 @@ ich schmeiß mich weg|ich schmeiss mich weg|ich lach mich schlapp	humor	casual	I
 ähm|äääh|sagen wir mal|wie soll ich sagen	filler	casual	Denkpause oder vorsichtige Formulierung.	Das folgende Beispiel kann nur eine Annäherung sein.
 danke dir|besten dank|dankeschön	thanks	casual	Ich bedanke mich.	Nach einem offensichtlichen Missgeschick ist Ironie möglich.
 moin|servus|grüß dich|grüss dich	greeting	casual	Ein lockerer Gruß.	„Servus“ wird regional auch zum Abschied gebraucht.
+hm|hmm|mhm|hmhm	ambiguous	casual	Ein Hörsignal, Nachdenken oder Zustimmung.	Die Tonhöhe kann den Sinn verändern. Im Text bleibt oft offen, ob jemand zustimmt.
+ach so|achso|ah ja|aha	ambiguous	casual	Jetzt verstehe ich es oder nehme es zur Kenntnis.	„Aha?“ kann auch Zweifel ausdrücken.
+tja|nun ja|naja|na ja	ambiguous	casual	Zögern, Einschränkung oder ein resignierter Kommentar.	Warte auf den Einwand, der oft nach einer Pause kommt.
+ups|hoppla|huch|oh je|oje	surprise	casual	Etwas Unerwartetes ist passiert.	Häufig folgt eine Korrektur oder ein Hinweis auf ein Versehen.
+uff|puh|puuh	ambiguous	casual	Ein hörbares Ausatmen nach Anstrengung oder vor einer schwierigen Aufgabe.	„Puh, geschafft“ zeigt Erleichterung.
+igitt|bäh|pfui	frustration	casual	Etwas ist unangenehm oder stößt ab.	Bei einem Entwurf kann die Kritik dem Aussehen gelten.
+boah|wow|oha	surprise	casual	Ein starker Eindruck oder eine Überraschung.	„Boah, schon wieder“ drückt oft Ungeduld aus.
+zack|schwupps|schwuppdiwupp	other	casual	Etwas geht sehr schnell oder passiert plötzlich.	„Zack, alles weg“ kann einen abrupten Datenverlust beschreiben.
+klick klack|klack|piep piep|pling	other	casual	Ein kurzes Geräusch oder Signal.	Im Fehlerbericht ist der Zeitpunkt des Geräuschs wichtig.
+bla bla|blabla|laber nicht	ambiguous	casual	Ausgelassene Rede oder Kritik an zu vielen Worten.	„Laber nicht“ kann schroff auffordern, zur Sache zu kommen.
+sozusagen|sag ich mal|irgendwie so	filler	casual	Die Formulierung ist nur eine Annäherung.	Das nächste Beispiel kann genauer zeigen, was gemeint ist.
+kp|kein schimmer|kein plan davon	ambiguous	slang	Ich weiß es nicht oder kenne mich kaum aus.	„kp“ kann im Chat auch „kein Problem“ bedeuten.
+vllt|vlt|evtl	ambiguous	casual	Vielleicht, eine mögliche Idee.	Prüfe, ob der Vorschlag schon beschlossen ist.
+mmn|meiner meinung nach|aus meiner sicht	other	casual	Das ist meine persönliche Einschätzung.	Leitet häufig einen Vorschlag für eine Änderung ein.
+da stimmt was nicht|knapp daneben|am thema vorbei	frustration	casual	Das Ergebnis passt noch nicht zur Aufgabe.	Ermittle, welches Ziel verfehlt wurde.
+schon besser|jetzt passt's|so gefällt mir das	praise	casual	Die neue Version trifft die Erwartungen besser.	Ein Nachsatz kann weitere Wünsche enthalten.
+fast richtig|fast da|noch nicht ganz	ambiguous	casual	Ein kleiner Teil fehlt oder stimmt noch nicht.	Lass die passenden Teile bestehen.
+viel zu viel|völlig überladen|weniger ist mehr	simplify	casual	Reduziere den Umfang oder die Zahl der Details.	Bei einer Oberfläche geht es oft um konkurrierende Blickfänger.
+tut in den augen weh|beißt sich|beisst sich	frustration	casual	Etwas wirkt grell oder passt nicht zusammen.	„Die Farben beißen sich“ beschreibt fehlende Harmonie.
+mach den feinschliff|noch etwas runder	quality	casual	Verbessere die letzten Details.	Bei einer Form kann „runder“ auch eine geometrische Änderung meinen.
+wie du meinst|deine entscheidung	agree	casual	Die Wahl liegt bei dir.	„Wie du meinst“ kann widerwillig klingen. Bleib beim besprochenen Umfang.
+wo genau|zeig mir die stelle	explain	casual	Nenne den genauen Ort des Problems.	Im Code hilft ein Ausschnitt mit Dateinamen.

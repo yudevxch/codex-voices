@@ -1,9 +1,9 @@
 {
-  "soft": ["per favore", "per piacere", "se puoi", "se possibile", "quando puoi", "per cortesia", "se non ti dispiace"],
-  "correction": ["è sbagliato", "così non va", "non è quello che ho chiesto", "hai capito male", "in un altro modo", "non così", "va corretto"],
-  "repeat": ["di nuovo", "un'altra volta", "te l'ho già detto", "per l'ennesima volta", "ancora una volta", "è sempre uguale", "continua a succedere"],
-  "directed": ["mi hai rotto le palle", "mi hai stufato", "sei un idiota", "sei un incapace", "mi hai fatto incazzare", "vaffanculo"],
-  "positive": ["quasi pronto", "quasi perfetto", "ottimo lavoro", "mi piace molto", "ben fatto", "ora funziona", "è venuto bene"],
-  "harsh": ["cazzo", "minchia", "porca puttana", "merda", "vaffanculo", "fa cagare"],
-  "urgent": ["urgente", "subito", "il prima possibile", "al più presto", "con urgenza", "immediatamente", "ho fretta"]
+  "soft": ["per favore", "per piacere", "se puoi", "se possibile", "quando puoi", "per cortesia", "se non ti dispiace", "se non è un problema", "quando hai un momento", "se ti va", "se riesci"],
+  "correction": ["è sbagliato", "così non va", "non è quello che ho chiesto", "hai capito male", "in un altro modo", "non così", "va corretto", "non era questo", "non è corretto", "intendevo un'altra cosa", "devi correggerlo"],
+  "repeat": ["di nuovo", "un'altra volta", "te l'ho già detto", "per l'ennesima volta", "ancora una volta", "è sempre uguale", "continua a succedere", "per la terza volta", "te l'ho già chiesto", "l'ho già detto", "è successo di nuovo"],
+  "directed": ["mi hai rotto le palle", "mi hai stufato", "sei un idiota", "sei un incapace", "mi hai fatto incazzare", "vaffanculo", "mi dai sui nervi", "mi hai proprio stancato", "mi fai impazzire dal nervoso"],
+  "positive": ["quasi pronto", "quasi perfetto", "ottimo lavoro", "mi piace molto", "ben fatto", "ora funziona", "è venuto bene", "perfetto così", "è venuto benissimo", "ottimo risultato", "ora ci siamo"],
+  "harsh": ["cazzo", "minchia", "porca puttana", "merda", "vaffanculo", "fa cagare", "porca miseria", "che palle", "porca troia"],
+  "urgent": ["urgente", "subito", "il prima possibile", "al più presto", "con urgenza", "immediatamente", "ho fretta", "mi serve subito", "in fretta", "senza aspettare"]
 }

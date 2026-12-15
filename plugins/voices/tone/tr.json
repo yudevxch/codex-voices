@@ -7,7 +7,10 @@
     "mümkün olursa",
     "zahmet olmazsa",
     "vaktin varsa",
-    "ltfn"
+    "ltfn",
+    "zamanın varsa",
+    "müsaitsen",
+    "zahmet değilse"
   ],
   "correction": [
     "bu yanlış",
@@ -17,7 +20,11 @@
     "hala çalışmıyor",
     "hatayı düzelt",
     "düzeltmek lazım",
-    "farklı yap"
+    "farklı yap",
+    "burada hata var",
+    "yazım hatasını düzelt",
+    "hiç alakası yok",
+    "yanlış olmuş"
   ],
   "repeat": [
     "yine",
@@ -27,7 +34,10 @@
     "kaç defa",
     "hâlâ",
     "daha önce söyledim",
-    "kaçıncı kez"
+    "kaçıncı kez",
+    "üçüncü kez",
+    "defalarca",
+    "kaçıncı defa"
   ],
   "directed": [
     "sen bozdun",
@@ -35,7 +45,10 @@
     "beni dinlemiyorsun",
     "benimle dalga mı geçiyorsun",
     "senin hatalarını düzeltmek",
-    "sen mahvettin"
+    "sen mahvettin",
+    "beni duymuyorsun",
+    "beni görmezden geliyorsun",
+    "her şeyi mahvettin"
   ],
   "positive": [
     "neredeyse bitti",
@@ -44,7 +57,11 @@
     "ellerine sağlık",
     "çok beğendim",
     "tam istediğim gibi",
-    "harika olmuş"
+    "harika olmuş",
+    "şimdi oldu",
+    "böyle daha iyi",
+    "eline emeğine sağlık",
+    "çok iyi olmuş"
   ],
   "harsh": [
     "lanet olsun",
@@ -53,7 +70,10 @@
     "amk",
     "bok gibi",
     "yeter artık",
-    "bıktım artık"
+    "bıktım artık",
+    "canıma tak etti",
+    "kahrolası",
+    "bıktım bundan"
   ],
   "urgent": [
     "acil",
@@ -62,6 +82,9 @@
     "derhal",
     "vakit kaybetmeden",
     "bir an önce",
-    "acele et"
+    "acele et",
+    "en kısa sürede",
+    "acelem var",
+    "zamanımız yok"
   ]
 }

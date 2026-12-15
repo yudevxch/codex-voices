@@ -46,3 +46,39 @@ wesh|coucou|salut tout le monde	greeting	casual	Salutation familière.	« Wesh �
 c'est plate|c'est poche	frustration	casual	C’est décevant ou ennuyeux.	Québec. « C’est plate » peut exprimer de la sympathie pour un contretemps.
 tabarnak|tabarnac|osti|câlisse	ambiguous	vulgar	Juron québécois qui intensifie la réaction.	Selon la suite, il peut exprimer la colère ou l’admiration.
 va te faire foutre|connard|connasse	insult	offensive	Marque franche d’hostilité quand elle vise quelqu’un.	Dans une citation, garde la distinction entre la personne qui rapporte et celle qui insulte.
+hein|heiin	ambiguous	casual	Je n’ai pas entendu, je suis surpris ou je cherche ton accord.	À la fin d’une phrase, « hein ? » peut demander confirmation.
+aïe|aïe aïe aïe|ouille	surprise	casual	Réaction à une douleur ou à une mauvaise nouvelle.	« Aïe, la facture » peut être figuré.
+mince alors|zut|flûte	frustration	casual	Petit juron après un contretemps.	Souvent plus léger qu’une insulte.
+pff|pfff|pffff	frustration	casual	Soupir écrit d’agacement ou de lassitude.	Peut aussi marquer un manque de conviction.
+oh là là|oh la la|oulà|oula	surprise	casual	Cela me surprend ou me préoccupe.	« Oulà, doucement » invite à ralentir.
+hum hum|hmmm|euhhh	filler	casual	Je cherche mes mots ou je réfléchis.	Un « hum hum » peut aussi marquer une réserve.
+mouais|ouais bof	ambiguous	casual	Accord peu enthousiaste ou doute.	La personne semble encore hésiter.
+ah bon|ah ouais|ah oui tiens	surprise	casual	Je découvre un élément inattendu.	« Ah bon ? » peut être une demande d’explication.
+bah voilà|ah ben voilà|ah ça y est	ambiguous	casual	On vient d’atteindre ou d’identifier quelque chose.	« Bah voilà, ça replante » peut être ironique.
+ben non|bah non|mais non enfin	refusal	casual	Je conteste la proposition ou le constat.	« Mais non » peut aussi rassurer quelqu’un.
+bah si|mais si|ben si	agree	casual	J’affirme le contraire d’une négation précédente.	Relire la phrase précédente pour retrouver le sens exact.
+hop|hop là|et hop	filler	casual	J’accompagne un geste ou un changement d’étape.	« Et hop, ça disparaît » marque une transition rapide.
+boum|paf|et bim	other	casual	Imitation d’un choc ou d’un changement soudain.	« Et bim, écran noir » raconte un enchaînement.
+ça fait bip|ça bipe|ça fait un bip	other	casual	On entend un signal sonore.	La durée et la hauteur du son restent à préciser.
+ça grésille|ça crachote|le son sature	fix	casual	Le son a des parasites ou se déforme.	La saturation et les crépitements ne sont pas forcément liés.
+le son coupe|ça coupe tout le temps|on t'entend mal	fix	casual	La voix ou le son arrive par intermittence.	Dans un appel, la personne signale parfois un problème de liaison.
+ça saccade|ça fait des microcoupures|l'image se fige	fix	neutral	La lecture manque de fluidité.	Une image figée et de petites interruptions sont deux symptômes distincts.
+ça tourne en boucle|ça charge dans le vide|chargement infini	fix	casual	Le programme répète une étape ou attend indéfiniment.	Distinguer une répétition visible d’un simple indicateur de chargement.
+ça se ferme tout seul|l'appli se ferme|ça me vire	fix	casual	L’application se ferme ou me fait sortir de ma session.	« Ça me vire » peut décrire une déconnexion.
+rien ne s'affiche|écran blanc|écran noir	fix	neutral	Le contenu attendu n’est pas visible.	Dans une maquette, un écran noir peut aussi faire partie de la demande.
+ça dépasse|c'est décalé|le texte est coupé	fix	casual	Le contenu est mal positionné ou partiellement masqué.	Le problème peut dépendre de la taille de l’écran.
+ça sauvegarde pas|j'ai tout perdu|mes modifs ont disparu	fix	casual	Je ne retrouve pas mes modifications.	Il faut distinguer perte, échec de sauvegarde et affichage périmé.
+ça marchait avant|depuis la maj|depuis la mise à jour	other	casual	Je compare avec le comportement précédent.	Le moment du changement aide à comprendre une possible régression.
+ça passe crème|ça roule tout seul|ça fonctionne nickel	praise	slang	Tout se passe sans difficulté.	Le retour porte sur l’essai réalisé.
+bien vu|bien joué ça|chapeau bas	praise	casual	Tu as repéré ou réussi quelque chose d’utile.	« Bien vu » salue souvent une observation pertinente.
+ça fait le taf|ça fait le boulot	ambiguous	casual	Le résultat remplit son rôle.	Cela peut être une approbation modeste avec des réserves.
+ça me plaît pas|j'aime pas trop|je suis pas fan	frustration	casual	Je suis peu convaincu par le résultat.	« Pas trop » peut adoucir une critique réelle.
+c'est galère|quelle galère|la galère	frustration	casual	C’est difficile ou pénible à utiliser.	Peut viser la complexité d’un parcours.
+vite vite|en speed|dare-dare	hurry	slang	Je voudrais avancer rapidement.	Le contexte détermine ce qui doit être prêt en premier.
+tu peux m'aider|un coup de pouce|besoin d'un coup de main	request	casual	J’ai besoin d’aide pour cette tâche.	L’objet de la demande peut être dans le message précédent.
+pas la peine|c'est pas la peine|inutile de	refusal	casual	Cette action n’est pas nécessaire.	Lire le complément pour savoir à quelle action cela s’applique.
+tkt|t'inquiète|t'inquiète pas	other	casual	Tu peux te rassurer.	La tournure familière perd souvent le « ne » de la négation.
+jsp|j'sais pas|ché pas	ambiguous	slang	Je ne sais pas.	Dans du code, JSP peut désigner une technologie Java.
+pkoi|pourquoi ça|pk ça	explain	casual	Je voudrais comprendre la raison.	« Pk » peut aussi être une abréviation technique isolée.
+bcp|bcp trop	emphasis	slang	Abréviation de « beaucoup ».	« Bcp trop lent » renforce une critique sur la vitesse.
+aucun souci|pas de souci|pas de soucis	agree	casual	Ça me convient ou il n’y a pas de problème.	Peut simplement répondre à une excuse.

@@ -1,0 +1,162 @@
+[
+  {
+    "lang": "ru",
+    "text": "Ты меня игнорируешь в третий раз, в меню опять нет поиска.",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "ru",
+    "text": "Если будет возможность, поправь ошибку в названии вкладки.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "ru",
+    "text": "Вот это другое дело, график теперь читается!",
+    "expected": "positive"
+  },
+  {
+    "lang": "ru",
+    "text": "Времени в обрез, проверь расчёт.",
+    "expected": "urgent"
+  },
+  {
+    "lang": "en",
+    "text": "You broke the build for the second time this morning.",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "en",
+    "text": "When you have a moment, there is a typo in the footer.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "en",
+    "text": "Great work, the animation looks fantastic!",
+    "expected": "positive"
+  },
+  {
+    "lang": "en",
+    "text": "I need this today, can you check the totals?",
+    "expected": "urgent"
+  },
+  {
+    "lang": "uk",
+    "text": "Ти мене ігноруєш, я вже втретє пишу про кнопку!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "uk",
+    "text": "Якщо матимеш час, виправ описку в заголовку.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "uk",
+    "text": "Оце інша справа, класно вийшло!",
+    "expected": "positive"
+  },
+  {
+    "lang": "uk",
+    "text": "Часу обмаль, перевір цифри.",
+    "expected": "urgent"
+  },
+  {
+    "lang": "pl",
+    "text": "Ignorujesz mnie, po raz trzeci proszę o ten sam plik!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "pl",
+    "text": "Jeśli masz chwilę, popraw literówkę w tytule.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "pl",
+    "text": "Od razu lepiej, świetnie wyszło!",
+    "expected": "positive"
+  },
+  {
+    "lang": "pl",
+    "text": "Sprawa pilna, sprawdź sumę.",
+    "expected": "urgent"
+  },
+  {
+    "lang": "de",
+    "text": "Du ignorierst mich zum dritten Mal, die Datei fehlt!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "de",
+    "text": "Sei so gut und korrigiere den Tippfehler im Titel.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "de",
+    "text": "So gefällt mir das, das Menü ist viel klarer!",
+    "expected": "positive"
+  },
+  {
+    "lang": "de",
+    "text": "Wir haben keine Zeit mehr, prüfe die Summe.",
+    "expected": "urgent"
+  },
+  {
+    "lang": "nl",
+    "text": "Je negeert me voor de derde keer, de knop ontbreekt!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "nl",
+    "text": "Als je even tijd hebt, verbeter de typefout in de titel.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "nl",
+    "text": "Nu klopt het, prachtig werk!",
+    "expected": "positive"
+  },
+  {
+    "lang": "nl",
+    "text": "Het heeft haast, controleer de bedragen.",
+    "expected": "urgent"
+  },
+  {
+    "lang": "tr",
+    "text": "Beni görmezden geliyorsun, üçüncü kez aynı şeyi anlatıyorum!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "tr",
+    "text": "Müsaitsen başlıktaki yazım hatasını düzelt.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "tr",
+    "text": "Şimdi oldu, böyle daha iyi!",
+    "expected": "positive"
+  },
+  {
+    "lang": "tr",
+    "text": "Zamanımız yok, toplamı kontrol et.",
+    "expected": "urgent"
+  },
+  {
+    "lang": "cs",
+    "text": "Musím to po tobě opravovat pořád dokola, kde je nabídka?",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "cs",
+    "text": "Prosím tě, oprav chybu v názvu souboru.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "cs",
+    "text": "Skvělá práce, moc se mi to líbí!",
+    "expected": "positive"
+  },
+  {
+    "lang": "cs",
+    "text": "Pošli mi to co nejdřív.",
+    "expected": "urgent"
+  }
+]

@@ -8,7 +8,11 @@
     "if it's not too much trouble",
     "would you mind",
     "when you get a chance",
-    "could you please"
+    "could you please",
+    "if you have a minute",
+    "when you have a moment",
+    "when you get a moment",
+    "if you can spare a moment"
   ],
   "correction": [
     "that's wrong",
@@ -19,7 +23,19 @@
     "do it differently",
     "you missed",
     "needs fixing",
-    "still doesn't work"
+    "still doesn't work",
+    "you missed the point",
+    "off the mark",
+    "this isn't what i meant",
+    "this is incorrect",
+    "that isn't correct",
+    "there's a typo",
+    "there is a typo",
+    "one small correction",
+    "that isn't what i meant",
+    "that's not what i meant",
+    "that's not what i wanted",
+    "that is incorrect"
   ],
   "repeat": [
     "again",
@@ -29,7 +45,12 @@
     "once more",
     "for the third time",
     "how many times",
-    "i already asked"
+    "i already asked",
+    "for the second time",
+    "for the fourth time",
+    "over and over",
+    "i've told you",
+    "i've asked you"
   ],
   "directed": [
     "you messed up",
@@ -40,7 +61,13 @@
     "you're not listening",
     "are you kidding me",
     "you fucked up",
-    "i have to fix your mistakes"
+    "i have to fix your mistakes",
+    "you ignored my instructions",
+    "you ignored me",
+    "you broke the build",
+    "you keep breaking",
+    "you never listen",
+    "i'm fixing your mistakes"
   ],
   "positive": [
     "almost there",
@@ -51,7 +78,14 @@
     "i love it",
     "well done",
     "you nailed it",
-    "exactly what i wanted"
+    "exactly what i wanted",
+    "great work",
+    "that's more like it",
+    "nice catch",
+    "looks fantastic",
+    "that's perfect",
+    "you got it right",
+    "now we're talking"
   ],
   "harsh": [
     "for fuck's sake",
@@ -63,7 +97,12 @@
     "this is shit",
     "this sucks",
     "damn it",
-    "goddammit"
+    "goddammit",
+    "what the actual fuck",
+    "i'm sick of this",
+    "fucking ridiculous",
+    "this is bullshit",
+    "this is absurd"
   ],
   "urgent": [
     "urgent",
@@ -74,6 +113,11 @@
     "as soon as possible",
     "need it yesterday",
     "hurry up",
-    "time is running out"
+    "time is running out",
+    "straight away",
+    "need this today",
+    "time critical",
+    "time-sensitive",
+    "on the double"
   ]
 }

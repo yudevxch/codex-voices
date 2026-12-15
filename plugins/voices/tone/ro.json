@@ -1,0 +1,9 @@
+{
+  "soft": ["te rog", "dacă poți", "daca poti", "dacă se poate", "când ai timp", "vă rog", "te rog frumos"],
+  "correction": ["nu e corect", "nu asta am cerut", "nu așa", "nu asa", "ai înțeles greșit", "e greșit", "altfel", "trebuie corectat"],
+  "repeat": ["din nou", "iarăși", "iarasi", "ți-am mai spus", "ți-am zis deja", "a treia oară", "tot la fel", "încă o dată"],
+  "directed": ["m-ai enervat", "m-am săturat de tine", "mă scoți din sărite", "ești prost", "ești un idiot", "mă calci pe nervi"],
+  "positive": ["aproape gata", "a ieșit perfect", "foarte bine", "îmi place mult", "acum merge", "excelent rezultat", "bună treabă"],
+  "harsh": ["rahat", "căcat", "la dracu", "ce naiba", "futu-i", "pula mea", "mă-sa"],
+  "urgent": ["urgent", "acum imediat", "cât mai repede", "cât de repede poți", "chiar acum", "mă grăbesc", "de urgență"]
+}

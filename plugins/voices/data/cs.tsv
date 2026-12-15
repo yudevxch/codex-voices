@@ -1,0 +1,43 @@
+forms	intent	register	gloss	note
+udělej to pořádně|udělej to pořádně prosím|dej si záležet	quality	casual	Propracuj podrobnosti a zkontroluj výsledek.	Po předchozím nezdaru může jít o výzvu k nápravě.
+ať to stojí za to|ať to má úroveň	quality	casual	Výsledek má být opravdu dobrý.	Podle zadání může jít o vzhled, obsah i spolehlivost.
+neodflákni to|neodflákni to prosím	quality	casual	Pracuj pečlivě až do konce.	Zápor odmítá povrchní práci.
+prosím|prosím tě|prosím vás|prosím pěkně|pls	request	casual	Zdvořilá žádost.	Samotné „prosím?“ může žádat o zopakování.
+mrkni na to|koukni na to|hoď na to oko	request	casual	Prohlédni si to a dej vědět, co si myslíš.	Při kontrole kódu se obvykle čekají připomínky.
+hoď sem|pošli sem|ukaž mi	request	casual	Ukaž mi požadovaný obsah tady v rozhovoru.	Nejdřív zjisti, o který výsledek jde.
+nahoď pár nápadů|něco načrtni	request	casual	Připrav několik návrhů nebo první náčrt.	Podrobnosti se mohou vybrat později.
+pecka|paráda|bomba|luxus	praise	slang	Něco se hodně povedlo.	Po popisu chyby může stejná pochvala znít ironicky.
+hustý|to je hustý|mazec	ambiguous	slang	Silný dojem, úžas nebo zděšení.	„Hustý provoz“ může prostě označovat množství aut.
+v pohodě|v poho|v cajku|v klidu	agree	slang	Je to v pořádku nebo se nic neděje.	Po omluvě obvykle uklidňuje druhého.
+ty jo|tyjo|teda to koukám|no teda	surprise	casual	Něco mě překvapilo.	Z další věty poznáš, jestli příjemně.
+ty vole|ty kráso	surprise	slang	Citově zabarvené zvolání.	První výraz může být hrubý, mezi přáteli ale často jen zdůrazňuje údiv.
+fakt jo|nekecáš|vážně jo	surprise	casual	Je to opravdu tak?	Zpravidla jde o údiv nebo žádost o potvrzení.
+no jasně|to určitě|no to je skvělý	ambiguous	casual	Souhlas nebo ironická pochybnost.	„No jasně, zase to spadlo“ vyjadřuje spíš zklamání.
+no nazdar|jejda|jéje|ups	surprise	casual	Něco se přihodilo, často drobná chyba.	Po překlepu bývá na řadě oprava.
+sakra|kruci|do háje	frustration	casual	Něco mi vadí nebo se nedaří.	Zvolání často míří na situaci.
+kurva|do prdele|doprdele	frustration	vulgar	Silná nespokojenost nebo překvapení.	Bez oslovení nelze spolehlivě určit, na koho se člověk zlobí.
+to mě sere	frustration	vulgar	Velmi mě to rozčiluje.	Zájmeno „to“ může odkazovat na problém popsaný o větu dříve.
+už mě to štve|leze mi to na nervy	frustration	casual	Už toho mám dost.	Hledej opakovanou překážku.
+na hovno|stojí to za hovno	frustration	vulgar	Výsledek je podle mluvčího nepoužitelný.	Najdi konkrétní důvod kritiky v okolních větách.
+debil|blbec|idiot	insult	offensive	Urážlivé hodnocení člověka.	Ve spojení „jsem blbec“ mluvčí kritizuje sebe.
+nech to být|kašli na to|vykašli se na to	refusal	casual	Už se tím nezabývej.	Rozliš, zda jde o celou práci, nebo poslední návrh.
+nesahej na to|na to nesahej|neměň to|nech to tak	refusal	casual	Zachovej současný stav.	Výjimku může upřesnit následující věta.
+neposílej to|nenasazuj to|nemerguj|nepushuj	refusal	slang	Zdrž se uvedené operace s kódem nebo vydáním.	Odeslání změn a jejich nasazení jsou různé kroky.
+ani náhodou|kdepak|v žádném případě	refusal	casual	Nesouhlasím, odmítám návrh.	„Kdepak je?“ se naopak může ptát na místo.
+počkej chvilku|momentík|počkej počkej|zadrž	wait	casual	Na chvíli se zastav.	Opakování často předchází opravě zadání.
+nespěchá to|máš čas|v klídku	wait	casual	Není potřeba spěchat.	„Máš čas?“ může být dotaz na dostupnost.
+honem|šup šup|co nejdřív|hoří to	hurry	casual	Je to naléhavé, pusť se do toho rychle.	„Hoří to“ může být doslovné při popisu skutečného požáru.
+bez omáčky|stručně a jasně|k věci	simplify	casual	Řekni nejdůležitější věc bez odboček.	V kuchyni má omáčka doslovný význam.
+nekomplikuj to|nedělej z toho vědu	simplify	casual	Zvol přímé řešení.	Důležité požadavky mají dál platit.
+polopatě|vysvětli mi to lidsky|jak pro blbce	explain	casual	Vysvětli to na jednoduchém příkladu.	Poslední obrat vyjadřuje přání snadno pochopit výklad.
+nechápu|nepobírám|jsem z toho jelen	explain	casual	Ztrácím se ve vysvětlení.	Zkus jiný příklad nebo jeden konkrétní krok.
+oprav to|sprav to|dej to do kupy|fixni to	fix	casual	Odstraň popsanou chybu.	Zopakuj postup, při kterém se původně projevila.
+padá to|spadlo to|seká se to|zamrzlo to	frustration	slang	Program končí nebo přestává reagovat.	Ověř, jestli se zavírá, nebo zůstává na obrazovce.
+nerozbij to|pozor na|bacha na	caution	casual	Dávej pozor na určenou část.	U změny programu zkontroluj, co má zůstat funkční.
+aha|jo aha|už chápu	other	casual	Právě mi něco došlo.	„Aha?“ může žádat o další vysvětlení.
+hm|hmm|no jo	ambiguous	casual	Přemýšlení, výhrada nebo pouhé naslouchání.	Samotné zabručení nepotvrzuje souhlas.
+ehm|eee|jak bych to řekl|jak bych to řekla	filler	casual	Mluvčí hledá vhodné vyjádření.	Další slova mohou zpřesnit předchozí požadavek.
+uff|uf|fuj	ambiguous	casual	Úleva, námaha nebo odpor.	„Uf, funguje to“ vyjadřuje úlevu, „fuj“ spíš nelibost.
+haha|to mě dostalo|umírám smíchy	humor	casual	Pobavilo mě to.	„To mě dostalo“ může znamenat také překvapení.
+díky|dík|díky moc|díkes	thanks	casual	Děkuji za pomoc.	Dodatky jako „za nic“ mohou změnit tón.
+čau|čauky|nazdar|ahoj	greeting	casual	Neformální pozdrav.	Může rozhovor otevírat i ukončovat.

@@ -47,3 +47,38 @@ o sea|este...|a ver	filler	casual	Estoy reformulando o introduciendo una idea.	�
 qué onda|qué tal|buenas	greeting	casual	Saludo para abrir la conversación.	«Qué onda con el error» pregunta por el problema.
 gracias mil|se agradece|grax|gracias crack	thanks	casual	Aprecio la ayuda.	El trato de «crack» suele ser amistoso.
 boludo|boluda|pelotudo|pelotuda	ambiguous	offensive	Insulto o forma de dirigirse a alguien cercano.	En el Río de la Plata «che, boludo» puede ser amistoso. «Pelotudo» suele ser más duro.
+híjole|hijole|híjoles	surprise	casual	Me sorprende o cuesta creerlo.	En México puede preceder a una objeción prudente.
+uy|uyyy|uy uy	surprise	casual	Reacción a algo inesperado.	«Uy, casi» indica un riesgo que pudo evitarse.
+uf|uff|ufff	ambiguous	casual	Suspiro de alivio, cansancio o admiración.	«Uf, por fin» sugiere alivio. «Uf, otra vez» apunta a hartazgo.
+ay caray|anda ya|madre mía	surprise	casual	Algo me ha impresionado.	En España «anda ya» puede rechazar lo que se acaba de oír.
+ejem|ejem ejem	filler	casual	Carraspeo escrito para llamar la atención.	También puede insinuar que se pasó un detalle por alto.
+mmm|mmmm|emmm	filler	casual	Estoy pensando o tengo alguna duda.	El alargamiento representa una pausa. Aún falta una conclusión.
+ajá|ajam|ajá ajá	ambiguous	casual	Te escucho o entiendo lo que dices.	Con un tono plano puede transmitir escepticismo.
+ah vale|ah ya|ah bueno	agree	casual	Ahora entiendo lo que querías decir.	«Ah bueno...» puede preceder a una reserva.
+pum|zas|paf	other	casual	Imitación de un impacto o un cambio brusco.	«Le doy a entrar y pum, se cierra» describe la secuencia del fallo.
+hace clic|hace click|suena un clic	ambiguous	neutral	Se oye un chasquido o alguien pulsa algo.	En una descripción de audio conviene diferenciar el ruido de la acción.
+suena un pitido|hace bip|hace pii	other	neutral	Se escucha un tono breve o sostenido.	El texto no especifica su frecuencia exacta ni su origen.
+se oye entrecortado|se corta el audio|el audio se corta	fix	neutral	Faltan fragmentos del sonido.	Puede ser un problema de reproducción o de la llamada.
+se escucha doble|hace eco	fix	casual	El sonido parece repetirse.	En una llamada puede ser eco o reproducción duplicada.
+se ve borroso|se ve pixelado	fix	casual	La imagen no se ve nítida.	Distingue desenfoque y píxeles visibles al verificar.
+no me carga|se queda cargando|cargando eternamente	fix	casual	La vista no termina de abrirse.	La palabra «eternamente» suele exagerar la espera.
+me saca de la app|se cierra sola|se cierra solo	fix	casual	La aplicación desaparece sin que yo lo pida.	Puede ser un cierre o un regreso inesperado a otra pantalla.
+va a tirones|va a saltos|se laguea	fix	slang	El movimiento o la respuesta son irregulares.	Aparece al hablar de vídeo, juegos y desplazamiento.
+se descuadra|se sale de la pantalla|se ve cortado	fix	casual	El contenido no cabe o pierde la alineación.	Comprueba en qué tamaño de pantalla ocurre.
+me manda a otra página|me devuelve al inicio	fix	neutral	La navegación acaba en un destino inesperado.	El problema puede estar después del inicio de sesión.
+no guarda los cambios|se borra lo que escribo	fix	neutral	El contenido introducido no se conserva.	Importa saber en qué paso desaparece.
+antes iba bien|antes sí funcionaba|antes jalaba	fix	casual	Esto funcionaba en una versión o intento anterior.	Aporta una comparación útil para investigar la regresión.
+ni fu ni fa|sin pena ni gloria	ambiguous	casual	No destaca para bien ni para mal.	Una reacción tibia deja margen para mejorar.
+me flipa|me mola mucho|mola un montón	praise	slang	Me entusiasma el resultado.	En España «me flipa que falle» también puede expresar incredulidad.
+buenísimo|buenisimo|una joyita	praise	casual	El resultado me parece excelente.	«Una joyita» puede ser irónico al enumerar defectos.
+qué bajón|qué lata|qué rollo	frustration	casual	Esto desanima o resulta pesado.	«Qué rollo» también puede ser una pregunta informal en México.
+qué quilombo|alto quilombo	frustration	slang	Es una situación muy enredada.	En el Río de la Plata puede aludir a desorden o conflicto.
+no hay bronca|sin bronca|todo tranqui	agree	casual	Está bien, no hay problema.	Puede tranquilizar tras una disculpa.
+me echas una mano|me das una mano|me ayudas con esto	request	casual	Necesito asistencia con este punto.	El alcance concreto viene después o en el mensaje anterior.
+resumen corto|en dos líneas|en pocas palabras	simplify	casual	Quiero una síntesis muy breve.	«En dos líneas» puede ser literal si el formato importa.
+pq|xq|xk	ambiguous	slang	Abreviación de «porque» o «por qué».	Una pregunta busca la causa. En un comentario puede introducirla.
+tmb|tbm|tambn	other	slang	También.	En mensajes se añade un caso más. Evita desarrollar siglas dentro de código.
+q onda|q tal|holi|holis	greeting	casual	Saludo escrito de confianza.	«Q onda con esto» puede pedir una explicación.
+de volada|en un toque|al toque	hurry	slang	Deprisa o en muy poco tiempo.	«De volada» se usa en México y «al toque» en varias zonas de Sudamérica.
+va de lujo|quedó de maravilla|funciona de diez	praise	casual	El resultado funciona muy bien.	La valoración describe la experiencia de quien lo probó.
+que quede de lujo|déjalo de lujo|hazlo de lujo|que quede de diez	quality	casual	Busca un acabado excelente y cuida los detalles.	En un encargo suele indicar calidad. El contexto aclara si también se pide una estética lujosa.

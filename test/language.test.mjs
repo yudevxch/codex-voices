@@ -7,7 +7,7 @@ import { interpret, profiles } from '../plugins/voices/lib/interpret.mjs'
 import { languages,lookup } from '../plugins/voices/lib/lookup.mjs'
 
 const read=path=>readFileSync(new URL(path,import.meta.url),'utf8')
-for (const group of ['asia','south','west']) {
+for (const group of ['asia','south','west','asia2','south2','west2']) {
   for (const {lang,text,expected} of JSON.parse(read('./'+group+'.json'))) {
     test(lang+' · '+expected,()=>{
       assert.equal(interpret(text,{lang}).tone,expected,text)
@@ -62,7 +62,7 @@ test('corrections, profanity, ambiguity and explicitly reported history',()=>{
 })
 test('multilingual dictionaries and historical sources',()=>{
   assert.equal(languages.length,64)
-  assert.equal(profiles.length,22)
+  assert.equal(profiles.length,25)
   assert.ok(lookup('кочет','ru').entries.some(e=>e.edition==='ru' && JSON.stringify(e.senses).includes('петух')))
   for (const [lang,word,source] of [
     ['en','thread','webster'],['en','thread','calderon'],['en','thread','heath-en'],

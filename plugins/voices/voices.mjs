@@ -39,19 +39,24 @@ function run() {
   }
   const audio=v.wav?acoustic(v.wav,v.reference):undefined
   let input=v.stdin?readFileSync(0,'utf8'):v.text
-  if (v.model && audio.voicedFrames>=5) input=transcribe(v.wav,v.model,lang)
+  let speech
+  if (v.model && audio.voicedFrames>=5) {
+    speech=transcribe(v.wav,v.model,lang)
+    input=speech.transcript
+  }
   if (!input?.trim() && !audio) throw Error(usage)
   if (!input?.trim()) return print({audio,tone:'uncertain',response:'request_transcript_or_clarify'})
-  const result=interpret(input,{lang,audio,priorMisses:Number(v['prior-misses']??0)})
-  if (v.model) result.transcript=input
+  const language=lang||speech?.language
+  const result=interpret(input,{lang:profiles.includes(language)?language:undefined,audio,priorMisses:Number(v['prior-misses']??0)})
+  if (speech) Object.assign(result,speech)
   if (v.expand) {
-    if (!lang) throw Error('Specify --lang for --expand')
+    if (!languages.includes(language)) throw Error('Specify --lang for --expand')
     result.usage=[]
-    const tokens=new Intl.Segmenter(lang,{granularity:'word'}).segment(input)
+    const tokens=new Intl.Segmenter(language,{granularity:'word'}).segment(input)
     const words=new Set(Array.from(tokens).filter(t=>t.isWordLike).map(t=>t.segment))
     const marked=/^(slang|vulgar|derogatory|offensive|informal|colloquial|Internet|dialectal|regional|dated|archaic|historical|obsolete|idiomatic|humorous|ironic|sarcastic)$/i
     for (const word of [...words].slice(0,24)) {
-      for (const entry of lookup(word,lang).entries) {
+      for (const entry of lookup(word,language).entries) {
         const senses=entry.senses?.filter(s=>s.tags.some(t=>marked.test(t)))
         if (senses?.length && result.usage.length<24) result.usage.push({...entry,senses:senses.slice(0,4)})
       }

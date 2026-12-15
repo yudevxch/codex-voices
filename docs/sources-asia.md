@@ -1,10 +1,10 @@
-# Sources for Chinese, Japanese, Korean, Hindi, Bengali, Indonesian, Vietnamese and Thai
+# Sources for Chinese, Japanese, Korean, Hindi, Bengali, Indonesian, Vietnamese, Thai and Malay
 
 The [conversation tables](../plugins/voices/data/) use original glosses, examples and suggested readings. The references below cover selected senses, registers and variants. Colloquial writing varies substantially within each language. Native speakers can help by contributing minimal pairs that change one cue at a time.
 
 Each [regional entry](../plugins/voices/regions/) records one source and an area in which the usage is documented. The label `modern` includes recent written accounts of established regional forms. It says nothing about first attestation, present-day frequency or which languages a speaker uses. In particular, Betawi and Northern Thai have distinct linguistic identities. Their entries help readers of Indonesian and Thai recognize forms they may encounter alongside those languages. The two profiles cover only a small selection of such forms.
 
-The [24 test messages](../test/asia.json) are invented examples of praise, a softened correction and a frustrated complaint. They check the [cue lists](../plugins/voices/tone/) under controlled conditions. They do not measure conversational accuracy or establish the speaker’s feelings. A written cue can disappear in transcription, and a quoted insult, a joke and a direct attack may use the same words.
+The [first 24 messages](../test/asia.json) and [27 related examples](../test/asia2.json) are invented cases of praise, softened correction and frustrated complaint. The second set holds a date ordering task roughly constant while varying the reaction. They check the [cue lists](../plugins/voices/tone/) under controlled conditions. They do not measure conversational accuracy or establish the speaker’s feelings. A written cue can disappear in transcription, and a quoted insult, a joke and a direct attack may use the same words.
 
 ## Chinese · zh
 
@@ -45,3 +45,16 @@ The [24 test messages](../test/asia.json) are invented examples of praise, a sof
 
 - [Thai PBS](https://altv.thaipbs.or.th/content/pr/626d510f4e62cb7e583a8bb2) explains why 555 can stand for laughter. Ordinary numbers need a literal reading. [Time Out Bangkok](https://www.timeout.com/bangkok/th/things-to-do/can-you-speak-gen-z-thai) discusses อ่อม in informal evaluations. Wiktionary labels [เชี่ย](https://en.wiktionary.org/wiki/เชี่ย) and [แม่ง](https://en.wiktionary.org/wiki/แม่ง) as coarse.
 - [Chiang Mai University’s Northern vocabulary reference](https://w1.med.cmu.ac.th/ophthalmology/files/2023/09/Northword.pdf) covers expressions beginning with บ่. [WordyGuru’s Northern Thai table](https://www.wordyguru.com/a/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD/guide/top-200) gives regional questions and politeness formulas. Word boundaries can be ambiguous in unspaced text.
+
+## Malay · ms
+
+- [Jurnal Pendidikan Bahasa Melayu, table 1](https://spaj.ukm.my/jpbm/index.php/jpbm/article/download/380/254#page=8) records forms such as cun, terer, barai and sentap in student speech. Generalizing from a school context to other speakers needs care. [Dewan Bahasa dan Pustaka on celaka](https://prpm.dbp.gov.my/Cari1?d=371752&keyword=celaka) includes an exclamatory use. [Its entry for bodoh](https://prpm.dbp.gov.my/Cari1?d=342968&keyword=bodoh) illustrates the range of meanings across phrases.
+- The [Kelantan glossary examples with kawe](https://prpm.dbp.gov.my/Cari1?d=107200&keyword=pergi) and [examples with demo](https://prpm.dbp.gov.my/Cari1?d=107200&keyword=ganti) pair dialect and standard Malay sentences with pronunciation notes. [Anok Kelate’s phrase guide](https://anokkelate.my/15-perkataan-dialek-kelantan-maksud-sebenar) gives everyday uses of guane, bakpo and sokmo. Malay and Indonesian share many forms. Explicit language selection helps distinguish them, especially in short messages.
+
+## Sounds, pauses and reactions
+
+These notes describe written representations, including sounds a user might mention when describing a device. Transcriptions may collapse a repeated sound into a single token or lose a hesitation altogether. Regional spelling, word meaning and pitch are separate clues.
+
+- [Hàndiǎn on 嗯](https://zdic.net/hans/嗯) lists different pronunciations of a single written response. The form 嗯嗯 alone cannot prove consent. The [Japan Foundation’s mimetic vocabulary scripts](https://www.hikidasu.jpf.go.jp/assets/data/pdf/materials/Onomatopoeia_Scripts_230302.pdf) illustrate expressive words such as もやもや for an unsettled feeling. [A Korean texting guide](https://thekoreahub.com/korean-texting-slang-abbreviations/) covers ㅊㅋ and ㅈㅅ, compressed written forms whose informality can stand out when an apology is expected.
+- [Rekhta on uff](https://www.rekhtadictionary.com/meaning-of-uff) records both discomfort and relief. [A Bengali grammar guide](https://www.smfeducation.in/bn/bengali/Abyay.aspx) gives examples of exclamations including বাপ রে and বাঃ. A complaint following an apparent compliment may change its reading.
+- [Detik’s overview of Indonesian interjections](https://www.detik.com/edu/detikpedia/d-6623163/interjeksi-pengertian-ciri-dan-contohnya/amp) lists aduh and wah. [Vietnamese language exercises](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/2/982/UserFiles/van-8-tap-2-6d518cae-a177-4b30-8a5d-6b27f1bc99e3.pdf#page=25) distinguish the response forms dạ and vâng from emotional exclamations. [Thai educational examples](https://contentcenter.obec.go.th/detail/book/134989) include เฮ้อ for a sigh of relief and เอ๊ะ for surprise.

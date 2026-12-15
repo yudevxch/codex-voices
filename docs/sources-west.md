@@ -1,4 +1,4 @@
-# Sources for Russian, Ukrainian, Polish, Turkish, German, Dutch and English
+# Sources for Russian, Ukrainian, Polish, Czech, Turkish, German, Dutch and English
 
 The [conversation tables](../plugins/voices/data/) use original glosses, contextual notes and examples. The references below support selected senses and spellings. The intent labels, [tone markers](../plugins/voices/tone/) and [test dialogues](../test/west.json) are editorial judgments. The tests check expected behavior on written examples. They do not measure conversational accuracy or establish the emotional state of a real speaker.
 
@@ -16,12 +16,28 @@ The [conversation tables](../plugins/voices/data/) use original glosses, context
 | English | «Sick» can describe illness, disgust or admiration. «Yeah, right» can convey doubt. | Cambridge Dictionary on [sick](https://dictionary.cambridge.org/us/dictionary/english/sick) and [yeah, right](https://dictionary.cambridge.org/us/dictionary/english/yeah-right) |
 | English | Code review shorthand can communicate approval or the relative importance of a comment. A single reaction does not establish permission to deploy. | Google Engineering Practices on [review standards](https://google.github.io/eng-practices/review/reviewer/standard.html) and [review comments](https://google.github.io/eng-practices/review/reviewer/comments.html) |
 
+## Written sounds and conversational feedback
+
+The [additional scenarios](../test/west2.json) contrast direct complaints, polite requests to correct an error, praise and time pressure. These are constructed regression cases. A sigh, a click or an acknowledgment in the conversation tables describes a possible reading of a written sound. Spelling alone cannot establish the speaker's pitch, accent, intent or emotional state.
+
+| Language | Distinction and reference |
+| --- | --- |
+| English | Cambridge Dictionary distinguishes affirmative [uh-huh](https://dictionary.cambridge.org/us/dictionary/english/uh-huh?topic=sounds-used-as-interjections) and negative [uh-uh](https://dictionary.cambridge.org/dictionary/english/uh-uh?topic=sounds-used-as-interjections). A transcription error can reverse the apparent answer. |
+| Russian | Грамота gives multiple readings for [ой](https://gramota.ru/meta/oy) and [эх](https://gramota.ru/meta/ekh). Check the words following the interjection before treating it as a complaint. |
+| Ukrainian | [Словник.ua on ага](https://slovnyk.ua/ага) documents agreement, surprise, realization and mockery. |
+| Polish | [WSJP PAN on ojej](https://wsjp.pl/haslo/podglad/104602/ojej) documents spelling variants that represent a prolonged sound. Extra letters do not identify a specific emotion. |
+| Czech | [DuoCards conversational examples](https://app.duocards.com/library/s/cesky-poulicni-slang) illustrate informal uses of *hustý*, *mazec* and *v pohodě*. Interpret them with their subject and surrounding clause. |
+| German | [Duden on hm](https://www.duden.de/sprachwissen/sprachratgeber/Die-H%C3%B6rer%C3%A4u%C3%9Ferung-hm) describes how intonation and repetition affect a listener's response. A written *hm* can simply signal attention. |
+| Turkish | [MEB, Türkçe 2, section on ünlem](https://orgm.meb.gov.tr/meb_iys_dosyalar/2023_12/21151454_turkce2.pdf#page=186) distinguishes emotional sounds, calls and replies. |
+| Dutch | [Onze Taal on interjections](https://onzetaal.nl/taalloket/tussenwerpsel) includes independent utterances such as *nounou* and *tjongejonge*. |
+
 ## Regional vocabulary
 
 Each row in the [regional tables](../plugins/voices/regions/) carries its own source. A region identifies one documented use. It cannot reliably establish a speaker's origin. The label `modern` refers to coverage in a contemporary source. The spelling variants include some ordinary inflections added for lookup. A language code here routes a query to a reader's vocabulary list. It implies no judgment about the status of a language or dialect.
 
 | Lookup | Source coverage |
 | --- | --- |
+| Czech | [BrnoLove](https://www.brnolove.cz/brnensky-hantec/) and the [Hantec glossary](https://www.hantec.cz/hantec/slovnik/slovnik.htm) document Brno expressions. [OstravaLove](https://www.ostravalove.cz/ostravstina-slovnik-ostrava/) records examples from the Ostrava region. The label describes recent documentation of these words, including some kept alive as local folklore. |
 | English | [British and US vocabulary](https://www.webdictionary.co.uk/british-vs-american/vocabulary), [University of Queensland](https://study.uq.edu.au/stories/your-aussie-slang-dictionary-talk-local) and [Charles Sturt University](https://www.csu.edu.au/current-students/support/international-students/english-language-support/aussie-slang-words-and-phrases) for Australian conversation |
 | German | [Duden on Jänner](https://www.duden.de/rechtschreibung/Jaenner), [University of Vienna, Austrian food terms](https://services.phaidra.univie.ac.at/api/object/o%3A1315780/get#page=58) and [Swiss Standard German glossary](https://www.tal-mi-or.ch/schweizerhochdeutsch-helvetismen/) |
 | Dutch | Belgian usage of [goesting](https://taaladvies.net/goesting-of-zin-of-trek/), [tas](https://taaladvies.net/tas-of-kop/) and [proper](https://taaladvies.net/proper-of-schoon/) varies by formality. [Woordenboekie](https://www.woordenboekie.nl/vlaamse-en-nederlandse-woorden/) compares everyday vocabulary. |

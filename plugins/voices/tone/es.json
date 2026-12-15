@@ -1,9 +1,9 @@
 {
-  "soft": ["por favor", "porfa", "si puedes", "si es posible", "cuando puedas", "si no te importa", "porfis", "porfi"],
-  "correction": ["está mal", "no es lo que pedí", "así no", "de otra manera", "lo entendiste mal", "eso es incorrecto", "no era eso", "hay que corregirlo"],
-  "repeat": ["otra vez", "de nuevo", "ya te dije", "por enésima vez", "te lo repito", "sigue igual", "una vez más", "ya te lo pedí"],
-  "directed": ["me tienes harto", "me tienes harta", "eres un idiota", "eres un inútil", "me tienes hasta los huevos", "vete a la mierda", "no sirves para nada"],
-  "positive": ["casi listo", "casi perfecto", "muy bien hecho", "me gusta mucho", "ya casi está", "buen trabajo", "quedó genial", "ahora sí funciona"],
-  "harsh": ["joder", "mierda", "carajo", "coño", "hostias", "puta madre", "que te jodan", "chingada madre"],
-  "urgent": ["urgente", "cuanto antes", "para ayer", "lo antes posible", "ahora mismo", "corre prisa", "de inmediato"]
+  "soft": ["por favor", "porfa", "si puedes", "si es posible", "cuando puedas", "si no te importa", "porfis", "porfi", "si no es molestia", "cuando tengas un momento", "si te parece bien", "te lo agradecería"],
+  "correction": ["está mal", "no es lo que pedí", "así no", "de otra manera", "lo entendiste mal", "eso es incorrecto", "no era eso", "hay que corregirlo", "eso no era", "me refería a otra cosa", "no es correcto", "no está bien", "no era así"],
+  "repeat": ["otra vez", "de nuevo", "ya te dije", "por enésima vez", "te lo repito", "sigue igual", "una vez más", "ya te lo pedí", "te lo he dicho", "por tercera vez", "volvió a pasar", "ya van tres veces"],
+  "directed": ["me tienes harto", "me tienes harta", "eres un idiota", "eres un inútil", "me tienes hasta los huevos", "vete a la mierda", "no sirves para nada", "me estás sacando de quicio", "me estás hartando", "me estás desesperando"],
+  "positive": ["casi listo", "casi perfecto", "muy bien hecho", "me gusta mucho", "ya casi está", "buen trabajo", "quedó genial", "ahora sí funciona", "quedó de maravilla", "va de lujo", "funciona genial", "me encanta"],
+  "harsh": ["joder", "mierda", "carajo", "coño", "hostias", "puta madre", "que te jodan", "chingada madre", "qué cojones", "qué chingados", "puta mierda"],
+  "urgent": ["urgente", "cuanto antes", "para ayer", "lo antes posible", "ahora mismo", "corre prisa", "de inmediato", "me urge", "para ya", "en cuanto puedas"]
 }

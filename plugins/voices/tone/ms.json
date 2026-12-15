@@ -1,0 +1,64 @@
+{
+  "soft": [
+    "kalau boleh",
+    "jika boleh",
+    "kalau tak keberatan",
+    "mohon bantuan",
+    "tolong ya",
+    "kalau ada masa",
+    "kalau sempat",
+    "tolong"
+  ],
+  "correction": [
+    "masih tak betul",
+    "bukan macam tu",
+    "bukan itu maksud saya",
+    "belum tepat",
+    "ada kesilapan",
+    "tak kena",
+    "tersalah lagi",
+    "bukan itu yang saya minta",
+    "bukan apa yang saya minta"
+  ],
+  "repeat": [
+    "berkali-kali",
+    "berapa kali dah",
+    "dah banyak kali",
+    "masih sama",
+    "lagi sekali",
+    "dah cakap",
+    "sekali lagi"
+  ],
+  "directed": [
+    "kau ni bodoh ke",
+    "kau menyusahkan aku",
+    "kau buat aku geram",
+    "awak buat saya marah",
+    "kau sengaja ke"
+  ],
+  "positive": [
+    "cantik sangat",
+    "dah hampir siap",
+    "terbaiklah",
+    "bagus betul",
+    "saya suka hasilnya",
+    "memang terbaik",
+    "cantik dah"
+  ],
+  "harsh": [
+    "celaka",
+    "sial betul",
+    "bodoh betul",
+    "bengap betul",
+    "bodoh punya",
+    "bangang"
+  ],
+  "urgent": [
+    "segera",
+    "secepat mungkin",
+    "cepat sikit",
+    "perlu sekarang",
+    "sangat mendesak",
+    "cepatlah"
+  ]
+}

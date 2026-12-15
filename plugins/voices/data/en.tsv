@@ -69,3 +69,55 @@ joking aside|jokes aside	other	casual	A switch to serious speech.	The point that
 fr fr|for real|no cap	emphasis	slang	I mean it or I am asking if this is true.	“For real?” usually seeks confirmation.
 tysm|thx|ty|cheers mate	thanks	casual	Thanks.	Short forms can also be names or identifiers. A closing position supports gratitude.
 hey there|yo|sup|what's up	greeting	casual	A casual hello or check-in.	“What's up with the build?” asks about a specific issue.
+uh-huh|uh huh|mm-hmm|mmhmm|mhm	ambiguous	casual	A brief acknowledgment or a tentative yes.	Someone listening can make this sound without endorsing a proposal.
+uh-uh|nuh-uh|nuh uh	refusal	casual	A negative response, often a quick correction.	A transcript can confuse this with the affirmative “uh-huh”. Check the next clause.
+huh|huh what|wait what	surprise	casual	I missed something or find it surprising.	At the end of a statement “huh?” can invite confirmation.
+aha|ah ha|ohhh|oh i see	other	casual	I have just noticed or understood something.	The speaker may still disagree with what they now understand.
+oh dear|oh boy|oh man	ambiguous	casual	Something caught my attention or caused concern.	“Oh boy” can also signal eager anticipation.
+yikes|oof|ouch|big oof	ambiguous	slang	A reaction to discomfort, a setback or an awkward moment.	“Ouch” may describe actual pain or sympathy with someone else's situation.
+phew|whew|whoo boy	ambiguous	casual	An exhale after pressure or effort.	Check whether the difficulty ended or the speaker is still overwhelmed.
+ugh|ughh|argh|grrr|urgh	frustration	casual	A written groan or growl of annoyance.	Look for the specific obstacle nearby before identifying a target.
+meh|ehh|meh at best	ambiguous	slang	Indifference or lukewarm approval.	This rarely tells you which specific detail needs work.
+oops|whoops|oopsie|whoopsie	surprise	casual	A slip or oversight has just been noticed.	A correction often comes next, even when the tone is playful.
+tsk|tsk tsk|tut tut	ambiguous	casual	A click of disapproval, sometimes performed in jest.	It can be a sound effect in a transcript.
+psst|pssst|hey you	greeting	casual	A bid for attention.	The actual message usually follows.
+shh|shhh|hush now	ambiguous	casual	A request for quiet or the sound of hushing.	In audio feedback this may represent static.
+beep beep|ding ding|ping ping|ding dong	other	casual	A short repeated sound, perhaps an alert.	“Ding ding” can also celebrate a correct guess.
+whoosh|woosh|swoosh	ambiguous	slang	A rushing sound or movement, sometimes a missed joke.	In motion design this can describe a desired transition.
+ta-da|tada|voilà	humor	casual	A playful reveal of the outcome.	If the result is a failure, the flourish can be ironic.
+blah blah blah|yada yada|yadda yadda	ambiguous	casual	A stretch of speech has been compressed or dismissed.	The exact omitted words cannot be recovered from this filler alone.
+ahem|well um|how do i put this	filler	casual	A hesitation, throat clearing or delicate introduction.	“Ahem” may also call attention to a missed point.
+hmm okay|well then|i mean|you know what i mean	filler	casual	A bridge to a qualification or a revised explanation.	A restatement may carry the intended meaning more clearly.
+welp|whelp	ambiguous	slang	A resigned or amused transition after a surprise.	“Whelp” can also mean a young animal.
+brb|be right back|bbiab	wait	slang	The speaker expects to return after a short absence.	A status update alone gives no new task.
+afk|away from keyboard	other	slang	The speaker is temporarily unavailable.	A game chat may use it to describe another participant.
+imo|imho|my two cents|my 2 cents	other	casual	This is my personal take.	A review suggestion may leave room for another approach.
+fwiw|for what it's worth	other	casual	An extra consideration that might help.	Often softens disagreement or adds context to a decision.
+afaik|as far as i know|iirc|if i recall correctly	ambiguous	casual	I am qualifying what I know or remember.	Verify the claim before relying on it as a fact.
+wdym|what do you mean by|can you unpack	explain	casual	Explain what you intended by that.	Quote or name the exact term being clarified.
+wym|come again|say that again	explain	casual	Repeat or clarify what you just said.	“Come again?” can also convey disbelief.
+smh|shaking my head|facepalm	frustration	slang	A visible or written reaction of disappointment.	The speaker can be reacting to their own oversight.
+not quite|close but|almost there|nearly there	ambiguous	casual	The result is close but may need another adjustment.	Preserve the parts that worked and follow the specific qualification.
+now we're talking|that's more like it|much better	praise	casual	The latest result is an improvement.	There may still be a follow-up request in the same sentence.
+that ain't it|this ain't it|you missed the point|way off the mark	frustration	casual	The result missed an important part of the request.	Revisit the original goal before polishing the current version.
+that's a bit much|overkill|way too much	simplify	casual	The proposed result or effort seems excessive.	Identify whether the issue is scope, visual weight or complexity.
+a bit rough|rough around the edges|needs polish	quality	casual	The main idea may work but some details feel unfinished.	Look for concrete examples in the review.
+tighten it up|trim it down|make it snappier	simplify	casual	Make the text or interaction more concise and direct.	For an app, “snappier” may concern responsiveness.
+too busy|visually noisy|cluttered	frustration	casual	Too many things compete for attention.	In a design review check spacing and hierarchy. A busy person may simply lack time.
+not sold on|on the fence|not feeling it	ambiguous	casual	I have reservations or have not decided yet.	Invite a concrete comparison if the choice affects the outcome.
+your call|up to you|dealer's choice	agree	casual	Choose within the stated options or scope.	A delegated preference does not expand the original task.
+works for me|works on my machine	ambiguous	casual	The proposal suits me or the problem does not reproduce locally.	In a bug report compare environments before concluding that it is fixed.
+same here|can confirm|happens to me too	agree	casual	I can corroborate that observation.	In an issue thread this can be a second report of the same failure.
+still busted|broke again|still broken	frustration	slang	The problem persists or has returned.	Distinguish a regression from a fix that never addressed the symptom.
+fix the root cause|no more band-aids|proper fix	quality	casual	Resolve what causes the issue and check that it stays fixed.	Look for the smallest case that reproduces the failure.
+undo that|roll that back|back that out	request	casual	Restore the state before the relevant change.	Pin down the target before undoing work that may include unrelated edits.
+hold your horses|not so fast|give me a minute	wait	casual	Pause briefly or slow down.	A concern or correction may come next.
+hard no|no dice|no can do	refusal	casual	A refusal, inability or unsuccessful attempt.	“Tried that, no dice” reports a failed experiment.
+don't sweat it|all good|no worries	ambiguous	casual	Reassurance or acceptance of an apology.	Look for an explicit cancellation before dropping the task.
+good catch|nice catch|great spot	praise	casual	Thanks for noticing a detail or problem.	The issue that was spotted may still need a fix.
+quick q|qq about|one quick question	request	casual	I have a short question about something.	A long or complex answer may still be needed.
+pov|hot take|unpopular opinion	other	slang	A viewpoint or deliberately provocative opinion follows.	In video production POV also specifies a camera perspective.
+wanna	other	casual	Spoken contraction of “want to” or “want a”.	“Wanna try?” may be an invitation, while “I wanna try” expresses intent.
+gonna	other	casual	A spoken form of “going to” marking an intention or prediction.	In “I'm gonna check” the speaker plans to run the check personally.
+gotta	other	casual	Usually indicates a need to do something.	“You gotta see this” can also be enthusiastic encouragement.
+lemme	other	casual	A conversational form of “let me”.	“Lemme check” often asks for a brief pause while the speaker investigates.

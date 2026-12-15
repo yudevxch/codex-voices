@@ -1,0 +1,137 @@
+[
+  {
+    "lang": "zh",
+    "text": "你到底有没有在听？都说了几遍了，顺序反了！",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "zh",
+    "text": "顺序反了，方便的话，把日期放前面吧。",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "zh",
+    "text": "这才对嘛，日期终于在前面了！",
+    "expected": "positive"
+  },
+  {
+    "lang": "ja",
+    "text": "話聞いてんのか！何回言えばわかるんだ、逆になってるぞ。",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "ja",
+    "text": "順番が逆です。できましたら日付を先にしてください。",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "ja",
+    "text": "ばっちりです！日付が先に来ています。",
+    "expected": "positive"
+  },
+  {
+    "lang": "ko",
+    "text": "너 내 말 안 듣냐? 벌써 세 번째인데 순서가 반대야!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "ko",
+    "text": "순서가 반대예요. 가능하시다면 날짜를 앞에 놓아 주세요.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "ko",
+    "text": "딱 좋아요. 이제 날짜가 먼저 보이네요.",
+    "expected": "positive"
+  },
+  {
+    "lang": "hi",
+    "text": "तुम सुनते भी हो? कितनी दफ़ा कहा है, क्रम उल्टा है!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "hi",
+    "text": "क्रम उल्टा है, अगर समय हो तो तारीख़ पहले रख दो।",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "hi",
+    "text": "एकदम सही है। अब तारीख़ पहले है।",
+    "expected": "positive"
+  },
+  {
+    "lang": "bn",
+    "text": "তুই কি শুনিস না? কত বার বললাম, ক্রমটা উল্টো!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "bn",
+    "text": "ক্রমটা উল্টো, সময় পেলে তারিখটা আগে রাখবেন।",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "bn",
+    "text": "একদম ঠিক হয়েছে। এবার তারিখটা আগে আছে।",
+    "expected": "positive"
+  },
+  {
+    "lang": "id",
+    "text": "Lo dengerin gue nggak? Berapa kali sih harus bilang, urutannya kebalik!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "id",
+    "text": "Urutannya terbalik, kalau sempat taruh tanggal di depan ya.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "id",
+    "text": "Pas sekali, tanggalnya sudah di depan!",
+    "expected": "positive"
+  },
+  {
+    "lang": "vi",
+    "text": "Mày có nghe không? Lần thứ ba rồi, vẫn ngược thứ tự!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "vi",
+    "text": "Ngược thứ tự rồi, nếu tiện thì cho ngày lên trước nhé.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "vi",
+    "text": "Ưng quá! Giờ ngày ở đầu rồi.",
+    "expected": "positive"
+  },
+  {
+    "lang": "th",
+    "text": "มึงฟังบ้างไหม บอกไปหลายครั้งแล้วว่ายังเรียงผิด!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "th",
+    "text": "ลำดับสลับกัน ถ้าพอมีเวลาช่วยเอาวันที่ขึ้นก่อนนะ",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "th",
+    "text": "ตรงใจมาก ตอนนี้วันที่อยู่ข้างหน้าแล้ว",
+    "expected": "positive"
+  },
+  {
+    "lang": "ms",
+    "text": "Kau ni bodoh ke? Dah banyak kali aku cakap, masih tak betul!",
+    "expected": "frustrated"
+  },
+  {
+    "lang": "ms",
+    "text": "Susunan ini belum tepat. Kalau boleh, letakkan tarikh dahulu.",
+    "expected": "gentle_correction"
+  },
+  {
+    "lang": "ms",
+    "text": "Cantik sangat! Tarikh dah berada di depan.",
+    "expected": "positive"
+  }
+]

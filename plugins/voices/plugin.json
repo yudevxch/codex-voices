@@ -1,19 +1,20 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "voices",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Interpret regional vocabulary, informal requests and corrections using local dictionaries and optional audio cues.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Voices",
         "shortDescription": "Understand slang, regional words and feedback",
-        "longDescription": "Compare possible meanings, distinguish praise from repeated complaints, and use optional measurements from a local speech recording.",
+        "longDescription": "Interpret slang, regional vocabulary and corrections. Ask Voices to listen to one spoken request in this chat.",
         "developerName": "Voices contributors",
         "category": "Productivity",
         "defaultPrompt": [
-          "Разбери смысл и тон этой фразы в контексте.",
-          "Check the regional meanings of this expression."
+          "Voices, слушай",
+          "Voices, listen now",
+          "Voices, escucha"
         ]
       }
     }

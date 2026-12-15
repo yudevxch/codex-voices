@@ -1,5 +1,7 @@
 {
   "soft": [
+    "kalau sempat",
+    "kalau berkenan",
     "kalau bisa",
     "kalau boleh",
     "jika memungkinkan",
@@ -9,6 +11,8 @@
     "jika berkenan"
   ],
   "correction": [
+    "urutannya kebalik",
+    "urutannya terbalik",
     "masih salah",
     "bukan begitu",
     "bukan gitu",
@@ -19,6 +23,8 @@
     "belum benar"
   ],
   "repeat": [
+    "berapa kali sih",
+    "sudah tiga kali",
     "lagi-lagi",
     "lagi lagi",
     "berulang kali",
@@ -29,6 +35,8 @@
     "masih sama"
   ],
   "directed": [
+    "lo dengerin gue nggak",
+    "lu sengaja ya",
     "lu bego",
     "lo bego",
     "lu goblok",
@@ -38,6 +46,8 @@
     "lu bikin kesel"
   ],
   "positive": [
+    "pas sekali",
+    "bagus sekali",
     "nyaris selesai",
     "hampir selesai",
     "bagus banget",
@@ -47,6 +57,8 @@
     "udah bagus"
   ],
   "harsh": [
+    "kampret banget",
+    "dasar tolol",
     "bangsat",
     "goblok",
     "sialan",
@@ -55,6 +67,8 @@
     "kontol"
   ],
   "urgent": [
+    "butuh segera",
+    "cepat ya",
     "mendesak",
     "secepatnya",
     "cepat dong",

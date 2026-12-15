@@ -1,9 +1,11 @@
+import { vocalCues } from './vocal.mjs'
 import fs from 'node:fs'
 import { normalize } from './normalize.mjs'
 
 const here = path => new URL('../'+path,import.meta.url)
 export const profiles = fs.readdirSync(here('data')).filter(f=>f.endsWith('.tsv')).map(f=>f.slice(0,-4)).sort()
 const cache = new Map()
+const taskVerbs=JSON.parse(fs.readFileSync(here('lib/task-verbs.json')))
 const wordChar = /[\p{L}\p{N}\p{M}_]/u
 const compact = /[\p{Script=Han}\p{Script=Thai}\p{Script=Katakana}\p{Script=Hiragana}\p{Script=Hangul}]/u
 const quoted = /[\x60]{3}[\s\S]*?[\x60]{3}|\x60[^\x60\n]+\x60|https?:\/\/\S+|«[^»]+»|“[^”]+”|「[^」]+」|„[^“]+“|"[^"\n]+"|(?:^|\s)'[^'\n]+'(?=\s|$|[.,?!])/gu
@@ -28,6 +30,7 @@ function profile(lang) {
       add(forms,{region,period,gloss,source})
   const tone = JSON.parse(fs.readFileSync(here('tone/'+lang+'.json')))
   for (const [signal,forms] of Object.entries(tone)) for (const f of forms) add(f,{signal})
+  for (const verb of taskVerbs[lang]||[]) add(verb,{signal:'taskVerb'})
   cache.set(lang,entries)
   return entries
 }
@@ -66,6 +69,7 @@ export function interpret(input,{lang,priorMisses=0,audio}={}) {
   if (input.length>8000) throw Error('Analyze one utterance at a time (max 8000 characters)')
   const body=input.replace(quoted,' ')
   const ignoredQuotes=body!==input
+  const vocal=vocalCues(body,lang)
   const hits=[]
   for (const l of lang?[lang]:profiles) {
     const text=normalize(body,l)
@@ -85,12 +89,14 @@ export function interpret(input,{lang,priorMisses=0,audio}={}) {
   const emphatic=/[!！?？]{2,}/u.test(body) || /\p{Lu}{5,}/u.test(body)
   const urgent=has('urgent') || is('hurry')
   const ambiguous = is('ambiguous')
-  const evidence = [...new Set(cues.map(h=>h.signal+' · '+h.form))]
+  const evidence = [...new Set(cues.filter(h=>h.signal!=='taskVerb').map(h=>h.signal+' · '+h.form))]
   if (emphatic) evidence.push('emphatic typography')
   if (audio?.louderThanReference) evidence.push('higher level than reference, recording gain may differ')
   const forceful = Boolean(audio?.louderThanReference && !audio.clipped && audio.voicedFrames>=8)
-  const quality = is('quality') || (is('praise') && /(?:^|\s)(?:сделай|сделайте|сделать|оформи|собери)\s/iu.test(body))
-  const ironyPossible = (positive || ambiguous) && (correction || directed || (repeat && !has('positive')))
+  const quality = is('quality') || lexical.some(h=>!h.negated && h.intent==='praise' &&
+    cues.some(c=>c.signal==='taskVerb' && c.lang===h.lang && Math.abs(h.at-c.at)<64 &&
+      !/[.!?。！？]/u.test(body.slice(Math.min(c.at,h.at),Math.max(c.at,h.at)))))
+  const ironyPossible = vocal.includes('sarcasm_possible') || (positive || ambiguous) && (correction || directed || (repeat && !has('positive')))
   let tone='uncertain', response='follow_task'
   if (directed || (harsh && (correction || repeat)) || (correction && repeat && !polite)) {
     tone='frustrated'
@@ -116,7 +122,7 @@ export function interpret(input,{lang,priorMisses=0,audio}={}) {
   const signals = {correction,directed,repeat,polite,urgent,emphatic,ironyPossible}
   if (audio) signals.strongerDelivery=forceful
   const simplify = ({at,end,...record})=>record
-  return {tone,response,signals,evidence,ignoredQuotes,priorMisses,
+  return {tone,response,signals,vocal,evidence,ignoredQuotes,priorMisses,
     matches:lexical.slice(0,30).map(simplify),regional:regional.slice(0,20).map(simplify),
     ...(audio ? {audio} : {})}
 }

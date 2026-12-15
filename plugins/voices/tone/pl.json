@@ -7,7 +7,10 @@
     "jeśli to możliwe",
     "byłbym wdzięczny",
     "byłabym wdzięczna",
-    "jak znajdziesz chwilę"
+    "jak znajdziesz chwilę",
+    "jeśli masz chwilę",
+    "jeżeli możesz",
+    "bardzo proszę"
   ],
   "correction": [
     "to błąd",
@@ -17,7 +20,12 @@
     "nadal nie działa",
     "popraw błąd",
     "trzeba poprawić",
-    "zrób inaczej"
+    "zrób inaczej",
+    "coś tu nie gra",
+    "tu jest błąd",
+    "popraw literówkę",
+    "nie o to chodziło",
+    "to nie działa"
   ],
   "repeat": [
     "znowu",
@@ -27,7 +35,10 @@
     "przecież prosiłem",
     "przecież prosiłam",
     "wciąż",
-    "nadal"
+    "nadal",
+    "po raz trzeci",
+    "ciągle to samo",
+    "który to już raz"
   ],
   "directed": [
     "zepsułeś to",
@@ -37,7 +48,10 @@
     "ty sobie żartujesz",
     "co ty wyprawiasz",
     "zawaliłeś",
-    "zawaliłaś"
+    "zawaliłaś",
+    "ignorujesz mnie",
+    "ty mnie nie słuchasz",
+    "muszę poprawiać twoje błędy"
   ],
   "positive": [
     "prawie gotowe",
@@ -46,7 +60,11 @@
     "świetna robota",
     "podoba mi się",
     "tak trzymaj",
-    "o to chodziło"
+    "o to chodziło",
+    "od razu lepiej",
+    "teraz jest git",
+    "świetnie wyszło",
+    "super robota"
   ],
   "harsh": [
     "kurwa",
@@ -55,7 +73,10 @@
     "do cholery",
     "co do chuja",
     "szlag mnie trafia",
-    "mam tego dość"
+    "mam tego dość",
+    "jak mnie to wkurza",
+    "ja pierniczę",
+    "cholera jasna"
   ],
   "urgent": [
     "pilnie",
@@ -64,6 +85,9 @@
     "jak najszybciej",
     "na wczoraj",
     "na już",
-    "pospiesz się"
+    "pospiesz się",
+    "liczy się każda minuta",
+    "najszybciej jak się da",
+    "sprawa pilna"
   ]
 }

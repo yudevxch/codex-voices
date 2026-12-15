@@ -1,0 +1,6 @@
+# Slovak WordNet    slk    http://korpus.juls.savba.sk/WordNet_en.html    CC BY SA 3.0
+Slovak WordNet and Lithuanian WordNets are available under following licenses:
+
+    GNU Affero General Public License, version 3
+    Creative Commons Attribution-ShareAlike 3.0 Unported License
+    Open Database License (ODbL) v1.0

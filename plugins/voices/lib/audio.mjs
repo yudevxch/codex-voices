@@ -1,5 +1,6 @@
+import { phraseProsody } from './prosody.mjs'
 import fs from 'node:fs'
-import { execFileSync } from 'node:child_process'
+import { spawnSync } from 'node:child_process'
 import { resolve } from 'node:path'
 
 const rate=16000, hop=320, frame=800
@@ -7,8 +8,8 @@ const median = xs => xs.length ? xs.toSorted((a,b)=>a-b)[Math.floor(xs.length/2)
 const round = value => Math.round(value*10)/10
 
 function pcm(file) {
-  if (fs.statSync(file).size>5000000) throw Error('Use a WAV clip up to 120 seconds')
-  const b=fs.readFileSync(file)
+  if ((Buffer.isBuffer(file)?file.length:fs.statSync(file).size)>5000000) throw Error('Use a WAV clip up to 120 seconds')
+  const b=Buffer.isBuffer(file)?file:fs.readFileSync(file)
   const id = pos => b.toString('ascii', pos, pos+4)
   if (id(0)!=='RIFF' || id(8)!=='WAVE') throw Error('Expected a RIFF WAV file')
   let valid=false, data
@@ -92,7 +93,7 @@ export function acoustic(file, reference) {
   const result={durationMs:Math.round(x.length/16), pauses, contour, semitones,
     medianPitchHz:voiced.length?round(median(voiced.map(v=>v.hz))):null,
     activeDbFS:levels.length?round(median(levels)):null,
-    voicedFrames:voiced.length, clipped:clipped>x.length*0.005}
+    phrases:phraseProsody(voiced,pauses),voicedFrames:voiced.length, clipped:clipped>x.length*0.005}
   if (reference) {
     const base=acoustic(reference)
     if (base.activeDbFS!=null && result.activeDbFS!=null) {
@@ -103,9 +104,23 @@ export function acoustic(file, reference) {
   return result
 }
 
-export function transcribe(file,model,lang) {
-  const bin=process.env.VOICES_WHISPER || 'whisper-cli'
-  const output=execFileSync(bin,['-m',resolve(model),'-f',resolve(file),'-l',lang || 'auto','-nt','-np'],
-    {shell:false,windowsHide:true,encoding:'utf8',timeout:240000,stdio:['ignore','pipe','pipe']})
-  return output.trim().replace(/\s+/g,' ')
+export function transcribe(file,model,lang,executable) {
+  const bin=executable || process.env.VOICES_WHISPER || 'whisper-cli'
+  const input=Buffer.isBuffer(file)?file:fs.readFileSync(file)
+  const run=spawnSync(bin,['-m',resolve(model),'-f','-','-l',lang || 'auto','-nt','-np','-ojf','-of','-'],
+    {shell:false,windowsHide:true,encoding:'utf8',timeout:240000,maxBuffer:4194304,input})
+  if (run.error) throw run.error
+  if (run.status!==0) throw Error('Whisper could not decode the recording. Check model, language and binary.')
+  let report
+  try {report=JSON.parse(run.stdout)} catch {throw Error('Use whisper-cli with JSON output to stdout.')}
+  const transcript=report.transcription.map(t=>t.text.trim()).join(' ').trim()
+  const language=report.result?.language || lang
+  const segments=report.transcription.map(part=>{
+    const tokens=(part.tokens||[]).filter(t=>Number.isFinite(t.p) && !t.text.startsWith('[_'))
+    // Low token scores are warning signs, never calibrated probabilities of intent.
+    const weak=tokens.filter(t=>t.p<0.35)
+    return {startMs:part.offsets?.from,endMs:part.offsets?.to,weakTokens:weak.length,
+      review:weak.length>=2 || weak.some(t=>t.p<0.1)}
+  })
+  return {transcript,language,segments}
 }

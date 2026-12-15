@@ -1,4 +1,4 @@
-# Sources for Spanish, Portuguese, French, Italian, Arabic, Persian and Hebrew
+# Sources for Spanish, Portuguese, French, Italian, Arabic, Persian, Hebrew and Romanian
 
 The [conversation entries](../plugins/voices/data/) contain original explanations, short contextual examples and proposed intent labels. The references below support selected senses and spellings. They do not validate every expression, the tone rules or the test labels. The [regional tables](../plugins/voices/regions/) give a source for each entry. A region identifies a documented use. The same form may occur elsewhere. The period label `modern` refers to contemporary usage and says nothing about when a word first appeared.
 
@@ -46,3 +46,16 @@ The [tone tests](../test/south.json) are written scenarios. They check whether t
 - [Android support](https://support.google.com/android/answer/2668665?hl=iw) illustrates the distinction between an app that crashes and one that stops responding.
 
 Wiktionary is community edited. Each entry links to its revision history and applicable terms. The developer forums and review pages illustrate usage in context. Their individual examples cannot establish population frequency or regional exclusivity.
+
+## Romanian
+
+[dexonline](https://dexonline.ro/) presents several dictionaries side by side. The [regional file](../plugins/voices/regions/ro.tsv) links to the entries consulted, including [musai](https://dexonline.ro/definitie/musai), [mintenaș](https://dexonline.ro/definitie/mintena%C8%99) and [amu](https://dexonline.ro/definitie/amu). Some of the regional labels come from older dictionaries. They indicate attested uses and give no measure of current frequency. [Mișto](https://dexonline.ro/definitie/mi%C8%99to) can express approval, while *la mișto* can suggest mockery. Compare [nașpa](https://dexonline.ro/definitie/na%C8%99pa), the sigh [of](https://dexonline.ro/definitie/of) and [aoleu](https://dexonline.ro/definitie/aoleu) for reactions to something unexpected.
+
+## Written sounds and reports of failures
+
+The [additional tone cases](../test/south2.json) include polite corrections and repeated frustration in eight languages. Written syllables can evoke a sound or mark a shift in the conversation. For example, *pum* between two actions may indicate how quickly a screen disappeared. Short forms like *tb* and *jsp* also occur as technical abbreviations. Check the surrounding words before expanding them.
+
+- Compare the Mexican [híjole](https://dem.colmex.mx/Ver/h%C3%ADjole) with Portuguese [eita](https://dicionario.priberam.org/eita), [uai](https://dicionario.priberam.org/uai) and [ufa](https://dicionario.priberam.org/ufa). The words express different reactions, and the next clause often clarifies which one.
+- Le Robert documents French [hein](https://dictionnaire.lerobert.com/definition/hein) and [mouais](https://dictionnaire.lerobert.com/definition/mouais). Treccani describes the sound represented by Italian [patatrac](https://www.treccani.it/vocabolario/patatrac/?search=patatr%C3%A0c%2F) and [onomatopoeia](https://www.treccani.it/vocabolario/onomatopea/).
+- Wiktionary contributors describe Arabic [أف](https://en.wiktionary.org/wiki/%D8%A3%D9%81), Persian [آخ](https://en.wiktionary.org/wiki/%D8%A2%D8%AE) and [ای بابا](https://en.wiktionary.org/wiki/%D8%A7%DB%8C_%D8%A8%D8%A7%D8%A8%D8%A7), and Hebrew [אוף](https://he.wiktionary.org/wiki/%D7%90%D7%95%D7%A3). In Hebrew the same written sigh can express relief or disappointment. Compare the Arabic [يلا](https://en.wiktionary.org/wiki/%D9%8A%D8%A7%D8%A7%D9%84%D9%84%D9%87) and Hebrew [יאללה](https://en.wiktionary.org/wiki/%D7%99%D7%90%D7%9C%D7%9C%D7%94) for different uses of a related spoken expression.
+- Public review pages illustrating ways to report crashes and freezes include [Spanish](https://play.google.com/store/apps/details?hl=es&id=com.seeing.doorbell), [Portuguese](https://play.google.com/store/apps/details?hl=pt-BR&id=com.ppa.contatto), [French](https://play.google.com/store/apps/details?gl=fr&hl=fr&id=com.yvesrocher), [Italian](https://play.google.com/store/apps/details?gl=it&hl=it&id=com.teemco.meetinger), [Arabic](https://play.google.com/store/apps/details?hl=ar&id=localhost.lunar), [Hebrew](https://play.google.com/store/apps/details?hl=he&id=com.opentech.calcalist) and [Romanian](https://play.google.com/store/apps/details?hl=ro&id=com.spotware.ct). Reviews rotate with location and time. The entries paraphrase common symptoms. We did not import review histories or user profiles.

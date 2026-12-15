@@ -29,3 +29,7 @@ The book packs contain parsed text from the following works listed as public dom
 | heath-fr, heath-en | [Heath’s French and English Dictionary](https://www.gutenberg.org/ebooks/74672) | French and English, both directions |
 
 Private dictionaries remain subject to their own terms. They are excluded from this distribution.
+
+## Speech dictionaries in version 0.2
+
+The new pronunciation, stress, concept and historical data has separate terms. See [source credits and modifications](speech/SOURCES.md) and the original [license notices](speech/licenses/). The third-party components referenced in the optional setup are separate downloads. [whisper.cpp](https://github.com/ggml-org/whisper.cpp) and [Whisper](https://github.com/openai/whisper) carry their own MIT licenses.

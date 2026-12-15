@@ -1,9 +1,9 @@
 {
-  "soft": ["s'il te plaît", "s'il vous plaît", "stp", "svp", "si possible", "si tu peux", "quand tu peux", "si ça ne te dérange pas"],
-  "correction": ["c'est faux", "ce n'est pas ça", "c'est pas ça", "pas comme ça", "autrement", "tu as mal compris", "il faut corriger", "c'est incorrect"],
-  "repeat": ["encore une fois", "à nouveau", "je te l'ai déjà dit", "pour la énième fois", "je me répète", "toujours pareil", "ça recommence"],
-  "directed": ["tu me saoules", "tu me fais chier", "tu m'énerves", "tu es nul", "t'es nul", "va te faire foutre", "tu me gonfles"],
-  "positive": ["presque fini", "presque parfait", "beau travail", "bien joué", "j'aime beaucoup", "ça marche enfin", "c'est réussi"],
-  "harsh": ["putain", "ptn", "merde", "bordel", "fait chier", "à chier", "tabarnak"],
-  "urgent": ["urgent", "ça urge", "de toute urgence", "tout de suite", "au plus vite", "dès que possible", "illico"]
+  "soft": ["s'il te plaît", "s'il vous plaît", "stp", "svp", "si possible", "si tu peux", "quand tu peux", "si ça ne te dérange pas", "si ça te va", "quand tu auras le temps", "si tu veux bien", "si tu as un moment"],
+  "correction": ["c'est faux", "ce n'est pas ça", "c'est pas ça", "pas comme ça", "autrement", "tu as mal compris", "il faut corriger", "c'est incorrect", "c'est une erreur", "ce n'est pas ce que je voulais", "ça ne va pas", "je voulais dire autre chose"],
+  "repeat": ["encore une fois", "à nouveau", "je te l'ai déjà dit", "pour la énième fois", "je me répète", "toujours pareil", "ça recommence", "pour la troisième fois", "je l'ai déjà dit", "je te l'ai déjà demandé", "ça recommence encore"],
+  "directed": ["tu me saoules", "tu me fais chier", "tu m'énerves", "tu es nul", "t'es nul", "va te faire foutre", "tu me gonfles", "tu me fatigues", "tu me tapes sur les nerfs", "tu m'agaces"],
+  "positive": ["presque fini", "presque parfait", "beau travail", "bien joué", "j'aime beaucoup", "ça marche enfin", "c'est réussi", "c'est impeccable", "c'est parfait", "c'est nickel", "excellent boulot"],
+  "harsh": ["putain", "ptn", "merde", "bordel", "fait chier", "à chier", "tabarnak", "nom de dieu", "bordel de merde", "bon sang"],
+  "urgent": ["urgent", "ça urge", "de toute urgence", "tout de suite", "au plus vite", "dès que possible", "illico", "je suis pressé", "je suis pressée", "sans attendre", "dans la minute"]
 }
