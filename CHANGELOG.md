@@ -1,5 +1,9 @@
 # Changes
 
+## 0.2.1
+
+- Declared the prompt hook explicitly in the OpenAI manifest. Verified discovery through the Codex app server. Review and trust remain in the user's control.
+
 ## 0.2.0
 
 - Added one-turn microphone input through the **listen** skill and a separately reviewable text-only Codex hook. No browser, manual transfer or continuous microphone session is required.

@@ -16,13 +16,13 @@ Voices помогает Codex понимать разговорные прось
 Понадобятся Git, Node.js 22 или новее и Codex с поддержкой плагинов. Полный каталог занимает примерно 672 МБ. Установленная копия и каталог могут храниться отдельно.
 
 ```sh
-codex plugin marketplace add yudevxch/codex-voices --ref v0.2.0
+codex plugin marketplace add yudevxch/codex-voices --ref v0.2.1
 codex plugin add voices@voices-community
 ```
 
 Перезапустите приложение, откройте новый чат и выберите **Voices** в списке плагинов. Если в вашей сборке нет команды `plugin add`, после добавления источника откройте каталог плагинов и установите Voices оттуда. Подробности есть в [документации Codex](https://developers.openai.com/plugins/build/plugins).
 
-Для установки из [ZIP](https://github.com/yudevxch/codex-voices/archive/refs/tags/v0.2.0.zip) распакуйте архив. В корне рядом с README выполните `codex plugin marketplace add .` и затем `codex plugin add voices@voices-community`.
+Для установки из [ZIP](https://github.com/yudevxch/codex-voices/archive/refs/tags/v0.2.1.zip) распакуйте архив. В корне рядом с README выполните `codex plugin marketplace add .` и затем `codex plugin add voices@voices-community`.
 
 ### Однократная настройка
 
@@ -40,7 +40,7 @@ codex plugin add voices@voices-community
 
 В последнем случае ожидаемое действие — отдать один файл и проверить его. Если нужное изменение ясно, помощнику не нужно снова спрашивать, чего вы хотите. Сила выражений не показывает, насколько близко решение к цели.
 
-## Что входит в версию 0.2.0
+## Что входит в версию 0.2.1
 
 | Данные | Объём | Что они дают |
 | --- | ---: | --- |

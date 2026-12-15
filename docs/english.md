@@ -7,7 +7,7 @@ Voices is a community Codex plugin for informal requests, regional vocabulary an
 Use Node.js 22+, Git and a plugin-capable Codex client. Allow roughly 672 MB for the data plus Git and the installed copy.
 
 ```sh
-codex plugin marketplace add yudevxch/codex-voices --ref v0.2.0
+codex plugin marketplace add yudevxch/codex-voices --ref v0.2.1
 codex plugin add voices@voices-community
 ```
 

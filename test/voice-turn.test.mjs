@@ -97,3 +97,11 @@ test('quality requests, corrections and interrupted recognition across languages
   const recognized=voiceTurn(asWave(pcm()),{recognize:()=>({language:'en',transcript:'Please fix this',segments:[{review:true}]})})
   assert.equal(recognized.recognition.review,true)
 })
+
+test('Codex manifest explicitly lists the prompt hook and both skills',()=>{
+  const manifest=JSON.parse(readFileSync(root+'plugin.json','utf8'))
+  assert.deepEqual(manifest.extensions['com.openai'].hooks,['./hooks/hooks.json'])
+  for (const name of ['listen','voices'])
+    assert.ok(readFileSync(root+'skills/'+name+'/SKILL.md','utf8').includes('name: '+name))
+  assert.equal(manifest.version,JSON.parse(readFileSync(root+'../../package.json','utf8')).version)
+})

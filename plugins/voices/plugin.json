@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "voices",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Interpret regional vocabulary, informal requests and corrections using local dictionaries and optional audio cues.",
   "extensions": {
     "com.openai": {
@@ -16,7 +16,10 @@
           "Voices, listen now",
           "Voices, escucha"
         ]
-      }
+      },
+      "hooks": [
+        "./hooks/hooks.json"
+      ]
     }
   }
 }
