@@ -1,11 +1,11 @@
 import {draftSpelling} from './spelling.mjs'
 import fs from 'node:fs'
 import {join,isAbsolute} from 'node:path'
-import {acoustic,transcribe} from './audio.mjs'
+import {acoustic,transcribe} from '../lib/audio.mjs'
 import {asWave} from './wave.mjs'
 import {pack} from './review.mjs'
 
-import {model,binary,readiness,packaged as cache} from './runtime.mjs'
+import {model,binary,readiness,packaged as cache} from '../lib/runtime.mjs'
 import {options,prepare,recognize} from './session.mjs'
 const cpu=process.env.VOICES_WHISPER
 const cudaDir='speech-cuda-b5907/Release/whisper-cli.exe'

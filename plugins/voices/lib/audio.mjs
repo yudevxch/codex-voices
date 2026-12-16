@@ -1,5 +1,7 @@
+import {availableParallelism} from 'node:os'
 import { phraseProsody } from './prosody.mjs'
 import fs from 'node:fs'
+import {weakWords} from './words.mjs'
 import { spawnSync } from 'node:child_process'
 import { resolve } from 'node:path'
 
@@ -7,7 +9,7 @@ const rate=16000, hop=320, frame=800
 const median = xs => xs.length ? xs.toSorted((a,b)=>a-b)[Math.floor(xs.length/2)] : null
 const round = value => Math.round(value*10)/10
 
-function pcm(file) {
+export function pcmBytes(file) {
   if ((Buffer.isBuffer(file)?file.length:fs.statSync(file).size)>5000000) throw Error('Use a WAV clip up to 120 seconds')
   const b=Buffer.isBuffer(file)?file:fs.readFileSync(file)
   const id = pos => b.toString('ascii', pos, pos+4)
@@ -24,6 +26,11 @@ function pcm(file) {
   }
   if (!valid || !data || data.length%2) throw Error('Expected 16 kHz mono 16-bit PCM WAV')
   if (data.length<2*frame || data.length>2*120*rate) throw Error('Expected 0.05 to 120 seconds of audio')
+  return data
+}
+
+function pcm(file) {
+  const data=pcmBytes(file)
   const out=new Float32Array(data.length/2)
   for (let i=0;i<out.length;i++) out[i]=data.readInt16LE(2*i)/32768
   return out
@@ -92,7 +99,7 @@ export function acoustic(file, reference) {
   }
   const result={durationMs:Math.round(x.length/16), pauses, contour, semitones,
     medianPitchHz:voiced.length?round(median(voiced.map(v=>v.hz))):null,
-    activeDbFS:levels.length?round(median(levels)):null,
+    activeMs:levels.length*20,activeDbFS:levels.length?round(median(levels)):null,
     phrases:phraseProsody(voiced,pauses),voicedFrames:voiced.length, clipped:clipped>x.length*0.005}
   if (reference) {
     const base=acoustic(reference)
@@ -107,19 +114,29 @@ export function acoustic(file, reference) {
 export function transcribe(file,model,lang,executable) {
   const bin=executable || process.env.VOICES_WHISPER || 'whisper-cli'
   const input=Buffer.isBuffer(file)?file:fs.readFileSync(file)
-  const run=spawnSync(bin,['-m',resolve(model),'-f','-','-l',lang || 'auto','-nt','-np','-ojf','-of','-'],
+  const run=spawnSync(bin,['-m',resolve(model),'-f','-','-l',lang || 'auto','-t',String(Math.min(6,availableParallelism())),'-np','-ojf','-of','-'],
     {shell:false,windowsHide:true,encoding:'utf8',timeout:240000,maxBuffer:4194304,input})
   if (run.error) throw run.error
   if (run.status!==0) throw Error('Whisper could not decode the recording. Check model, language and binary.')
   let report
   try {report=JSON.parse(run.stdout)} catch {throw Error('Use whisper-cli with JSON output to stdout.')}
+  return parseReport(report,lang)
+}
+
+export function parseReport(report,lang){
   const transcript=report.transcription.map(t=>t.text.trim()).join(' ').trim()
   const language=report.result?.language || lang
+  let cursor=0
   const segments=report.transcription.map(part=>{
-    const tokens=(part.tokens||[]).filter(t=>Number.isFinite(t.p) && !t.text.startsWith('[_'))
+    const from=cursor,to=from+part.text.trim().length
+    cursor=to+1
+    const tokens=(part.tokens||[]).filter(t=>Number.isFinite(t.p) && typeof t.text==='string' && !t.text.startsWith('[_'))
+    const scored=tokens.some(t=>/[\p{L}\p{N}]/u.test(t.text))
     // Low token scores are warning signs, never calibrated probabilities of intent.
-    const weak=tokens.filter(t=>t.p<0.35)
-    return {startMs:part.offsets?.from,endMs:part.offsets?.to,weakTokens:weak.length,
+    const weak=scored?tokens.filter(t=>t.p<0.35&&/[\p{L}\p{M}\p{N}\ufffd]/u.test(t.text)):[]
+    const words=weak.length?weakWords(part.text.trim(),tokens):undefined
+    return {from,to,startMs:part.offsets?.from,endMs:part.offsets?.to,scored,weakTokens:weak.length,
+      ...(words?{words}:{}),
       review:weak.length>=2 || weak.some(t=>t.p<0.1)}
   })
   return {transcript,language,segments}

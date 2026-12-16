@@ -1,20 +1,20 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "voices",
-  "version": "0.2.1",
-  "description": "Interpret regional vocabulary, informal requests and corrections using local dictionaries and optional audio cues.",
+  "version": "0.6.0",
+  "description": "Local dictation, speech and writing preferences, regional vocabulary, and a reviewed draft in one Codex plugin.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Voices",
-        "shortDescription": "Understand slang, regional words and feedback",
-        "longDescription": "Interpret slang, regional vocabulary and corrections. Ask Voices to listen to one spoken request in this chat.",
+        "shortDescription": "Dictate, review and remember personal wording",
+        "longDescription": "Open Voices in a conversation tab for local dictation and an editable draft. Manage opt-in language profiles, personal meanings, and tone comparisons.",
         "developerName": "Voices contributors",
         "category": "Productivity",
         "defaultPrompt": [
-          "Voices, слушай",
-          "Voices, listen now",
-          "Voices, escucha"
+          "Как открыть вкладку Voices?",
+          "How do I personalize my vocabulary?",
+          "¿Cómo uso el dictado local?"
         ]
       },
       "hooks": [

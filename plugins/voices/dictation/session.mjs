@@ -5,8 +5,8 @@ import {createInterface} from 'node:readline'
 import {existsSync,readFileSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {join,dirname,isAbsolute} from 'node:path'
-import {parseReport} from './audio.mjs'
-import {root,packaged} from './runtime.mjs'
+import {parseReport} from '../lib/audio.mjs'
+import {root,packaged} from '../lib/runtime.mjs'
 
 const roots=[root,packaged].filter(isAbsolute).map(r=>join(dirname(r),'hybrid-050'))
 const home=roots.find(p=>existsSync(join(p,'whisper.exe')))||roots[0]

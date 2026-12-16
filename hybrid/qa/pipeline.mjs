@@ -6,7 +6,7 @@ import {join,resolve} from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {createHash} from 'node:crypto'
 import assert from 'node:assert/strict'
-const [dir,mode='warm',plugin=fileURLToPath(new URL('../plugins/voices-hybrid/',import.meta.url)),count='1']=process.argv.slice(2)
+const [dir,mode='warm',plugin=fileURLToPath(new URL('../../plugins/voices/dictation/',import.meta.url)),count='1']=process.argv.slice(2)
 const files=['manifest','holdout'].flatMap(f=>JSON.parse(read(join(dir,f+'.json'))).files)
 const norm=s=>s.toLowerCase().replace(/ё/g,'е').match(/[\p{L}\d]+/gu)||[]
 function wer(a,b){

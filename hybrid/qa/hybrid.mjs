@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 
-import {decode} from '../plugins/voices-hybrid/engine.mjs'
+import {decode} from '../../plugins/voices/dictation/engine.mjs'
 const raw=Buffer.alloc(32000*3)
 for(const [start,f,step,amp] of [[0,145,85,11000],[32000,220,-80,5500]]){
  let phase=0

@@ -1,5 +1,13 @@
 # Changes
 
+## Voices 0.6.0
+
+- Ship a single voices@voices-community plugin with the original skills, dictionaries, prompt hook and local dictation panel.
+- Add language and project profiles with explicit glossary entries, tone labels, optional writing and prosody baselines, review and deletion.
+- Allow opt-in shared text hints through a trusted hook. Resolve exact matches through short-lived references. Keep profile writes in the panel and local observation code.
+- Preserve spelling dictionaries and existing offline engines. Remove duplicate manifests, setup and speech modules.
+- Verify profile behavior, scope, cancellation and reset. The [validation notes](docs/verification-0.6.md) distinguish host registration, simulated UI and offline speech checks.
+
 ## Voices Hybrid 0.5.0
 
 - Added a separate, local-only dictation panel to the marketplace. The existing voices plugin remains at 0.2.1.

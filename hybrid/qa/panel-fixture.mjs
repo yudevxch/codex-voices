@@ -8,7 +8,7 @@ import {join,resolve} from 'node:path'
 import vm from 'node:vm'
 import assert from 'node:assert/strict'
 import {setTimeout as delay} from 'node:timers/promises'
-const [dir,root=fileURLToPath(new URL('../plugins/voices-hybrid/',import.meta.url))]=process.argv.slice(2)
+const [dir,root=fileURLToPath(new URL('../../plugins/voices/dictation/',import.meta.url))]=process.argv.slice(2)
 const proc=spawn(process.execPath,[resolve(root,'server.mjs')],{windowsHide:true,stdio:['pipe','pipe','inherit']})
 const lines=createInterface({input:proc.stdout})[Symbol.asyncIterator]()
 let chain=Promise.resolve()

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import {decode} from '../plugins/voices-hybrid/engine.mjs'
+import {decode} from '../../plugins/voices/dictation/engine.mjs'
 const wave=Buffer.alloc(96000)
 for(const start of [0,32000]){
  for(let i=0;i<16000;i++)wave.writeInt16LE(Math.round(6000*Math.sin(i*.065)),2*(start+i))
@@ -28,7 +28,7 @@ assert.equal(calls,3)
 assert.deepEqual(fallback.parts.map(p=>p.text),['Раз.','Не два.'])
 console.log('PASS aligned context: 1 decoder call, negation, local UTF-16 offsets, fallback when merged')
 // An explicit local spelling repair, never part of Whisper/its prompt.
-const {draftSpelling}=await import('../plugins/voices-hybrid/spelling.mjs')
+const {draftSpelling}=await import('../../plugins/voices/dictation/spelling.mjs')
 const fixture=(text,lang='ru')=>draftSpelling([{text,marks:[]}],lang)[0]
 assert.equal(fixture('Зайбашь нам прототип.').draft,'Заебашь нам прототип.')
 assert.equal(fixture('Ну, зайбаш мне макет!').draft,'Ну, заебашь мне макет!')

@@ -1,5 +1,5 @@
 const cp=require('node:child_process'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
-const root=path.resolve(__dirname,'../plugins/voices-hybrid')
+const root=path.resolve(__dirname,'../../plugins/voices/dictation')
 const wav=fs.readFileSync(process.argv[2])
 assert.equal(require('crypto').createHash('sha256').update(wav).digest('hex'),'2eb49bc8950b86a7294389d942bcc4498e88aabe41e97a8fc8da0719e8f40b60')
 const pcm=wav.subarray(44).toString('base64')

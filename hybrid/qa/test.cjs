@@ -1,11 +1,11 @@
 const cp=require('node:child_process'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm')
-const root=path.resolve(__dirname,'../plugins/voices-hybrid')
+const root=path.resolve(__dirname,'../../plugins/voices/dictation')
 const uri='ui://voices-hybrid/dictate-v1'
 const input=[['initialize',{protocolVersion:'2025-06-18'}],['tools/list'],['resources/read',{uri}],['tools/call',{name:'voices_hybrid_recording',arguments:{}}],['tools/call',{name:'voices_hybrid_decode',arguments:{pcm:'!',lang:'ru'}}]].map(([method,params],id)=>JSON.stringify({jsonrpc:'2.0',id,method,params})).join('\n')+'\n'
 const wire=cp.execFileSync(process.execPath,[path.join(root,'server.mjs')],{input,encoding:'utf8',timeout:10000,windowsHide:true})
 const [,tools,res,entry,bad]=wire.trim().split('\n').map(l=>JSON.parse(l))
-assert.equal(tools.result.tools.length,7)
-for(const tool of tools.result.tools)assert.deepEqual(tool._meta.ui.visibility,['app'])
+assert.equal(tools.result.tools.length,9)
+for(const tool of tools.result.tools)assert.deepEqual(tool._meta.ui.visibility,[tool.name==='voices_recall'?'model':'app'])
 assert(!tools.result.tools.some(x=>x.name.includes('cloud')))
 assert(entry.result.structuredContent.ready&&bad.error)
 const html=res.result.contents[0].text
@@ -157,7 +157,7 @@ async function run(blocked=false,freeTest=false){
  assert.equal(log.filter(m=>m.method==='ui/message').length,countBefore)
  // Each RPC processes a separate piece of the recording. Only the panel
  // can see delimiters or example exclusions in a different response.
- const {draftSpelling}=await import('../plugins/voices-hybrid/spelling.mjs')
+ const {draftSpelling}=await import('../../plugins/voices/dictation/spelling.mjs')
  const word='Зайбаш нам эскиз.'
  const cases=[
   ['В заметке «',word,'» конец.'],
@@ -245,7 +245,7 @@ async function run(blocked=false,freeTest=false){
 }
 ;(async()=>{
  await run(true);await run();await run(false,true)
- const {decode}=await import('../plugins/voices-hybrid/engine.mjs')
+ const {decode}=await import('../../plugins/voices/dictation/engine.mjs')
  const pcm=Buffer.alloc(64000)
  for(let i=0;i<32000;i++)if(i<8800||i>22500)pcm.writeInt16LE(Math.round(10000*Math.sin(i*.084)),i*2)
  let n=0

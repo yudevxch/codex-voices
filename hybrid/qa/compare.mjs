@@ -6,7 +6,7 @@ import {createRequire} from 'node:module'
 import {createHash} from 'node:crypto'
 import {readFileSync as read} from 'node:fs'
 import {join,resolve} from 'node:path'
-import {pcmBytes} from '../plugins/voices-hybrid/audio.mjs'
+import {pcmBytes} from '../../plugins/voices/lib/audio.mjs'
 import assert from 'node:assert/strict'
 const [fixtures,dll,wm,pm,lab,manifest,dir]=process.argv.slice(2).map(p=>resolve(p))
 const cases=[],groups=[]

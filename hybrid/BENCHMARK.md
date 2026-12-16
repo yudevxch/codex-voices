@@ -1,5 +1,7 @@
 # Измерения Voices Hybrid 0.5.0
 
+Историческое сравнение 0.5.0. Для текущей версии см. [проверки 0.6.0](../docs/verification-0.6.md). Команды ниже адаптированы к общей установке.
+
 Windows x64, Ryzen 5 5600, RTX 4060 8 ГБ. Дата проверки 17 декабря 2026 г. Измерялось локальное время в процессе, без открытия графической вкладки, доступа к микрофону и ответа модели Codex.
 
 **Выбор для русской диктовки — Whisper с заданным языком, сохранением контекста и повторным использованием модели.** На записанной людьми речи Parakeet показал лучший результат в этой небольшой выборке. Он доступен как эксперимент с автоматическим определением языка. Два оставшихся движка использовались для сравнения.
@@ -44,19 +46,21 @@ node qa/test.cjs
 node qa/context.mjs
 node qa/hybrid.mjs
 node qa/invariants.mjs
+node qa/personal.mjs
+node qa/profile-flow.mjs
 node qa/codex.cjs
 New-Item -ItemType Directory -Path fixtures
 Push-Location fixtures
 node ../qa/fixtures.cjs "ПУТЬ_К_ESPEAK_NG"
 Pop-Location
-node qa/pipeline.mjs fixtures warm plugins/voices-hybrid 3
+node qa/pipeline.mjs fixtures warm ../plugins/voices/dictation 3
 node qa/panel-fixture.mjs fixtures
 ```
 
-`qa/codex.cjs` использует отдельный пустой CODEX_HOME, проверяет регистрацию инструмента вкладки и полное совпадение полученного HTML. В клоне репозитория `--community` проверяет корневой каталог. Сценарий `qa/panel-fixture.mjs` выполняет скрипт из настоящего MCP-ресурса с локальным обработчиком и подставными Web Audio и хостом. Проверяет ручную остановку, повторное прослушивание и единственную явную отправку в имитации чата. Графический Desktop и живая доставка не тестировались.
+`qa/codex.cjs` использует отдельный пустой CODEX_HOME, проверяет регистрацию инструмента вкладки и наличие элементов управления в полученном HTML. Сценарий `qa/panel-fixture.mjs` выполняет скрипт из настоящего MCP-ресурса с локальным обработчиком и подставными Web Audio и хостом. Проверяет ручную остановку, повторное прослушивание и единственную явную отправку в имитации чата. Графический Desktop и живая доставка не тестировались.
 
 Для сравнения с прежней версией замените `warm` на `cli` и путь на каталог старого обработчика. Для Parakeet выберите `fast` после установки весов. Для прямого исследования используйте `node qa/compare.mjs fixtures DLL_DIR WHISPER_MODEL PARAKEET_MODEL LAB [MANIFEST HUMAN_DIR]`. В LAB нужны собранные `whisper.exe`, `parakeet.exe`, пакет `sherpa-onnx-node@2.0.4` и файлы папки gigaam-v4-rnnt в подпапке `giga`. Для Qwen используйте `python qa/qwen.py fixtures QWEN_DIR [MANIFEST HUMAN_DIR]` с Python 3.12, NumPy и sherpa-onnx 2.0.4. Для фильтра — `node qa/vad.mjs fixtures CLI WHISPER_MODEL VAD_MODEL`.
 
 Необязательный локальный JSON для человеческих записей содержит массив `evidence` с полями `id`, `text`, `lang` (rus или ukr), `pcmWavSha256`. В каталоге ожидается `<id>.wav`. Аудио, имена авторов, индивидуальные расшифровки и личные словари в комплект не входят. [Источники и идентификаторы](NOTICE.md).
 
-Сборка из корня репозитория — `node hybrid/qa/build.mjs Voices-Hybrid-0.5.0.zip (git rev-parse HEAD)`. Для проверки воспроизводимости в распакованной папке Voices выполните `node qa/build.mjs ../second.zip` и сравните SHA-256. Внутренний файл SHA256SUMS позволяет проверить каждый элемент отдельно.
+Сборка из корня клона репозитория в PowerShell — `node hybrid/qa/build.mjs ../Voices-0.6.0.zip (git rev-parse HEAD)`. Для проверки повторите команду с другим именем архива для того же коммита и сопоставьте SHA-256.

@@ -2,7 +2,7 @@
 import {mkdirSync,readFileSync,writeFileSync,renameSync,rmSync,lstatSync} from 'node:fs'
 import {join,dirname} from 'node:path'
 import {randomUUID,createHash} from 'node:crypto'
-import {root} from './runtime.mjs'
+import {root} from '../lib/runtime.mjs'
 export function dictionaryPath(lang,scope=''){
  if(!['ru','uk','en','auto'].includes(lang)||typeof scope!=='string'||scope.length>48)throw Error('Profile')
  const id=createHash('sha256').update(lang+'\n'+scope.trim()).digest('hex')

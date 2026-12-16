@@ -1,7 +1,8 @@
-// Text-only and best effort. No recording, logging, subprocesses or requests.
+// Text-only and best effort. No recording, raw message logs, subprocesses or requests.
 // Return only fixed labels and packaged advice, never interpolate the prompt,
 // a transcript, a definition or an external URL into developer context.
 import { readFileSync } from 'node:fs'
+import { typed } from '../lib/personal.mjs'
 import { interpret } from '../lib/interpret.mjs'
 
 const advice={
@@ -20,6 +21,7 @@ try {
     if (r.signals.ironyPossible) hints.push('Praise may be ironic in context.')
     if (r.matches.some(m=>m.register==='vulgar')) hints.push('Profanity may be an intensifier. It does not by itself establish hostility.')
     if (r.vocal?.includes('hesitation')) hints.push('A written hesitation marker may qualify the request.')
+    try {const personal=typed(prompt);if(personal)hints.push(personal)} catch {}
     if (hints.length) {
       const additionalContext='Voices, tentative wording cues only. Follow explicit user meaning. '+hints.join(' ')
       console.log(JSON.stringify({hookSpecificOutput:{hookEventName:'UserPromptSubmit',additionalContext}}))

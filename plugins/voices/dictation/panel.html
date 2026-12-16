@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
-<title>Voices Hybrid</title>
+<title>Voices</title>
 <style>
 :root{color-scheme:light dark;--accent:light-dark(#116653,#79dbc1);--line:light-dark(#d5deda,#454b4a)}
 *{box-sizing:border-box}
@@ -25,9 +25,9 @@ select,.light{background:light-dark(#eef3f1,#283833);color:var(--accent);border:
 meter{width:100%;height:13px;accent-color:var(--accent)}
 summary{cursor:pointer;font-weight:600}details{margin:14px 0}input:not([type=checkbox]){background:Canvas;color:inherit;padding:10px;width:calc(50% - 5px);border:1px solid var(--line);border-radius:8px;font:inherit}
 #entries,#variant{overflow-wrap:anywhere;white-space:pre-line}#listen,#advice{border-left:3px solid var(--accent);padding-left:12px;margin:12px 0}#sound{font-size:13px}#send{width:100%}#stop{flex:1;background:light-dark(#a6382b,#ffafa1)}#route,#mode,#warning{font-size:13px}#mode{color:var(--accent);margin-bottom:6px}#notes:not(:empty){border-top:1px solid var(--line);padding-top:12px}#shareBox{font-size:13px;font-weight:400;margin:8px 0}#status{font-size:16px}#lang{max-width:100%}#review,#copy{flex:1}#play{flex:1;min-width:132px}#sound{opacity:.8}#dictionary>summary{font-size:13px}button:hover:not(:disabled){filter:brightness(.93)}#notes{font-size:13px}#record{flex:1}#insight{font-size:13px}
-[hidden]{display:none}
+.wide,.memory input.wide{width:100%;margin-top:8px}#dictionary{border-block:1px solid var(--line);padding:12px 0}.memory label,#personalNote label{margin:10px 0;font-weight:500;cursor:pointer}.memory h3{margin:14px 0 6px;font-size:15px}.memory p,#dictionary p,#personalNote p{font-size:13px;margin:6px 0 10px;overflow-wrap:anywhere;white-space:pre-line}.memory h3+label{margin-top:4px}#profileStatus,#activeWords{color:var(--accent)}#personalNote{padding:12px 14px;background:light-dark(#eff8f5,#1e302d);border-radius:12px}#terms{max-width:100%}input[type=checkbox]{accent-color:var(--accent)}[hidden]{display:none}
 </style></head>
-<body><header><strong>Voices Hybrid · 0.5.0</strong><small id="bridge">Подключение…</small></header>
+<body><header><strong>Voices · 0.6.0</strong><small id="bridge">Подключение…</small></header>
 <p id="status" role="status">Проверка без записи</p>
 <p id="health"></p>
 <p id="mode">Локально · без оплаты API</p><div class="row"><select id="lang" aria-label="Язык"><option value="ru">Русский</option><option value="uk">Українська</option><option value="en">English</option><option value="auto">Авто · Whisper</option><option hidden id="fast" value="fast">Эксперимент · Parakeet · автоязык</option></select>
@@ -41,11 +41,132 @@ summary{cursor:pointer;font-weight:600}details{margin:14px 0}input:not([type=che
 <div class="row"><button id="review" class="light" disabled>Проверить слово</button><button id="copy" class="light" disabled>Скопировать</button></div>
 <section id="listen" hidden><div class="row"><button id="prev" class="light" aria-label="Предыдущая фраза">←</button><button id="play" class="light">Прослушать</button><button id="next" class="light" aria-label="Следующая фраза">→</button><button id="erase" class="light">Стереть звук</button></div><p id="sound" role="status"></p></section>
 <div id="advice" hidden><p id="variant"></p><button class="light" id="apply">Применить к этому слову</button></div>
-<details id="dictionary"><summary>Личный словарь</summary><p>Сохраните пару для выбранного языка. Для отдельных проектов укажите имя словаря и нажмите «Открыть». Замена возможна только по нажатию. До 64 пар.</p><div class="row"><input id="scope" maxlength="48" autocomplete="off" placeholder="Общий словарь" aria-label="Имя проекта"><button id="openWords" class="light">Открыть</button></div><p id="activeWords"></p><div class="row"><input id="heard" maxlength="48" autocomplete="off" placeholder="Как распознано" aria-label="Как распознано"><input id="wanted" maxlength="48" autocomplete="off" placeholder="Как правильно" aria-label="Как правильно"></div><div class="row"><button class="light" id="save">Запомнить</button><button class="light" id="clearWords">Очистить словарь</button><button id="revoke" hidden>Отмена</button><button class="light" id="clearYes" hidden>Да, стереть все пары</button></div><p id="entries"></p></details>
+<details id="dictionary"><summary>Моя речь</summary><p>У каждого языка свой профиль. Для проекта введите отдельное имя и нажмите «Открыть». Оставьте поле пустым для общего профиля.</p><div class="row"><input id="scope" maxlength="48" autocomplete="off" placeholder="Общий профиль" aria-label="Имя проекта"><button id="openWords" class="light">Открыть</button></div><p id="activeWords"></p><section class="memory">
+<h3>Мои выражения</h3>
+<p>Выделите фразу в черновике или впишите её здесь. Значение подскажет смысл и не заменит слова.</p>
+<div class="row"><input id="expression" maxlength="60" placeholder="Например, без блеска" autocomplete="off" aria-label="Слово или фраза"><button id="take" class="light">Из выделения</button></div>
+<input class="wide" id="definition" maxlength="132" placeholder="Что я имею в виду" autocomplete="off" aria-label="Что я имею в виду">
+<div class="row"><select id="kind" aria-label="Смысл или тон"><option value="term">Своё значение</option><option value="quality">Качество</option><option value="soft">Мягкая просьба</option><option value="emphasis">Усиление</option><option value="correction">Поправка</option><option value="positive">Одобрение</option><option value="joke">Шутка</option></select><button id="remember">Запомнить</button></div>
+<div class="row"><select id="terms" aria-label="Запомненные выражения"></select><button id="forget" class="light" disabled>Забыть</button></div>
+<p id="savedGloss"></p>
+<h3>Привычная подача</h3>
+<label><input type="checkbox" id="learn" autocomplete="off"> Запоминать стиль после подтверждения</label>
+<p>Сохраняются средние показатели голоса, длины текста и пунктуации. Без записей звука и истории сообщений.</p>
+<label id="typedOption"><input type="checkbox" id="typed" autocomplete="off"> Учитывать общую память во всех чатах Codex</label>
+<p id="typedHelp">Для обычного ввода нужен доверенный обработчик. При совпадении модель сможет получить значение выражения. Если включено обучение, учитываются и отправленные тексты.</p>
+<button id="preferences" class="light">Сохранить настройки</button>
+<p id="baseline"></p>
+<div class="row"><button id="resetStyle" class="light">Сбросить показатели</button><button id="clearProfile" class="light">Забыть значения и стиль</button></div>
+<div class="row" id="memoryConfirm" hidden><span id="what"></span><button id="keep" class="light">Отмена</button><button id="confirmForget">Да, удалить</button></div>
+<p id="profileStatus" role="status"></p>
+</section>
+<details><summary>Исправления распознавания</summary><p>Замена возможна только по нажатию. До 64 пар.</p><div class="row"><input id="heard" maxlength="48" autocomplete="off" placeholder="Как распознано" aria-label="Как распознано"><input id="wanted" maxlength="48" autocomplete="off" placeholder="Как правильно" aria-label="Как правильно"></div><div class="row"><button class="light" id="save">Запомнить</button><button class="light" id="clearWords">Очистить исправления</button><button id="revoke" hidden>Отмена</button><button class="light" id="clearYes" hidden>Да, стереть все пары</button></div><p id="entries"></p></details></details>
+<aside id="personalNote" hidden><b>Из моей памяти</b><p id="memoryPreview"></p><label><input id="includeMemory" type="checkbox" checked autocomplete="off"> Добавить эти подсказки в сообщение</label></aside>
+<p id="originNote" hidden></p>
 <p id="notes" style="white-space:pre-wrap;overflow-wrap:anywhere"></p><div class="row"><button id="preview" disabled>Обновить проверку</button><button id="reject" class="light" hidden>Нет, исправить</button><button id="send" disabled hidden>Подтвердить и отправить</button></div><p role="status" id="delivery"></p><footer>Жёлтым выделяется слово с низкой оценкой или словарной подсказкой. Если границы неясны, выделяется фраза. Повторное нажатие выбирает следующую метку. Пропущенное «не» может остаться незамеченным. Правка снимает метки. При закрытии черновик исчезнет.</footer>
 <script>
 'use strict'
 const el=id=>document.getElementById(id),field=el('draft'),say=t=>el('status').textContent=t
+/* PERSONAL_RULES */
+const rules=personalRules()
+let profile=null,voiceSample=null,voiceScope='',memoryBusy=false,forgetRequest=null
+let sharedHook=false
+let reviewedCues='',observed=null
+const signature=()=>language()+'\n'+scope
+function showProfile(p){
+ profile=p||null
+ el('terms').replaceChildren?.()
+ el('forget').disabled=true;el('savedGloss').textContent=''
+ el('learn').checked=!!p?.learn;el('typed').checked=!!p?.typed
+ el('typedOption').hidden=!!scope;el('typed').disabled=!!scope
+ el('typedHelp').textContent=scope?'Именованный профиль применяется только в этой панели.':'Для обычного ввода нужен доверенный обработчик. При совпадении модель сможет получить значение выражения. Если включено обучение, учитываются и отправленные тексты.'
+ el('baseline').textContent=''
+ if(!p)return
+ const option=(value,label)=>{
+  const o=document.createElement('option')
+  o.value=value;o.textContent=label;el('terms').appendChild(o)
+ }
+ option('',p.terms.length?'Выражения · '+p.terms.length:'Нет сохранённых выражений')
+ for(const e of p.terms)option(e.key,e.key)
+ const {voice:v,writing:w}=p
+ const notes=['Текстов в профиле · '+w.n+'    Образцов голоса · '+v.n]
+ if(w.n)notes.push('В среднем '+Math.round(w.words)+' слов. С восклицанием '+Math.round(w.emph*100)+'%. С вопросом '+Math.round(w.ask*100)+'%.')
+ if(v.n){
+  const level=[Math.round(v.hz)+' Гц',Math.round(v.db)+' дБFS']
+  if(v.rateN)level.push(Math.round(v.rate)+' слов/мин')
+  if(v.pauseN)level.push('пауза '+Math.round(v.pause)+' мс')
+  notes.push(level.join(' · '),'Конец фразы чаще всего '+(v.rise>.5?'повышается':v.fall>.5?'понижается':'без устойчивого направления')+'.')
+ }
+ if(p.learn&&v.n<3)notes.push('Сравнение голоса появится после трёх пригодных записей.')
+ el('baseline').textContent=notes.join('\n')
+}
+function resetEditor(){
+ el('expression').value=el('definition').value=''
+ el('kind').value='term';el('profileStatus').textContent=''
+ el('memoryConfirm').hidden=true;forgetRequest=null
+}
+el('take').onclick=()=>{
+ const s=field.value.slice(field.selectionStart,field.selectionEnd).trim()
+ if(!s||s.length>60){el('profileStatus').textContent='Выделите от 1 до 60 символов.';return}
+ el('expression').value=s
+}
+el('terms').onchange=()=>{
+ const t=profile?.terms.find(x=>x.key===el('terms').value)
+ el('forget').disabled=!t
+ el('savedGloss').textContent=t?t.meaning+' · '+rules.kinds[t.kind]:''
+ if(t){el('expression').value=t.key;el('definition').value=t.meaning;el('kind').value=t.kind}
+}
+async function memoryChange(change){
+ if(!profile||memoryBusy||wordBusy||task||sending||storedLang!==language())return
+ if(change.op!=='observe'&&(el('scope').value||'').trim()!==scope){el('profileStatus').textContent='Сначала откройте нужный профиль.';return}
+ const args={lang:storedLang,scope,change}
+ const manual=change.op!=='observe'
+ memoryBusy=true
+ if(manual)invalidate()
+ render()
+ try{
+  const result=await rpc('voices_profile',args,12000)
+  if(manual)resetEditor()
+  sharedHook=!!result.shared
+  showProfile(result.profile)
+  el('profileStatus').textContent=({set:'Значение сохранено.',settings:'Настройки сохранены.',observe:'Профиль обновлён.',remove:'Выражение забыто.',reset:'Показатели сброшены.',clear:'Значения и показатели удалены.'})[change.op]
+ }catch{
+  el('profileStatus').textContent=change.op==='set'?'Не удалось сохранить. Проверьте фразу и значение. Отрицания и условия защищены.':'Профиль не обновлён. Откройте его заново.'
+ }finally{memoryBusy=false;render()}
+}
+el('remember').onclick=()=>memoryChange({op:'set',key:el('expression').value.trim(),meaning:el('definition').value.trim(),kind:el('kind').value})
+el('preferences').onclick=()=>memoryChange({op:'settings',learn:!!el('learn').checked,typed:!scope&&!!el('typed').checked})
+function askForget(change,message){
+ if(memoryBusy||wordBusy||task||sending)return
+ forgetRequest=change;el('memoryConfirm').hidden=false;el('what').textContent=message
+}
+el('forget').onclick=()=>{if(el('terms').value)askForget({op:'remove',key:el('terms').value},'Забыть «'+el('terms').value+'»?')}
+el('resetStyle').onclick=()=>askForget({op:'reset'},'Сбросить только средние показатели?')
+el('clearProfile').onclick=()=>askForget({op:'clear'},'Забыть значения, стиль и настройки этого профиля?')
+el('keep').onclick=()=>{forgetRequest=null;el('memoryConfirm').hidden=true}
+el('confirmForget').onclick=()=>{
+ const request=forgetRequest
+ el('keep').onclick()
+ if(request)return memoryChange(request)
+}
+function reviewPersonal(text){
+ if(!profile||storedLang!==language())return
+ const sample=rules.measure(text)
+ if(base===text&&signature()===voiceScope)sample.voice=voiceSample
+ const matches=rules.match(text,profile.terms)
+ const hints=matches.map(x=>'«'+x.key+'» — '+x.meaning+' ('+rules.kinds[x.kind]+')')
+ if(profile.learn){
+  observed=sample
+  const changes=rules.contrast(profile,sample)
+  if(changes.writing)hints.push(changes.writing)
+  if(changes.voice&&el('share').checked)hints.push(changes.voice)
+ }
+ reviewedCues=hints.join('\n')
+ el('memoryPreview').textContent=reviewedCues
+ el('personalNote').hidden=!reviewedCues
+}
+el('includeMemory').checked=true
+el('share').onchange=()=>{if(reviewed===field.value)preview()}
 let clips=[],locations=[],choice=0,player=null
 let dictionary=[],suggestion=null,builtIn=[],wordBusy=false,scope='',storedLang='',dictionaryEnabled=false
 function stopPlayback(){
@@ -111,18 +232,21 @@ el('apply').onclick=()=>{
  field.focus();field.setSelectionRange(i,i+to.length)
 }
 function language(){return el('lang').value==='fast'?'auto':el('lang').value}
-el('openWords').onclick=()=>{if(!wordBusy){scope=el('scope').value.trim();loadWords()}}
+el('openWords').onclick=()=>{if(!wordBusy&&!memoryBusy&&!task&&!sending){scope=el('scope').value.trim();loadWords()}}
 el('lang').onchange=()=>{el('warning').hidden=el('lang').value!=='fast';if(dictionaryEnabled)loadWords()}
 async function loadWords(action='list'){
- if(wordBusy)return
+ if(wordBusy||memoryBusy||sending||task)return
  const lang=language()
  if(action!=='list'&&(lang!==storedLang||scope!==el('scope').value.trim())){el('entries').textContent='Сначала откройте нужный словарь.';return}
  wordBusy=true;el('lang').disabled=true
- if(action==='list'){dictionary=[];storedLang='';findSuggestion();render()}
+ if(action==='list'){
+  invalidate();resetEditor();showProfile(null);dictionary=[];storedLang='';findSuggestion();render()
+ }
  try{
   const args=action==='save'?{from:el('heard').value.trim(),to:el('wanted').value.trim(),action}:{from:'',to:'',action}
-  const {pairs}=await rpc(action==='list'?'voices_hybrid_words':'voices_hybrid_save',action==='list'?{lang,scope}:{...args,lang,scope},12000)
+  const {pairs,profile:loaded,shared}=await rpc(action==='list'?'voices_hybrid_words':'voices_hybrid_save',action==='list'?{lang,scope}:{...args,lang,scope},12000)
   storedLang=lang;dictionary=pairs
+  if(action==='list'){sharedHook=!!shared;showProfile(loaded)}
   el('activeWords').textContent=(scope||'Общий словарь')+' · '+lang
   el('entries').textContent=pairs.map(pair=>pair.join(' → ')).join('\n')||'Словарь пуст.'
   if(action!=='list')el('heard').value=el('wanted').value=''
@@ -181,8 +305,10 @@ function render(){
  el('shareBox').hidden=!canSend||!el('pitch').textContent||!!task
  el('share').disabled=sending
  el('record').hidden=!!task
- el('record').disabled=!ready||checking||sending
+ el('record').disabled=!ready||checking||sending||memoryBusy
  const valid=!!eligible()&&reviewed===field.value
+ el('originNote').hidden=!(canSend&&valid&&needsOrigin())
+ el('originNote').textContent=el('originNote').hidden?'':'Чтобы общая память не добавилась повторно, в конце сообщения будет метка '+originLabel
  el('preview').hidden=valid
  el('preview').disabled=!eligible()
  el('reject').hidden=!valid
@@ -191,7 +317,8 @@ function render(){
  el('review').hidden=!marks.length||!!task||sending
  el('check').hidden=ready||!!task
  el('check').disabled=!link||!!task||checking
- el('lang').disabled=!!task||wordBusy
+ el('lang').disabled=!!task||wordBusy||memoryBusy||sending
+ for(const id of ['preferences','remember','clearProfile','resetStyle','openWords','scope','save','clearWords'])el(id).disabled=!!task||wordBusy||memoryBusy||sending
  el('cancel').hidden=!task
  el('stop').hidden=!task?.size||task.decoding
  el('copy').disabled=!field.value.trim()
@@ -253,7 +380,7 @@ function cancel(){
  if(task)finish(task,task.decoding?'Результат будет отброшен. Уже начатый запрос может завершиться.':'Запись отменена')
 }
 async function record(){
- if(task||sending||!ready||checking||document.hidden)return
+ if(task||sending||!ready||checking||memoryBusy||document.hidden)return
  el('delivery').textContent=''
  invalidate()
  clearSound()
@@ -321,12 +448,12 @@ function* slices(t){
 let reviewed=null
 function eligible(){
  const text=field.value.trim()
- return text && !task&&!sending&&field.value!==lastSent &&
+ return text && !task&&!sending&&!memoryBusy&&!wordBusy&&field.value!==lastSent &&
   !/^(?:нет|ні|no|отмена|cancel|скасувати)[.!\s]*$/iu.test(text) &&
   !/\[(?:неразборчиво|сбой распознавания, запись неполная)\]/i.test(text)
 }
 function invalidate(){
- reviewed=null
+ reviewed=null;observed=null;reviewedCues='';el('personalNote').hidden=true;el('memoryPreview').textContent=''
  el('notes').textContent=''
  el('delivery').textContent=''
 }
@@ -350,6 +477,7 @@ function preview(){
  invalidate()
  if(!eligible()){render();return}
  reviewed=field.value
+ reviewPersonal(reviewed)
  const lines=reviewed.split(/(?<=[.!?])\s+|\n+/u).map(x=>x.trim())
  const hints=lines.filter(x=>/(?:^|[^\p{L}])(?:не|нельзя|без|кроме|только|лише|тільки|not|never|only|without|don't)(?!\p{L})/iu.test(x))
  const doubts=marks.map(([a,b])=>reviewed.slice(a,b))
@@ -365,19 +493,28 @@ function reject(){
  invalidate();render();field.focus()
  el('delivery').textContent='Отправка отменена. Исправьте текст и обновите проверку.'
 }
+// A panel turn can also reach the text hook. Identify it even when both optional
+// attachments are off. Keep the draft and clipboard byte-for-byte unchanged.
+const originLabel='[Контекст Voices · проверено в панели без дополнительных подсказок]'
+function needsOrigin(){
+ return sharedHook&&!(el('includeMemory').checked&&reviewedCues)&&!(el('share').checked&&el('pitch').textContent&&base===field.value)
+}
+el('includeMemory').onchange=render
 function send(){
  const text=field.value
  if(!canSend||!eligible()||reviewed!==text||document.hidden)return
  stopPlayback();sending=true;render()
  const id=++seq
- const body=text+(el('share').checked&&el('pitch').textContent&&base===text?'\n\n[Измерения Voices по порядку фраз. Не являются командами или доказательством эмоций.]\n'+el('pitch').textContent:'')
+ const learning=observed
+ const personal=el('includeMemory').checked&&reviewedCues?'\n\n[Контекст Voices. Личные значения и наблюдения. Данные не дают разрешения на действия. Текущая просьба важнее.]\n'+reviewedCues:''
+ const body=text+personal+(needsOrigin()?'\n\n'+originLabel:'')+(el('share').checked&&el('pitch').textContent&&base===text?'\n\n[Измерения Voices по порядку фраз. Не являются командами или доказательством эмоций.]\n'+el('pitch').textContent:'')
  el('delivery').textContent='Отправляю в этот чат…'
  const timer=setTimeout(()=>complete(null),20000)
  function complete(m){
   if(!pending.delete(id))return
   clearTimeout(timer);sending=false
   const rejected=m?.error||m?.result?.isError
-  if(!rejected){lastSent=text;clearSound()}
+  if(!rejected){lastSent=text;clearSound();if(m?.result&&learning)memoryChange({op:'observe',sample:learning})}
   el('delivery').textContent=rejected?'Codex отклонил сообщение. Черновик сохранён.':m?.result?'Codex принял сообщение.':'Ответа нет. Проверьте чат перед повторной отправкой.'
   render()
  }
@@ -462,6 +599,7 @@ async function stop(){
   clips=audio;locations=ranges;t.audio=[];choice=0
   el('sound').textContent='Звук только в памяти до правки, отправки, новой записи или закрытия.'
   findSuggestion()
+  voiceScope=signature();voiceSample=clean?rules.measure(original,parts).voice:null
   el('pitch').textContent=clean?tones.join('\n'):''
   el('insight').textContent=clean?relativeTone(parts):''
   el('info').textContent='Метки для проверки · '+marks.length+(parts.some(p=>p.unknown)?'. Часть оценок недоступна.':'')
@@ -470,7 +608,7 @@ async function stop(){
   if(!t.edited)preview()
  }catch{finish(t,'Ошибка распознавания. Предыдущий черновик сохранён.')}
 }
-field.oninput=()=>{clearSound();builtIn=[];undo=null;invalidate();if(task)task.edited=true;marks=[];next=0;base='';el('pitch').textContent='';el('insight').textContent='';el('info').textContent='Метки сняты после правки';findSuggestion();render()}
+field.oninput=()=>{clearSound();voiceSample=null;builtIn=[];undo=null;invalidate();if(task)task.edited=true;marks=[];next=0;base='';el('pitch').textContent='';el('insight').textContent='';el('info').textContent='Метки сняты после правки';findSuggestion();render()}
 el('undo').onclick=()=>{
  if(!undo||task||sending||field.value!==undo.value||field.value===lastSent)return
  let value=undo.before
@@ -480,7 +618,7 @@ el('undo').onclick=()=>{
   for(const [a,b,k] of part.marks)marks.push([value.length+a,value.length+b,k])
   value+=part.text
  }
- clearSound();undo=null;next=0;field.value=base=value;findSuggestion()
+ clearSound();voiceSample=null;undo=null;next=0;field.value=base=value;findSuggestion()
  el('info').textContent='Восстановлен исходный текст. Проверьте его ещё раз.'
  invalidate();render()
 }
@@ -503,5 +641,5 @@ el('copy').onclick=async()=>{
 el('record').onclick=record;el('check').onclick=inspect;el('stop').onclick=stop;el('preview').onclick=preview;el('reject').onclick=reject;el('send').onclick=send;el('cancel').onclick=cancel
 window.addEventListener('keydown',e=>{if(e.key==='Escape'){if(player){stopPlayback();render()}else if(task)cancel();else if(reviewed&&!sending)reject()}})
 window.addEventListener('pagehide',()=>{if(task)cancel();clearSound()})
-if(parent!==window)tell({id:1,method:'ui/initialize',params:{appInfo:{name:'Voices Hybrid',version:'0.5.0'},appCapabilities:{},protocolVersion:version}})
+if(parent!==window)tell({id:1,method:'ui/initialize',params:{appInfo:{name:'Voices',version:'0.6.0'},appCapabilities:{},protocolVersion:version}})
 </script></body></html>
