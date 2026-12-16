@@ -1,5 +1,11 @@
 # Changes
 
+## Voices Hybrid 0.5.0
+
+- Added a separate, local-only dictation panel to the marketplace. The existing voices plugin remains at 0.2.1.
+- Reuse the local model between phrases, play back a phrase, review word suggestions, and confirm before sending. Optional experimental Parakeet mode uses automatic language detection.
+- Added [measured results and limits](hybrid/BENCHMARK.md) for four local configurations. Desktop microphone and real message delivery require manual validation.
+
 ## 0.2.1
 
 - Declared the prompt hook explicitly in the OpenAI manifest. Verified discovery through the Codex app server. Review and trust remain in the user's control.

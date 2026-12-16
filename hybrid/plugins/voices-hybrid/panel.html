@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Voices Hybrid</title>
+<style>
+:root{color-scheme:light dark;--accent:light-dark(#116653,#79dbc1);--line:light-dark(#d5deda,#454b4a)}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(12px,4vw,24px);max-width:620px;font:14px/1.5 "Segoe UI",sans-serif;color:CanvasText;background:Canvas}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px}
+strong{font-size:20px;letter-spacing:-.7px}small{color:var(--accent);font-weight:600}
+label{display:block;font-weight:600;margin:22px 0 6px}
+textarea{display:block;width:100%;border:1px solid var(--line);border-radius:12px;padding:14px;background:Canvas;color:inherit;font:16px/1.65 "Segoe UI",sans-serif;resize:vertical;min-height:110px}
+textarea::selection{background:#ffde82;color:#352502}
+button{border:0;background:var(--accent);color:Canvas;font:600 14px/1.5 "Segoe UI",sans-serif;padding:10px 16px;border-radius:10px;cursor:pointer}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+p{margin:10px 0 15px}footer{margin-top:20px;opacity:.75;font-size:13px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+select,.light{background:light-dark(#eef3f1,#283833);color:var(--accent);border:0;border-radius:10px;padding:10px;font:inherit}
+#cancel{background:none;color:CanvasText;border:1px solid var(--line)}
+#status{font-weight:600;margin:12px 0 6px}
+#health,#info,#pitch{font-size:13px;margin:6px 0;white-space:pre-line}
+meter{width:100%;height:13px;accent-color:var(--accent)}
+summary{cursor:pointer;font-weight:600}details{margin:14px 0}input:not([type=checkbox]){background:Canvas;color:inherit;padding:10px;width:calc(50% - 5px);border:1px solid var(--line);border-radius:8px;font:inherit}
+#entries,#variant{overflow-wrap:anywhere;white-space:pre-line}#listen,#advice{border-left:3px solid var(--accent);padding-left:12px;margin:12px 0}#sound{font-size:13px}#send{width:100%}#stop{flex:1;background:light-dark(#a6382b,#ffafa1)}#route,#mode,#warning{font-size:13px}#mode{color:var(--accent);margin-bottom:6px}#notes:not(:empty){border-top:1px solid var(--line);padding-top:12px}#shareBox{font-size:13px;font-weight:400;margin:8px 0}#status{font-size:16px}#lang{max-width:100%}#review,#copy{flex:1}#play{flex:1;min-width:132px}#sound{opacity:.8}#dictionary>summary{font-size:13px}button:hover:not(:disabled){filter:brightness(.93)}#notes{font-size:13px}#record{flex:1}#insight{font-size:13px}
+[hidden]{display:none}
+</style></head>
+<body><header><strong>Voices Hybrid · 0.5.0</strong><small id="bridge">Подключение…</small></header>
+<p id="status" role="status">Проверка без записи</p>
+<p id="health"></p>
+<p id="mode">Локально · без оплаты API</p><div class="row"><select id="lang" aria-label="Язык"><option value="ru">Русский</option><option value="uk">Українська</option><option value="en">English</option><option value="auto">Авто · Whisper</option><option hidden id="fast" value="fast">Эксперимент · Parakeet · автоязык</option></select>
+<button id="record" disabled>Записать</button><button id="stop" hidden>Стоп</button><button id="cancel" hidden>Отмена</button>
+<button id="check" class="light" disabled>Проверить подключение</button></div>
+<p id="warning" hidden>Этот режим может менять язык и пропускать «не». Для русской диктовки рекомендуем «Русский».</p><meter min="0" max="1" value="0" id="level" aria-label="Уровень звука"></meter>
+<footer>Говорите с паузами. «Стоп» завершает запись, Esc отменяет её.</footer><p id="route"></p>
+<details><summary>Исходная расшифровка последней записи</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere" id="original">Записи ещё нет</pre></details><label for="draft">Текст для отправки</label>
+<textarea id="draft" rows="4" spellcheck="false" autocomplete="off" autocorrect="off" translate="no" placeholder="Результат появится здесь"></textarea>
+<div id="fix" hidden><p id="changes"></p><button class="light" id="undo">Вернуть исходные слова</button></div><details id="voiceStats" hidden><summary>Как звучали фразы</summary><div id="pitch" style="white-space:pre-line"></div><p id="insight" style="white-space:pre-wrap;overflow-wrap:anywhere"></p></details><label id="shareBox" hidden><input type="checkbox" id="share" autocomplete="off" checked> Добавить измерения голоса к тексту</label><p id="info" aria-live="polite"></p>
+<div class="row"><button id="review" class="light" disabled>Проверить слово</button><button id="copy" class="light" disabled>Скопировать</button></div>
+<section id="listen" hidden><div class="row"><button id="prev" class="light" aria-label="Предыдущая фраза">←</button><button id="play" class="light">Прослушать</button><button id="next" class="light" aria-label="Следующая фраза">→</button><button id="erase" class="light">Стереть звук</button></div><p id="sound" role="status"></p></section>
+<div id="advice" hidden><p id="variant"></p><button class="light" id="apply">Применить к этому слову</button></div>
+<details id="dictionary"><summary>Личный словарь</summary><p>Сохраните пару для выбранного языка. Для отдельных проектов укажите имя словаря и нажмите «Открыть». Замена возможна только по нажатию. До 64 пар.</p><div class="row"><input id="scope" maxlength="48" autocomplete="off" placeholder="Общий словарь" aria-label="Имя проекта"><button id="openWords" class="light">Открыть</button></div><p id="activeWords"></p><div class="row"><input id="heard" maxlength="48" autocomplete="off" placeholder="Как распознано" aria-label="Как распознано"><input id="wanted" maxlength="48" autocomplete="off" placeholder="Как правильно" aria-label="Как правильно"></div><div class="row"><button class="light" id="save">Запомнить</button><button class="light" id="clearWords">Очистить словарь</button><button id="revoke" hidden>Отмена</button><button class="light" id="clearYes" hidden>Да, стереть все пары</button></div><p id="entries"></p></details>
+<p id="notes" style="white-space:pre-wrap;overflow-wrap:anywhere"></p><div class="row"><button id="preview" disabled>Обновить проверку</button><button id="reject" class="light" hidden>Нет, исправить</button><button id="send" disabled hidden>Подтвердить и отправить</button></div><p role="status" id="delivery"></p><footer>Жёлтым выделяется слово с низкой оценкой или словарной подсказкой. Если границы неясны, выделяется фраза. Повторное нажатие выбирает следующую метку. Пропущенное «не» может остаться незамеченным. Правка снимает метки. При закрытии черновик исчезнет.</footer>
+<script>
+'use strict'
+const el=id=>document.getElementById(id),field=el('draft'),say=t=>el('status').textContent=t
+let clips=[],locations=[],choice=0,player=null
+let dictionary=[],suggestion=null,builtIn=[],wordBusy=false,scope='',storedLang='',dictionaryEnabled=false
+function stopPlayback(){
+ const p=player;player=null
+ if(!p)return
+ if(p.src){p.src.onended=null;try{p.src.stop()}catch{};p.src.disconnect()}
+ p.buffer?.getChannelData(0).fill(0)
+ p.ctx.close().catch(()=>{})
+}
+function clearSound(){
+ stopPlayback()
+ for(const data of clips)data.fill(0)
+ clips=[];locations=[];choice=0
+}
+function selectClip(i){
+ stopPlayback()
+ choice=Math.max(0,Math.min(clips.length-1,i))
+ const loc=locations.find(x=>x[2]===choice)
+ if(loc&&field.value===base){field.focus();field.setSelectionRange(loc[0],loc[1])}
+ render()
+}
+el('prev').onclick=()=>selectClip(choice-1)
+el('next').onclick=()=>selectClip(choice+1)
+el('erase').onclick=()=>{clearSound();render()}
+el('play').onclick=async()=>{
+ if(player){stopPlayback();render();return}
+ if(task||sending||document.hidden||!clips[choice]||field.value!==base)return
+ let p
+ try{
+  const ctx=new AudioContext(),samples=clips[choice]
+  p=player={ctx};render()
+  await ctx.resume()
+  if(player!==p)return
+  p.buffer=ctx.createBuffer(1,samples.length,16000)
+  const data=p.buffer.getChannelData(0)
+  for(let i=0;i<samples.length;i++)data[i]=samples[i]/32768
+  p.src=ctx.createBufferSource();p.src.buffer=p.buffer;p.src.connect(ctx.destination)
+  p.src.onended=()=>{if(player===p){stopPlayback();render()}}
+  p.src.start()
+ }catch{
+  if(!p||player===p){stopPlayback();render();el('sound').textContent='Звук недоступен. Проверьте устройство вывода.'}
+ }
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&player){stopPlayback();render()}})
+function findSuggestion(){
+ suggestion=null
+ const text=field.value
+ for(const m of text.matchAll(/[\p{L}\p{M}\p{N}'’_+\u200c\u200d-]+/gu)){
+  const pair=[...dictionary,...builtIn].find(([a])=>a===m[0])
+  if(!pair)continue
+  suggestion={text,i:m.index,from:pair[0],to:pair[1]}
+  el('variant').textContent='Вариант для слова «'+pair[0]+'» → «'+pair[1]+'»\n…'+text.slice(Math.max(0,m.index-24),m.index+pair[0].length+24)+'…'
+  break
+ }
+}
+el('apply').onclick=()=>{
+ if(!suggestion||sending||task||field.value!==suggestion.text||field.value===lastSent)return
+ const {text,i,from,to}=suggestion
+ const rest=builtIn
+ field.value=text.slice(0,i)+to+text.slice(i+from.length)
+ field.oninput()
+ builtIn=rest;findSuggestion();render()
+ field.focus();field.setSelectionRange(i,i+to.length)
+}
+function language(){return el('lang').value==='fast'?'auto':el('lang').value}
+el('openWords').onclick=()=>{if(!wordBusy){scope=el('scope').value.trim();loadWords()}}
+el('lang').onchange=()=>{el('warning').hidden=el('lang').value!=='fast';if(dictionaryEnabled)loadWords()}
+async function loadWords(action='list'){
+ if(wordBusy)return
+ const lang=language()
+ if(action!=='list'&&(lang!==storedLang||scope!==el('scope').value.trim())){el('entries').textContent='Сначала откройте нужный словарь.';return}
+ wordBusy=true;el('lang').disabled=true
+ if(action==='list'){dictionary=[];storedLang='';findSuggestion();render()}
+ try{
+  const args=action==='save'?{from:el('heard').value.trim(),to:el('wanted').value.trim(),action}:{from:'',to:'',action}
+  const {pairs}=await rpc(action==='list'?'voices_hybrid_words':'voices_hybrid_save',action==='list'?{lang,scope}:{...args,lang,scope},12000)
+  storedLang=lang;dictionary=pairs
+  el('activeWords').textContent=(scope||'Общий словарь')+' · '+lang
+  el('entries').textContent=pairs.map(pair=>pair.join(' → ')).join('\n')||'Словарь пуст.'
+  if(action!=='list')el('heard').value=el('wanted').value=''
+  findSuggestion();render()
+ }catch{el('entries').textContent='Не удалось обновить словарь. Нужны два разных слова без пробелов. Отрицания и условия защищены.'}
+ finally{wordBusy=false;render()}
+}
+el('save').onclick=()=>loadWords('save')
+el('clearWords').onclick=()=>{
+ el('clearWords').hidden=true;el('revoke').hidden=false;el('clearYes').hidden=false
+}
+el('revoke').onclick=()=>{
+ el('clearWords').hidden=false;el('revoke').hidden=true;el('clearYes').hidden=true
+}
+el('clearYes').onclick=()=>{
+ if(el('clearYes').hidden)return
+ el('revoke').onclick();loadWords('clear')
+}
+function relativeTone(parts){
+ const observations=[]
+ for(let i=1;i<parts.length;i++){
+  const p=parts[i],prev=parts[i-1]
+  if(![p.db,p.hz,prev.db,prev.hz].every(Number.isFinite)||p.hz<=0||prev.hz<=0)continue
+  const difference=p.db-prev.db,shift=12*Math.log2(p.hz/prev.hz)
+  if(Math.abs(difference)>=5&&Math.abs(shift)>=2&&Math.abs(shift)<=10)
+   observations.push('Фраза '+(i+1)+' звучит '+(difference>0?'громче':'тише')+' и '+(shift>0?'выше':'ниже')+' предыдущей. Возможен акцент.')
+ }
+ return observations.join('\n')+(observations.length?'\n':'')+'Эмоцию и намерение по этим измерениям достоверно определить нельзя.'
+}
+let warm=false,fast=false
+el('share').checked=true
+let undo=null
+let canSend=false,sending=false,lastSent=null
+let link=false,ready=false,task=null,seq=1,marks=[],next=0,base='',checking=false
+const pending=new Map(),version='2026-01-26'
+const tell=data=>parent.postMessage({jsonrpc:'2.0',...data},'*')
+function rpc(name,args,ms){
+ return new Promise((resolve,reject)=>{
+  const id=++seq,timer=setTimeout(()=>{pending.delete(id);reject(Error('timeout'))},ms)
+  pending.set(id,m=>{clearTimeout(timer);pending.delete(id)
+   const result=m.result?._meta?.voices
+   if(m.error||!result)reject(Error('tool'));else resolve(result)
+  })
+  tell({id,method:'tools/call',params:{name,arguments:args}})
+ })
+}
+function render(){
+ el('fix').hidden=!undo||!!task||field.value!==undo.value||field.value===lastSent
+ el('undo').disabled=sending
+ el('listen').hidden=!clips.length||!!task||sending
+ el('play').disabled=choice<0
+ el('play').textContent=choice<0?'Звук недоступен':player?'Остановить звук':'Слушать фразу '+(choice+1)+' из '+clips.length
+ el('prev').disabled=choice<=0;el('next').disabled=choice>=clips.length-1
+ el('advice').hidden=!suggestion||!!task||sending||field.value===lastSent
+ el('voiceStats').hidden=!el('pitch').textContent||!!task
+ el('shareBox').hidden=!canSend||!el('pitch').textContent||!!task
+ el('share').disabled=sending
+ el('record').hidden=!!task
+ el('record').disabled=!ready||checking||sending
+ const valid=!!eligible()&&reviewed===field.value
+ el('preview').hidden=valid
+ el('preview').disabled=!eligible()
+ el('reject').hidden=!valid
+ el('send').hidden=el('send').disabled=!canSend||!valid
+ field.readOnly=sending
+ el('review').hidden=!marks.length||!!task||sending
+ el('check').hidden=ready||!!task
+ el('check').disabled=!link||!!task||checking
+ el('lang').disabled=!!task||wordBusy
+ el('cancel').hidden=!task
+ el('stop').hidden=!task?.size||task.decoding
+ el('copy').disabled=!field.value.trim()
+ el('review').disabled=!marks.length
+}
+async function inspect(){
+ if(task||checking||!link)return
+ checking=true;ready=false;render()
+ const policy=document.permissionsPolicy||document.featurePolicy
+ const blocked=policy?.allowsFeature?.('microphone')===false
+ const api=!!navigator.mediaDevices?.getUserMedia&&!!window.AudioContext
+ const label=blocked?'Микрофон запрещён политикой панели':!api?'Нет доступа к API микрофона':'Микрофон проверится при старте'
+ el('health').textContent=label
+ say('Проверяю Whisper…')
+ try{
+  const state=await rpc('voices_hybrid_ready',{},16000)
+  const {status,engine}=state
+  warm=!!state.warm;fast=!!state.fast;el('fast').hidden=!fast
+  if(!fast&&el('lang').value==='fast')el('lang').value='ru'
+  dictionaryEnabled=!!state.dictionary
+  el('dictionary').hidden=!dictionaryEnabled
+  if(dictionaryEnabled)loadWords()
+  ready=!blocked&&api&&status==='ready'
+  el('health').textContent=label+' · '+({model:'Нет модели',engine:'Whisper недоступен',ready:(engine||'Whisper')+' готов'}[status]||'Нет данных')
+  say(ready?'Можно начать запись':'Запись недоступна')
+ }catch{say('Codex не подтвердил связь с локальным обработчиком')}
+ finally{checking=false;render()}
+}
+window.addEventListener('message',e=>{
+ const m=e.data
+ if(e.source!==parent||m?.jsonrpc!=='2.0'||m.method)return
+ if(m.id!==1)return pending.get(m.id)?.(m)
+ if(link)return
+ if(m.result?.protocolVersion!==version||!m.result.hostInfo?.name||!m.result.hostCapabilities||!m.result.hostContext){
+ el('bridge').textContent='Нет связи';return}
+ link=true
+ const cap=m.result.hostCapabilities.message
+ canSend=!!cap&&(cap.text===true||!!cap.text&&typeof cap.text==='object')
+ el('route').textContent=canSend?'После «Стоп» проверьте текст. Только подтверждение отправит его в этот чат и позволит Codex начать работу.':'Отправка в этот чат не подтверждена. Скопируйте проверенный текст вручную.'
+ tell({method:'ui/notifications/initialized',params:{}})
+ el('bridge').textContent='Панель подключена'
+ inspect()
+})
+function release(t){
+ clearTimeout(t.startup)
+ if(t.processor){t.processor.onaudioprocess=null;t.processor.disconnect()}
+ if(t.source)t.source.disconnect()
+ t.stream?.getTracks().forEach(x=>x.stop())
+ if(t.ctx&&t.ctx.state!=='closed')t.ctx.close().catch(()=>{})
+ t.ctx=t.processor=t.source=t.stream=null
+ el('level').value=0
+}
+function finish(t,msg){
+ if(t!==task)return
+ t.inFlight?.fill(0);for(const data of t.audio||[])data.fill(0)
+ task=null;el('mode').textContent='Локально · без оплаты API';release(t);for(const b of t.blocks)b.fill(0);say(msg);render()
+}
+function cancel(){
+ if(task)finish(task,task.decoding?'Результат будет отброшен. Уже начатый запрос может завершиться.':'Запись отменена')
+}
+async function record(){
+ if(task||sending||!ready||checking||document.hidden)return
+ el('delivery').textContent=''
+ invalidate()
+ clearSound()
+ const quick=el('lang').value==='fast'&&fast
+ const t=task={quick,blocks:[],size:0,lang:quick?'auto':el('lang').value}
+ render();say('Подключаю микрофон…')
+ t.startup=setTimeout(()=>finish(t,'Нет ответа микрофона'),20000)
+ try{
+  t.ctx=new AudioContext({sampleRate:16000})
+  const resume=t.ctx.resume().catch(()=>{})
+  const stream=await navigator.mediaDevices.getUserMedia({audio:true,video:false})
+  if(t!==task){stream.getTracks().forEach(x=>x.stop());return}
+  t.stream=stream
+  for(const track of stream.getTracks())track.addEventListener?.('ended',()=>{if(task===t&&!t.decoding){if(!t.size)return finish(t,'Микрофон отключён');t.edited=true;release(t);say('Микрофон отключён. Остановите запись для обработки полученного звука.');render()}})
+  await resume
+  if(t!==task)return
+  if(t.ctx.sampleRate!==16000)throw Error()
+  t.source=t.ctx.createMediaStreamSource(stream)
+  t.processor=t.ctx.createScriptProcessor(2048,1,1)
+  t.processor.onaudioprocess=e=>{
+   if(t!==task||t.decoding)return
+   if(!t.size){
+    clearTimeout(t.startup)
+    if(warm||quick)rpc('voices_hybrid_prepare',{fast:quick},95000).catch(()=>{})
+   }
+   const input=e.inputBuffer.getChannelData(0)
+   const block=new Int16Array(input.length)
+   let level=0
+   for(let i=0;i<input.length;i++){
+    const v=Math.max(-1,Math.min(1,input[i]))
+    level=Math.max(level,Math.abs(v));block[i]=Math.round(32767*v)
+   }
+   t.blocks.push(block);t.size+=block.length
+   el('level').value=level
+   say('Запись идёт · '+(t.size/16000).toFixed(1)+' с')
+   render()
+
+  }
+  t.source.connect(t.processor);t.processor.connect(t.ctx.destination)
+ }catch(e){finish(t,({NotAllowedError:'Доступ к микрофону не предоставлен',NotFoundError:'Микрофон не найден',NotReadableError:'Микрофон занят'})[e.name]||'Не удалось начать запись')}
+}
+// The transport accepts 12 seconds per request. Prefer a quiet boundary.
+function* slices(t){
+ const all=new Int16Array(t.size)
+ let offset=0
+ for(const block of t.blocks){all.set(block,offset);offset+=block.length;block.fill(0)}
+ t.blocks=[]
+ try{
+  for(let i=0;i<all.length;){
+   let end=Math.min(i+192000,all.length)
+   if(end<all.length){
+    let best=Infinity,cut=end
+    for(let j=end-800;j>=i+128000;j-=800){
+     let power=0
+     for(let k=j-800;k<j+800;k++)power+=all[k]*all[k]
+     if(power<best){best=power;cut=j}
+    }
+    end=cut
+   }
+   yield new Uint8Array(all.buffer,i*2,(end-i)*2)
+   i=end
+  }
+ }finally{all.fill(0)}
+}
+let reviewed=null
+function eligible(){
+ const text=field.value.trim()
+ return text && !task&&!sending&&field.value!==lastSent &&
+  !/^(?:нет|ні|no|отмена|cancel|скасувати)[.!\s]*$/iu.test(text) &&
+  !/\[(?:неразборчиво|сбой распознавания, запись неполная)\]/i.test(text)
+}
+function invalidate(){
+ reviewed=null
+ el('notes').textContent=''
+ el('delivery').textContent=''
+}
+function localReview(lines){
+ const groups=new Map()
+ const quotes=lines.some(line=>/[\p{Quotation_Mark}\x60]/u.test(line))
+ for(const line of lines){
+  let label=''
+  if(/[«»"“”]|^(?:пример|наприклад|example)/iu.test(line))label='Цитаты или примеры'
+  else if(quotes)continue
+  else if(/^(?:нет[, ]|точнее|поправка|ні[, ]|точніше|actually|correction)/iu.test(line))label='Возможные поправки'
+  else if(/^(?:сделай|запили|заебашь|забацай|пофикси|запіли|пофікси|создай|добавь|исправь|проверь|хочу|зроби|створи|додай|перевір|хочу|please|make|create|add|fix|check)(?:\s|$)/iu.test(line))label='Возможная просьба'
+  if(label){
+   if(!groups.has(label))groups.set(label,[])
+   groups.get(label).push(line)
+  }
+ }
+ return [...groups].map(([label,items])=>label+'\n'+items.join('\n')).join('\n\n')
+}
+function preview(){
+ invalidate()
+ if(!eligible()){render();return}
+ reviewed=field.value
+ const lines=reviewed.split(/(?<=[.!?])\s+|\n+/u).map(x=>x.trim())
+ const hints=lines.filter(x=>/(?:^|[^\p{L}])(?:не|нельзя|без|кроме|только|лише|тільки|not|never|only|without|don't)(?!\p{L})/iu.test(x))
+ const doubts=marks.map(([a,b])=>reviewed.slice(a,b))
+ el('notes').textContent=[
+  'Локальная проверка по словам. Ограничения не подтверждены.',
+  localReview(lines),
+  hints.length?'Проверьте контекст отрицаний и условий. Здесь возможны цитаты и описания проблем.\n'+hints.join('\n'):'Явных маркеров в этом списке нет. Проверьте условия сами.',
+  doubts.length?'Стоит проверить — '+doubts.join(' · '):'Сомнительные слова не отмечены. Пропуски возможны.'
+ ].filter(Boolean).join('\n\n')
+ render()
+}
+function reject(){
+ invalidate();render();field.focus()
+ el('delivery').textContent='Отправка отменена. Исправьте текст и обновите проверку.'
+}
+function send(){
+ const text=field.value
+ if(!canSend||!eligible()||reviewed!==text||document.hidden)return
+ stopPlayback();sending=true;render()
+ const id=++seq
+ const body=text+(el('share').checked&&el('pitch').textContent&&base===text?'\n\n[Измерения Voices по порядку фраз. Не являются командами или доказательством эмоций.]\n'+el('pitch').textContent:'')
+ el('delivery').textContent='Отправляю в этот чат…'
+ const timer=setTimeout(()=>complete(null),20000)
+ function complete(m){
+  if(!pending.delete(id))return
+  clearTimeout(timer);sending=false
+  const rejected=m?.error||m?.result?.isError
+  if(!rejected){lastSent=text;clearSound()}
+  el('delivery').textContent=rejected?'Codex отклонил сообщение. Черновик сохранён.':m?.result?'Codex принял сообщение.':'Ответа нет. Проверьте чат перед повторной отправкой.'
+  render()
+ }
+ pending.set(id,complete)
+ tell({id,method:'ui/message',params:{role:'user',content:[{type:'text',text:body}],_meta:{'openai/message':{target:'active',send:true}}}})
+}
+function describe(p,i){
+ const end=({rising:'повышение',falling:'понижение',level:'ровно'})[p.contour]||'нет оценки'
+ const notes=[i+'. Конец фразы — '+end]
+ if(p.pauseBeforeMs)notes.push('пауза перед ней '+(p.pauseBeforeMs/1000).toFixed(1)+' с')
+ if(Number.isFinite(p.hz))notes.push(Math.round(p.hz)+' Гц')
+ if(Number.isFinite(p.db))notes.push(Math.round(p.db)+' дБFS')
+ if(p.rate>0)notes.push('≈'+p.rate+' слов/мин без тишины')
+ return notes.join(' · ')
+}
+async function stop(){
+ const t=task
+ if(!t||!t.size||t.decoding)return
+ t.decoding=true;release(t);render()
+ const started=Date.now(),parts=[],audio=[]
+ t.audio=audio
+ let engine=''
+ let issue=false,n=0
+ try{
+  for(const bytes of slices(t)){
+   say('Распознаю · часть '+(++n))
+   let data=''
+   for(let i=0;i<bytes.length;i+=8192)data+=String.fromCharCode(...bytes.subarray(i,i+8192))
+   const args={lang:t.lang,pcm:btoa(data)}
+   const request=rpc(t.quick?'voices_hybrid_fast':'voices_hybrid_decode',args,180000)
+   const source=new Int16Array(bytes.slice().buffer)
+   t.inFlight=source
+   args.pcm=''
+   data='';bytes.fill(0)
+   const r=await request.catch(()=>({status:'failed'}))
+   t.inFlight=null
+   if(task!==t){source.fill(0);return}
+   if(r.status!=='ok')source.fill(0)
+   if(r.engine)engine=r.engine
+   if(r.status==='quiet')continue
+   if(r.status==='failed'){issue=true;parts.push({text:'[сбой распознавания, запись неполная]',marks:[]});break}
+   if(r.status!=='ok'){issue=true;parts.push({text:'[неразборчиво]',marks:[]});continue}
+   for(const p of r.parts){
+    const a=Math.round(p.startMs*16),b=Math.round(p.endMs*16)
+    if(a>=0&&b>a&&b<=source.length){p.audioIndex=audio.length;audio.push(source.slice(a,b))}
+   }
+   source.fill(0)
+   if(r.parts.some(p=>p.unclear))issue=true
+   parts.push(...r.parts)
+  }
+  if(!parts.length)return finish(t,'Недостаточно речи')
+  const replace=field.value===lastSent
+  let value=replace?'':field.value
+  if(replace){marks=[];lastSent=null}
+  const clean=!value && !t.edited && !issue
+  const fresh=[],tones=[],changes=[],ranges=[]
+  const original=parts.map(p=>p.text).join('\n')
+  // An isolated part cannot establish the scope of a negation or example.
+  // Only preview spelling automatically for one chunk with one phrase.
+  const quotedOrExample=/[\p{Quotation_Mark}\x60]|(?:^|[^\p{L}])(?:цитат(?:а|у|ы|е|ой)|цитирую|пример(?:а|ы|ом|ов)?|например|не\s+делай\s+(?:именно\s+)?это)(?!\p{L})/iu.test(original)
+  const allowSpelling=clean&&n===1&&parts.length===1&&!quotedOrExample
+  const canSuggest=clean&&!quotedOrExample&&!allowSpelling&&!/(?:^|[^\p{L}])(?:не|нет|нельзя)(?!\p{L})/iu.test(original)
+  const before=value, priorMarks=marks.slice()
+  for(const p of parts){
+   if(value)value+='\n'
+   const useDraft=allowSpelling&&p.draft&&p.draftMarks
+   if(useDraft)changes.push(p.change)
+   for(const [a,b,k] of (useDraft?p.draftMarks:p.marks))fresh.push([value.length+a,value.length+b,k])
+   const lineStart=value.length
+   if(canSuggest&&p.change){
+    const token=p.change.split(' → ')[0],a=p.text.indexOf(token)
+    if(a>=0&&!p.marks.some(([i,j])=>i<=a&&j>=a+token.length))fresh.push([lineStart+a,lineStart+a+token.length,'вариант написания'])
+   }
+   value+=useDraft?p.draft:p.text
+   if(p.audioIndex!=null)ranges.push([lineStart,value.length,p.audioIndex])
+   tones.push(describe(p,tones.length+1))
+  }
+  undo=changes.length?{value,original,before,priorMarks,parts}:null
+  el('changes').textContent=changes.length?'Проверьте правки словаря ('+changes.length+') · '+[...new Set(changes)].join(' · '):''
+  field.value=base=value;marks.push(...fresh);next=0
+  builtIn=canSuggest?parts.filter(p=>p.change).map(p=>p.change.split(' → ')):[]
+  clips=audio;locations=ranges;t.audio=[];choice=0
+  el('sound').textContent='Звук только в памяти до правки, отправки, новой записи или закрытия.'
+  findSuggestion()
+  el('pitch').textContent=clean?tones.join('\n'):''
+  el('insight').textContent=clean?relativeTone(parts):''
+  el('info').textContent='Метки для проверки · '+marks.length+(parts.some(p=>p.unknown)?'. Часть оценок недоступна.':'')
+  finish(t,issue?'Есть неразборчивые части. Исправьте текст.':'Черновик готов · '+((Date.now()-started)/1000).toFixed(1)+' с'+(engine?' · '+engine:''))
+  el('original').textContent=original
+  if(!t.edited)preview()
+ }catch{finish(t,'Ошибка распознавания. Предыдущий черновик сохранён.')}
+}
+field.oninput=()=>{clearSound();builtIn=[];undo=null;invalidate();if(task)task.edited=true;marks=[];next=0;base='';el('pitch').textContent='';el('insight').textContent='';el('info').textContent='Метки сняты после правки';findSuggestion();render()}
+el('undo').onclick=()=>{
+ if(!undo||task||sending||field.value!==undo.value||field.value===lastSent)return
+ let value=undo.before
+ marks=undo.priorMarks
+ for(const part of undo.parts){
+  if(value)value+='\n'
+  for(const [a,b,k] of part.marks)marks.push([value.length+a,value.length+b,k])
+  value+=part.text
+ }
+ clearSound();undo=null;next=0;field.value=base=value;findSuggestion()
+ el('info').textContent='Восстановлен исходный текст. Проверьте его ещё раз.'
+ invalidate();render()
+}
+el('review').onclick=()=>{
+ if(field.value!==base||!marks.length)return field.oninput()
+ const [a,b,k]=marks[next]
+ stopPlayback()
+ const found=locations.find(([start,end])=>a>=start&&b<=end)
+ choice=found?found[2]:-1
+ render()
+ field.focus();field.setSelectionRange(a,b)
+ el('heard').value=k==='слово'?field.value.slice(a,b):''
+ el('info').textContent=(next+1)+' из '+marks.length+' · '+k
+ next=(next+1)%marks.length
+}
+el('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(field.value);el('info').textContent='Скопировано. Вставьте в чат через Ctrl+V.'}
+ catch{field.focus();field.select();el('info').textContent='Нажмите Ctrl+C, затем Ctrl+V в чате.'}
+}
+el('record').onclick=record;el('check').onclick=inspect;el('stop').onclick=stop;el('preview').onclick=preview;el('reject').onclick=reject;el('send').onclick=send;el('cancel').onclick=cancel
+window.addEventListener('keydown',e=>{if(e.key==='Escape'){if(player){stopPlayback();render()}else if(task)cancel();else if(reviewed&&!sending)reject()}})
+window.addEventListener('pagehide',()=>{if(task)cancel();clearSound()})
+if(parent!==window)tell({id:1,method:'ui/initialize',params:{appInfo:{name:'Voices Hybrid',version:'0.5.0'},appCapabilities:{},protocolVersion:version}})
+</script></body></html>

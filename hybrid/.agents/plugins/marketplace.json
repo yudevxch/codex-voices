@@ -1,0 +1,1 @@
+{"name":"voices-hybrid-lab","interface":{"displayName":"Voices Hybrid Lab"},"plugins":[{"name":"voices-hybrid","source":{"source":"local","path":"./plugins/voices-hybrid"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]}

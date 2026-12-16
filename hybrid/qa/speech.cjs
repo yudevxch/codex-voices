@@ -1,0 +1,15 @@
+const cp=require('node:child_process'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
+const root=path.resolve(__dirname,'../plugins/voices-hybrid')
+const wav=fs.readFileSync(process.argv[2])
+assert.equal(require('crypto').createHash('sha256').update(wav).digest('hex'),'2eb49bc8950b86a7294389d942bcc4498e88aabe41e97a8fc8da0719e8f40b60')
+const pcm=wav.subarray(44).toString('base64')
+const input=[['initialize',{protocolVersion:'2025-06-18'}],['tools/call',{name:'voices_hybrid_ready',arguments:{}}],['tools/call',{name:'voices_hybrid_decode',arguments:{lang:'ru',pcm}}]].map(([method,params],id)=>JSON.stringify({jsonrpc:'2.0',id,method,params})).join('\n')+'\n'
+const wire=cp.execFileSync(process.execPath,[path.join(root,'server.mjs')],{input,encoding:'utf8',timeout:120000,windowsHide:true})
+const [,check,decode]=wire.trim().split('\n').map(l=>JSON.parse(l).result)
+assert.equal(check._meta.voices.status,'ready')
+assert.equal(decode._meta.voices.status,'ok')
+assert(!wire.includes(pcm))
+const p=decode._meta.voices.parts[0]
+console.log(JSON.stringify(p))
+assert.equal(p.text,'Трогай синюю кнопку.')
+if(p.marks.length)assert.equal(p.text.slice(...p.marks[0].slice(0,2)),'Трогай')
